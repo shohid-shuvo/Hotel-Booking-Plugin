@@ -219,7 +219,7 @@ class Room_Post_Type {
 			<table class="form-table" role="presentation">
 				<tr>
 					<th scope="row"><strong><?php esc_html_e( 'Room Number:', 'arc-hotel-core' ); ?></strong></th>
-					<td><strong style="font-size: 16px; color: #2271b1;"><?php echo esc_html( $room_number ?: 'N/A' ); ?></strong> (ID: <code><?php echo esc_html( $room_id ?: 'Not Synced' ); ?></code>)</td>
+					<td><strong style="font-size: 16px; color: #2F4F49;"><?php echo esc_html( $room_number ?: 'N/A' ); ?></strong> (ID: <code><?php echo esc_html( $room_id ?: 'Not Synced' ); ?></code>)</td>
 				</tr>
 				<tr>
 					<th scope="row"><strong><?php esc_html_e( 'Floor & Building:', 'arc-hotel-core' ); ?></strong></th>

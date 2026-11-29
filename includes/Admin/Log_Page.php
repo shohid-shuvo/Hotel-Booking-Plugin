@@ -117,15 +117,15 @@ class Log_Page {
 				<tbody>
 					<?php if ( empty( $logs ) ) : ?>
 						<tr>
-							<td colspan="8" style="text-align: center; padding: 20px; color: #64748b;">
+							<td colspan="8" style="text-align: center; padding: 20px; color: #475467;">
 								<?php esc_html_e( 'No synchronization events recorded yet.', 'arc-hotel-core' ); ?>
 							</td>
 						</tr>
 					<?php else : ?>
 						<?php foreach ( $logs as $row ) :
 							$is_ok    = ! empty( $row->succeeded );
-							$status_bg = $is_ok ? '#e8f5e9' : '#ffebee';
-							$status_co = $is_ok ? '#2e7d32' : '#c62828';
+							$status_bg = $is_ok ? '#F2F6F5' : '#FDF2F2';
+							$status_co = $is_ok ? '#2F4F49' : '#A3161B';
 							$op_label  = Api_Logger::get_operation_name( (string) $row->endpoint );
 							?>
 							<tr>
@@ -133,7 +133,7 @@ class Log_Page {
 								<td><?php echo esc_html( $row->created_at ); ?></td>
 								<td><strong><?php echo esc_html( $row->method ); ?></strong></td>
 								<td>
-									<span style="display: inline-block; padding: 3px 8px; border-radius: 4px; font-weight: 600; font-size: 12px; background: #f1f5f9; color: #1e3a8a; border: 1px solid #cbd5e1;">
+									<span style="display: inline-block; padding: 3px 8px; border-radius: 4px; font-weight: 600; font-size: 12px; background: #F2F6F5; color: #2F4F49; border: 1px solid #D5DBE3;">
 										<?php echo esc_html( $op_label ); ?>
 									</span>
 								</td>
@@ -146,9 +146,9 @@ class Log_Page {
 								<td><small><code><?php echo esc_html( substr( $row->correlation_id, 0, 16 ) ); ?>...</code></small></td>
 								<td>
 									<?php if ( ! empty( $row->error_message ) ) : ?>
-										<span style="color: #c62828;"><?php echo esc_html( $row->error_message ); ?></span>
+										<span style="color: #A3161B;"><?php echo esc_html( $row->error_message ); ?></span>
 									<?php else : ?>
-										<span style="color: #2e7d32;">&#10004; <?php esc_html_e( 'Success', 'arc-hotel-core' ); ?></span>
+										<span style="color: #2F4F49;">&#10004; <?php esc_html_e( 'Success', 'arc-hotel-core' ); ?></span>
 									<?php endif; ?>
 								</td>
 							</tr>

@@ -1,0 +1,273 @@
+.woocommerce-account .woocommerce-MyAccount-navigation ul {
+	display: grid;
+	gap: 0.375rem;
+	margin: 0 0 1.5rem;
+	padding: 0.5rem;
+	list-style: none;
+	background: #fff;
+	border: 1px solid var(--arc-border-light);
+	border-radius: 0.75rem;
+}
+
+.woocommerce-account .woocommerce-MyAccount-navigation li {
+	margin: 0;
+}
+
+.woocommerce-account .woocommerce-MyAccount-navigation a {
+	display: block;
+	padding: 0.75rem 1rem;
+	border-radius: 0.5rem;
+	color: var(--arc-brand-slate);
+	font-weight: 600;
+	text-decoration: none;
+}
+
+.woocommerce-account .woocommerce-MyAccount-navigation a:hover {
+	background: var(--arc-sage-tint);
+	color: var(--arc-brand-slate);
+}
+
+.woocommerce-account .woocommerce-MyAccount-navigation .is-active > a {
+	background: var(--arc-brand-slate);
+	color: #fff;
+}
+
+.woocommerce-account .woocommerce-MyAccount-navigation .is-active > a:hover {
+	background: var(--arc-brand-slate-dark);
+	color: #fff;
+}
+
+.arc-account-bookings,
+.arc-account-auth-card {
+	color: var(--arc-text-dark);
+}
+
+.arc-account-bookings h2,
+.arc-account-card h3,
+.arc-account-auth-card :is(h2, h3) {
+	color: var(--arc-brand-slate);
+}
+
+.arc-account-card {
+	margin-block: 1rem;
+	padding: clamp(1rem, 3vw, 1.5rem);
+	background: #fff;
+	border: 1px solid var(--arc-border-light);
+	border-radius: 0.875rem;
+}
+
+.arc-account-auth-grid {
+	display: grid;
+	grid-template-columns: 1fr;
+	align-items: stretch;
+	gap: 20px;
+}
+
+.arc-account-auth-grid > .arc-account-auth-card {
+	box-sizing: border-box;
+	min-width: 0;
+	margin: 0;
+	padding: 28px;
+	background: #fff;
+	border: 1px solid #E2E8F0;
+	border-radius: 12px;
+}
+
+.arc-account-auth-card #customer_login {
+	display: block;
+}
+
+.arc-account-auth-card #customer_login > :is(.u-column1, .u-column2) {
+	float: none;
+	width: 100%;
+	max-width: none;
+}
+
+.arc-account-auth-card #customer_login > .u-column2 {
+	margin-top: 1.5rem;
+}
+
+.arc-account-auth-grid .arc-account-auth-card :is(form.woocommerce-form-login, form.woocommerce-form-register),
+.arc-account-auth-grid .arc-account-guest > .arc-track-form-box {
+	width: 100%;
+	max-width: none;
+	margin: 0;
+	padding: 0;
+	border: 0;
+	border-radius: 0;
+	background: transparent;
+	box-shadow: none;
+}
+
+.arc-account-auth-grid form.woocommerce-form-login button.woocommerce-form-login__submit {
+	background: var(--arc-primary-red);
+	color: #fff;
+}
+
+.arc-account-auth-grid form.woocommerce-form-login button.woocommerce-form-login__submit:is(:hover, :active) {
+	background: var(--arc-primary-red-hover);
+	color: #fff;
+}
+
+.arc-account-auth-grid form.woocommerce-form-login button.woocommerce-form-login__submit:is(:disabled, .disabled) {
+	color: #fff;
+	opacity: 1;
+}
+
+.arc-account-card-header,
+.arc-account-actions,
+.arc-account-pagination {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: flex-start;
+	gap: 0.75rem;
+}
+
+.arc-account-card-header {
+	justify-content: space-between;
+}
+
+.arc-account-card-header h3,
+.arc-account-reference {
+	margin: 0;
+	overflow-wrap: anywhere;
+}
+
+.arc-account-reference {
+	color: var(--arc-text-muted);
+	font-weight: 600;
+}
+
+.arc-account-status {
+	padding: 0.25rem 0.75rem;
+	border-radius: 1rem;
+	background: var(--arc-sage-tint);
+	color: var(--arc-brand-slate);
+	font-weight: 600;
+}
+
+.arc-account-status[data-state="cancelled"],
+.arc-account-status[data-state="canceled"],
+.arc-account-status[data-state="noshow"] {
+	background: var(--arc-surface-tint);
+	color: var(--arc-primary-red-hover);
+}
+
+.arc-account-details {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(min(100%, 7.5rem), 1fr));
+	gap: 0.75rem;
+	margin: 1rem 0;
+	padding: 0.875rem;
+	background: var(--arc-sage-tint);
+	border-radius: 0.5rem;
+	color: var(--arc-text-dark);
+}
+
+.arc-account-details dt {
+	color: var(--arc-brand-slate);
+	font-weight: 600;
+}
+
+.arc-account-details dd {
+	margin: 0;
+	overflow-wrap: anywhere;
+}
+
+.arc-account-bookings .arc-account-link {
+	color: var(--arc-brand-slate);
+	text-decoration: underline;
+}
+
+.arc-account-bookings .arc-account-button,
+.arc-account-bookings .arc-account-button:visited {
+	display: inline-block;
+	padding: 0.625rem 0.875rem;
+	border: 1px solid transparent;
+	border-radius: 0.5rem;
+	background: var(--arc-primary-red);
+	color: #fff;
+	font: inherit;
+	font-weight: 600;
+	text-decoration: none;
+	cursor: pointer;
+}
+
+.arc-account-bookings .arc-account-button:hover {
+	background: var(--arc-primary-red-hover);
+	color: #fff;
+}
+
+.arc-account-cancel[hidden] {
+	display: none;
+}
+
+.arc-account-cancel summary {
+	padding: 0.625rem 0.875rem;
+	border-radius: 0.5rem;
+	color: var(--arc-brand-slate);
+	font-weight: 600;
+	cursor: pointer;
+}
+
+.arc-account-cancel[open] {
+	flex-basis: 100%;
+}
+
+.arc-account-cancel summary:hover,
+.arc-account-cancel form {
+	background: var(--arc-sage-tint);
+}
+
+.arc-account-cancel form {
+	margin-top: 0.5rem;
+	padding: 0.875rem;
+	border-radius: 0.5rem;
+	color: var(--arc-text-dark);
+}
+
+.arc-account-cancel textarea {
+	display: block;
+	width: 100%;
+	margin-block: 0.375rem 0.75rem;
+	border: 1px solid var(--arc-border-light);
+	background: #fff;
+	color: var(--arc-text-dark);
+}
+
+.woocommerce-account .woocommerce-MyAccount-navigation a:focus-visible,
+.woocommerce-account #arc_account_id_number:focus-visible,
+.arc-account-bookings :is(a, button, summary, textarea):focus-visible,
+.arc-account-auth-grid .arc-account-auth-card :is(a, button, input, textarea):focus-visible {
+	outline: 2px solid var(--arc-brand-slate-dark);
+	outline-offset: 3px;
+}
+
+.woocommerce-account .woocommerce-MyAccount-navigation .is-active > a:focus-visible,
+.arc-account-bookings .arc-account-button:focus-visible,
+.arc-account-auth-grid .arc-account-auth-card button:focus-visible {
+	box-shadow: 0 0 0 3px #fff;
+}
+
+@media (min-width: 992px) {
+	.arc-account-auth-grid {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+		gap: 24px;
+	}
+}
+
+@media print {
+	.woocommerce-account .woocommerce-MyAccount-navigation,
+	.arc-account-bookings .arc-account-link {
+		display: none;
+	}
+
+	.woocommerce-account .woocommerce-MyAccount-content {
+		float: none;
+		width: 100%;
+	}
+
+	.arc-account-card {
+		break-inside: avoid;
+	}
+}

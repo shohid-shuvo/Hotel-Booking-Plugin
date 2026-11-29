@@ -1,0 +1,794 @@
+{
+  "content": [
+    {
+      "id": "c071ae2",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "_title": "Aristocrats Contact Page",
+        "container_type": "flex",
+        "content_width": "full",
+        "flex_direction": "column",
+        "flex_align_items": "stretch",
+        "flex_gap": { "unit": "px", "column": "0", "row": "0", "isLinked": true },
+        "padding": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+        "border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+        "width": { "unit": "%", "size": 100, "sizes": [] },
+        "css_classes": "arc-contact-page",
+        "background_background": "classic",
+        "background_color": "#FFFFFF",
+        "custom_css": "selector, selector *, selector *::before, selector *::after {\n  border-radius: 0px !important;\n}\nselector :is(.arc-contact-card, .arc-contact-column) { min-inline-size: 0; }\nselector .elementor-widget-text-editor p { margin: 0; }\nselector .arc-contact-card-copy p + p { margin-block-start: 6px; }\nselector :is(.arc-contact-breadcrumbs, .arc-contact-card-copy) a:any-link {\n  text-decoration: underline;\n  text-underline-offset: 0.2em;\n}\nselector .arc-contact-breadcrumbs a:any-link { color: #FFFFFF; }\nselector .arc-contact-breadcrumbs a:is(:hover, :active) { text-decoration-thickness: 2px; }\nselector .arc-contact-card-copy a:any-link {\n  color: var(--arc-brand-slate, #2F4F49);\n  font-weight: 600;\n  overflow-wrap: anywhere;\n}\nselector .arc-contact-card-copy a:is(:hover, :active) { color: var(--arc-brand-slate-dark, #1E3531); }\nselector .arc-contact-facebook a:any-link {\n  display: inline-flex;\n  align-items: center;\n  justify-content: center;\n  min-block-size: 48px;\n  max-inline-size: 100%;\n  padding: 12px 20px;\n  background: var(--arc-brand-slate, #2F4F49);\n  color: #FFFFFF;\n  font-weight: 600;\n  line-height: 1.5;\n  text-align: center;\n  text-decoration: none;\n}\nselector .arc-contact-facebook a:is(:hover, :active) { background: var(--arc-brand-slate-dark, #1E3531); }\nselector .elementor-widget-google_maps iframe { display: block; width: 100%; }\nselector .elementor-form .elementor-field-textual {\n  min-block-size: 46px;\n  border-bottom-color: var(--arc-brand-slate, #2F4F49);\n}\nselector .elementor-form .elementor-field-textual::placeholder { color: var(--arc-text-muted, #475467); opacity: 1; }\nselector .elementor-form .elementor-field-textual:disabled {\n  color: var(--arc-text-dark, #101828);\n  background: var(--arc-sage-tint, #F2F6F5);\n  opacity: 1;\n}\nselector .elementor-form .elementor-field-textual:disabled::placeholder { color: var(--arc-text-dark, #101828); }\nselector .elementor-form .select-caret-down-wrapper { color: var(--arc-text-dark, #101828); fill: currentColor; }\nselector .elementor-form button.elementor-button[type=\"submit\"] {\n  min-block-size: 48px;\n  background: var(--arc-primary-red, #C81E24);\n  color: #FFFFFF;\n}\nselector .elementor-form button.elementor-button[type=\"submit\"]:is(:hover, :active, :disabled, [aria-disabled=\"true\"]) {\n  background: var(--arc-primary-red-hover, #A3161B);\n  color: #FFFFFF;\n  opacity: 1;\n}\nselector .elementor-form button.elementor-button[type=\"submit\"]:is(:disabled, [aria-disabled=\"true\"]) { cursor: not-allowed; }\nselector .elementor-form.elementor-form-waiting button.elementor-button[type=\"submit\"] { cursor: progress; opacity: 1; }\nselector .elementor-form .elementor-field-textual:is([aria-invalid=\"true\"], .elementor-error),\nselector .elementor-form .elementor-error .elementor-field-textual { border-color: var(--arc-primary-red-hover, #A3161B); }\nselector .elementor-form .elementor-help-inline,\nselector .elementor-form .elementor-message-danger,\nselector .elementor-mark-required .elementor-field-label::after { color: var(--arc-primary-red-hover, #A3161B); }\nselector .elementor-form .elementor-message-danger { background: var(--arc-surface-tint, #FDF2F2); padding: 12px; }\nselector .elementor-form .elementor-message-success {\n  background: var(--arc-sage-tint, #F2F6F5);\n  color: var(--arc-brand-slate, #2F4F49);\n  padding: 12px;\n}\nselector :is(a, button, input, select, textarea, iframe):focus-visible {\n  outline: 2px solid var(--arc-text-dark, #101828);\n  outline-offset: 2px;\n}\nselector .arc-contact-breadcrumbs a:focus-visible { outline-color: #FFFFFF; }\nselector .arc-contact-facebook a:focus-visible,\nselector .elementor-form button.elementor-button[type=\"submit\"]:focus-visible { box-shadow: 0 0 0 2px #FFFFFF; }\n"
+      },
+      "elements": [
+        {
+          "id": "c071ac5",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "_title": "Architectural Hero",
+            "container_type": "flex",
+            "content_width": "boxed",
+            "flex_direction": "column",
+            "flex_align_items": "stretch",
+            "flex_gap": { "unit": "px", "column": "20", "row": "20", "isLinked": true },
+            "padding": { "unit": "px", "top": "78", "right": "24", "bottom": "82", "left": "24", "isLinked": false },
+            "border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+            "boxed_width": { "unit": "px", "size": 1200, "sizes": [] },
+            "html_tag": "section",
+            "background_background": "classic",
+            "background_color": "#2F4F49",
+            "flex_gap_mobile": { "unit": "px", "column": "16", "row": "16", "isLinked": true },
+            "padding_tablet": { "unit": "px", "top": "66", "right": "24", "bottom": "70", "left": "24", "isLinked": false },
+            "padding_mobile": { "unit": "px", "top": "52", "right": "20", "bottom": "56", "left": "20", "isLinked": false },
+            "border_border": "solid",
+            "border_width": { "unit": "px", "top": "0", "right": "0", "bottom": "4", "left": "0", "isLinked": false },
+            "border_color": "#C81E24"
+          },
+          "elements": [
+            {
+              "id": "c071ac0",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "_border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+                "title": "ARISTOCRATS",
+                "header_size": "span",
+                "align": "left",
+                "title_color": "#FFFFFF",
+                "typography_typography": "custom",
+                "typography_font_family": "Inter",
+                "typography_font_size": { "unit": "px", "size": 12, "sizes": [] },
+                "typography_font_weight": "600",
+                "typography_line_height": { "unit": "em", "size": 1.5, "sizes": [] },
+                "typography_letter_spacing": { "unit": "px", "size": 2.5, "sizes": [] }
+              },
+              "elements": []
+            },
+            {
+              "id": "c071ac1",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "_border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+                "title": "Contact Hotel Aristocrats Inn",
+                "header_size": "h1",
+                "align": "left",
+                "title_color": "#FFFFFF",
+                "typography_typography": "custom",
+                "typography_font_family": "Playfair Display",
+                "typography_font_size": { "unit": "px", "size": 64, "sizes": [] },
+                "typography_font_size_tablet": { "unit": "px", "size": 50, "sizes": [] },
+                "typography_font_size_mobile": { "unit": "px", "size": 40, "sizes": [] },
+                "typography_font_weight": "600",
+                "typography_line_height": { "unit": "em", "size": 1.2, "sizes": [] }
+              },
+              "elements": []
+            },
+            {
+              "id": "c071ac2",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "_border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+                "editor": "<p>24/7 Front Desk, Room Reservations &amp; Fine Dining Inquiries</p>",
+                "text_color": "#FFFFFF",
+                "align": "left",
+                "typography_typography": "custom",
+                "typography_font_family": "Inter",
+                "typography_font_size": { "unit": "px", "size": 17, "sizes": [] },
+                "typography_font_weight": "400",
+                "typography_line_height": { "unit": "em", "size": 1.7, "sizes": [] }
+              },
+              "elements": []
+            },
+            {
+              "id": "c071ac3",
+              "elType": "widget",
+              "widgetType": "divider",
+              "isInner": false,
+              "settings": {
+                "_border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+                "style": "solid",
+                "color": "#FFFFFF",
+                "weight": { "unit": "px", "size": 2, "sizes": [] },
+                "width": { "unit": "px", "size": 64, "sizes": [] },
+                "align": "left",
+                "gap": { "unit": "px", "size": 0, "sizes": [] }
+              },
+              "elements": []
+            },
+            {
+              "id": "c071ac4",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "_border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+                "editor": "<nav aria-label=\"Breadcrumb\"><a href=\"/\">Home</a><span aria-hidden=\"true\"> / </span><span aria-current=\"page\">Contact</span></nav>",
+                "text_color": "#FFFFFF",
+                "align": "left",
+                "typography_typography": "custom",
+                "typography_font_family": "Inter",
+                "typography_font_size": { "unit": "px", "size": 13, "sizes": [] },
+                "typography_font_weight": "400",
+                "typography_line_height": { "unit": "em", "size": 1.7, "sizes": [] },
+                "_css_classes": "arc-contact-breadcrumbs"
+              },
+              "elements": []
+            }
+          ]
+        },
+        {
+          "id": "c071acf",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "_title": "Quick Contact Cards",
+            "container_type": "flex",
+            "content_width": "boxed",
+            "flex_direction": "row",
+            "flex_align_items": "stretch",
+            "flex_gap": { "unit": "px", "column": "24", "row": "24", "isLinked": true },
+            "padding": { "unit": "px", "top": "64", "right": "24", "bottom": "64", "left": "24", "isLinked": false },
+            "border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+            "boxed_width": { "unit": "px", "size": 1200, "sizes": [] },
+            "html_tag": "section",
+            "background_background": "classic",
+            "background_color": "#F2F6F5",
+            "flex_direction_mobile": "column",
+            "flex_wrap": "nowrap",
+            "flex_gap_tablet": { "unit": "px", "column": "16", "row": "16", "isLinked": true },
+            "padding_mobile": { "unit": "px", "top": "40", "right": "20", "bottom": "40", "left": "20", "isLinked": false }
+          },
+          "elements": [
+            {
+              "id": "c071ac8",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "_title": "Front Desk & Reservations",
+                "container_type": "flex",
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_align_items": "stretch",
+                "flex_gap": { "unit": "px", "column": "12", "row": "12", "isLinked": true },
+                "padding": { "unit": "px", "top": "28", "right": "28", "bottom": "28", "left": "28", "isLinked": true },
+                "border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+                "width": { "unit": "%", "size": 33.333, "sizes": [] },
+                "width_mobile": { "unit": "%", "size": 100, "sizes": [] },
+                "_flex_size": "shrink",
+                "_flex_size_mobile": "none",
+                "html_tag": "article",
+                "css_classes": "arc-contact-card",
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "border_border": "solid",
+                "border_width": { "unit": "px", "top": "1", "right": "1", "bottom": "1", "left": "1", "isLinked": true },
+                "border_color": "#D5DBE3",
+                "padding_tablet": { "unit": "px", "top": "20", "right": "20", "bottom": "20", "left": "20", "isLinked": true },
+                "padding_mobile": { "unit": "px", "top": "24", "right": "24", "bottom": "24", "left": "24", "isLinked": true }
+              },
+              "elements": [
+                {
+                  "id": "c071ac6",
+                  "elType": "widget",
+                  "widgetType": "icon-box",
+                  "isInner": false,
+                  "settings": {
+                    "_border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+                    "selected_icon": {
+                      "value": "fas fa-headset",
+                      "library": "fa-solid"
+                    },
+                    "view": "stacked",
+                    "shape": "square",
+                    "position": "top",
+                    "text_align": "left",
+                    "primary_color": "#FDF2F2",
+                    "secondary_color": "#101828",
+                    "hover_primary_color": "#FDF2F2",
+                    "hover_secondary_color": "#101828",
+                    "icon_size": { "unit": "px", "size": 20, "sizes": [] },
+                    "icon_padding": { "unit": "px", "size": 11, "sizes": [] },
+                    "icon_space": { "unit": "px", "size": 16, "sizes": [] },
+                    "title_bottom_space": { "unit": "px", "size": 0, "sizes": [] },
+                    "border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+                    "title_text": "Front Desk & Reservations",
+                    "description_text": "",
+                    "title_size": "h2",
+                    "title_color": "#2F4F49",
+                    "title_typography_typography": "custom",
+                    "title_typography_font_family": "Inter",
+                    "title_typography_font_size": { "unit": "px", "size": 20, "sizes": [] },
+                    "title_typography_font_size_tablet": { "unit": "px", "size": 18, "sizes": [] },
+                    "title_typography_font_weight": "600",
+                    "title_typography_line_height": { "unit": "em", "size": 1.4, "sizes": [] }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "c071ac7",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "isInner": false,
+                  "settings": {
+                    "_border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+                    "editor": "<p><a href=\"tel:+8801719001956\">+880 1719-001956</a></p><p>24/7 support for stays and reservations.</p>",
+                    "text_color": "#475467",
+                    "align": "left",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Inter",
+                    "typography_font_size": { "unit": "px", "size": 14, "sizes": [] },
+                    "typography_font_weight": "400",
+                    "typography_line_height": { "unit": "em", "size": 1.7, "sizes": [] },
+                    "_css_classes": "arc-contact-card-copy"
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "c071acb",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "_title": "Email & Corporate Inquiries",
+                "container_type": "flex",
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_align_items": "stretch",
+                "flex_gap": { "unit": "px", "column": "12", "row": "12", "isLinked": true },
+                "padding": { "unit": "px", "top": "28", "right": "28", "bottom": "28", "left": "28", "isLinked": true },
+                "border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+                "width": { "unit": "%", "size": 33.333, "sizes": [] },
+                "width_mobile": { "unit": "%", "size": 100, "sizes": [] },
+                "_flex_size": "shrink",
+                "_flex_size_mobile": "none",
+                "html_tag": "article",
+                "css_classes": "arc-contact-card",
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "border_border": "solid",
+                "border_width": { "unit": "px", "top": "1", "right": "1", "bottom": "1", "left": "1", "isLinked": true },
+                "border_color": "#D5DBE3",
+                "padding_tablet": { "unit": "px", "top": "20", "right": "20", "bottom": "20", "left": "20", "isLinked": true },
+                "padding_mobile": { "unit": "px", "top": "24", "right": "24", "bottom": "24", "left": "24", "isLinked": true }
+              },
+              "elements": [
+                {
+                  "id": "c071ac9",
+                  "elType": "widget",
+                  "widgetType": "icon-box",
+                  "isInner": false,
+                  "settings": {
+                    "_border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+                    "selected_icon": {
+                      "value": "fas fa-envelope",
+                      "library": "fa-solid"
+                    },
+                    "view": "stacked",
+                    "shape": "square",
+                    "position": "top",
+                    "text_align": "left",
+                    "primary_color": "#F2F6F5",
+                    "secondary_color": "#2F4F49",
+                    "hover_primary_color": "#F2F6F5",
+                    "hover_secondary_color": "#2F4F49",
+                    "icon_size": { "unit": "px", "size": 20, "sizes": [] },
+                    "icon_padding": { "unit": "px", "size": 11, "sizes": [] },
+                    "icon_space": { "unit": "px", "size": 16, "sizes": [] },
+                    "title_bottom_space": { "unit": "px", "size": 0, "sizes": [] },
+                    "border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+                    "title_text": "Email & Corporate Inquiries",
+                    "description_text": "",
+                    "title_size": "h2",
+                    "title_color": "#2F4F49",
+                    "title_typography_typography": "custom",
+                    "title_typography_font_family": "Inter",
+                    "title_typography_font_size": { "unit": "px", "size": 20, "sizes": [] },
+                    "title_typography_font_size_tablet": { "unit": "px", "size": 18, "sizes": [] },
+                    "title_typography_font_weight": "600",
+                    "title_typography_line_height": { "unit": "em", "size": 1.4, "sizes": [] }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "c071aca",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "isInner": false,
+                  "settings": {
+                    "_border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+                    "editor": "<p><a href=\"mailto:info@hotelaristocratsinn.com\">info@hotelaristocratsinn.com</a></p><p>For group stays, corporate bookings, and events.</p>",
+                    "text_color": "#475467",
+                    "align": "left",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Inter",
+                    "typography_font_size": { "unit": "px", "size": 14, "sizes": [] },
+                    "typography_font_weight": "400",
+                    "typography_line_height": { "unit": "em", "size": 1.7, "sizes": [] },
+                    "_css_classes": "arc-contact-card-copy"
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "c071ace",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "_title": "Official Social & Location",
+                "container_type": "flex",
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_align_items": "stretch",
+                "flex_gap": { "unit": "px", "column": "12", "row": "12", "isLinked": true },
+                "padding": { "unit": "px", "top": "28", "right": "28", "bottom": "28", "left": "28", "isLinked": true },
+                "border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+                "width": { "unit": "%", "size": 33.333, "sizes": [] },
+                "width_mobile": { "unit": "%", "size": 100, "sizes": [] },
+                "_flex_size": "shrink",
+                "_flex_size_mobile": "none",
+                "html_tag": "article",
+                "css_classes": "arc-contact-card",
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "border_border": "solid",
+                "border_width": { "unit": "px", "top": "1", "right": "1", "bottom": "1", "left": "1", "isLinked": true },
+                "border_color": "#D5DBE3",
+                "padding_tablet": { "unit": "px", "top": "20", "right": "20", "bottom": "20", "left": "20", "isLinked": true },
+                "padding_mobile": { "unit": "px", "top": "24", "right": "24", "bottom": "24", "left": "24", "isLinked": true }
+              },
+              "elements": [
+                {
+                  "id": "c071acc",
+                  "elType": "widget",
+                  "widgetType": "icon-box",
+                  "isInner": false,
+                  "settings": {
+                    "_border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+                    "selected_icon": {
+                      "value": "fas fa-map-marker-alt",
+                      "library": "fa-solid"
+                    },
+                    "view": "stacked",
+                    "shape": "square",
+                    "position": "top",
+                    "text_align": "left",
+                    "primary_color": "#F2F6F5",
+                    "secondary_color": "#2F4F49",
+                    "hover_primary_color": "#F2F6F5",
+                    "hover_secondary_color": "#2F4F49",
+                    "icon_size": { "unit": "px", "size": 20, "sizes": [] },
+                    "icon_padding": { "unit": "px", "size": 11, "sizes": [] },
+                    "icon_space": { "unit": "px", "size": 16, "sizes": [] },
+                    "title_bottom_space": { "unit": "px", "size": 0, "sizes": [] },
+                    "border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+                    "title_text": "Official Social & Location",
+                    "description_text": "",
+                    "title_size": "h2",
+                    "title_color": "#2F4F49",
+                    "title_typography_typography": "custom",
+                    "title_typography_font_family": "Inter",
+                    "title_typography_font_size": { "unit": "px", "size": 20, "sizes": [] },
+                    "title_typography_font_size_tablet": { "unit": "px", "size": 18, "sizes": [] },
+                    "title_typography_font_weight": "600",
+                    "title_typography_line_height": { "unit": "em", "size": 1.4, "sizes": [] }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "c071acd",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "isInner": false,
+                  "settings": {
+                    "_border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+                    "editor": "<p><a href=\"https://www.facebook.com/hotelaristocratsinn/\">Official Facebook Page</a></p><p>Check-in: 14:00 / Check-out: 11:00</p>",
+                    "text_color": "#475467",
+                    "align": "left",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Inter",
+                    "typography_font_size": { "unit": "px", "size": 14, "sizes": [] },
+                    "typography_font_weight": "400",
+                    "typography_line_height": { "unit": "em", "size": 1.7, "sizes": [] },
+                    "_css_classes": "arc-contact-card-copy"
+                  },
+                  "elements": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c071ae1",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "_title": "Inquiry and Direct Connect",
+            "container_type": "flex",
+            "content_width": "boxed",
+            "flex_direction": "row",
+            "flex_align_items": "stretch",
+            "flex_gap": { "unit": "px", "column": "24", "row": "24", "isLinked": true },
+            "padding": { "unit": "px", "top": "72", "right": "24", "bottom": "80", "left": "24", "isLinked": false },
+            "border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+            "boxed_width": { "unit": "px", "size": 1200, "sizes": [] },
+            "html_tag": "section",
+            "background_background": "classic",
+            "background_color": "#FFFFFF",
+            "flex_direction_mobile": "column",
+            "flex_wrap": "nowrap",
+            "flex_gap_mobile": { "unit": "px", "column": "20", "row": "20", "isLinked": true },
+            "padding_mobile": { "unit": "px", "top": "48", "right": "20", "bottom": "56", "left": "20", "isLinked": false }
+          },
+          "elements": [
+            {
+              "id": "c071ad9",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "_title": "Inquiry Form Column",
+                "container_type": "flex",
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_align_items": "stretch",
+                "flex_gap": { "unit": "px", "column": "0", "row": "0", "isLinked": true },
+                "padding": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+                "border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+                "width": { "unit": "%", "size": 50, "sizes": [] },
+                "width_mobile": { "unit": "%", "size": 100, "sizes": [] },
+                "_flex_size": "shrink",
+                "_flex_size_mobile": "none",
+                "css_classes": "arc-contact-column"
+              },
+              "elements": [
+                {
+                  "id": "c071ad8",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "_title": "Inquiry Panel",
+                    "container_type": "flex",
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "flex_align_items": "stretch",
+                    "flex_gap": { "unit": "px", "column": "16", "row": "16", "isLinked": true },
+                    "padding": { "unit": "px", "top": "32", "right": "32", "bottom": "32", "left": "32", "isLinked": true },
+                    "border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+                    "width": { "unit": "%", "size": 100, "sizes": [] },
+                    "_flex_size": "grow",
+                    "background_background": "classic",
+                    "background_color": "#FFFFFF",
+                    "border_border": "solid",
+                    "border_width": { "unit": "px", "top": "1", "right": "1", "bottom": "1", "left": "1", "isLinked": true },
+                    "border_color": "#D5DBE3",
+                    "padding_tablet": { "unit": "px", "top": "24", "right": "24", "bottom": "24", "left": "24", "isLinked": true },
+                    "padding_mobile": { "unit": "px", "top": "20", "right": "20", "bottom": "20", "left": "20", "isLinked": true }
+                  },
+                  "elements": [
+                    {
+                      "id": "c071ad6",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "_border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+                        "title": "Send Us a Message",
+                        "header_size": "h2",
+                        "align": "left",
+                        "title_color": "#2F4F49",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Playfair Display",
+                        "typography_font_size": { "unit": "px", "size": 38, "sizes": [] },
+                        "typography_font_size_tablet": { "unit": "px", "size": 34, "sizes": [] },
+                        "typography_font_size_mobile": { "unit": "px", "size": 30, "sizes": [] },
+                        "typography_font_weight": "600",
+                        "typography_line_height": { "unit": "em", "size": 1.2, "sizes": [] }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "c071ad7",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "_border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+                        "editor": "<p>For reservations, dining, or events, send your inquiry to our team.</p>",
+                        "text_color": "#475467",
+                        "align": "left",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Inter",
+                        "typography_font_size": { "unit": "px", "size": 15, "sizes": [] },
+                        "typography_font_weight": "400",
+                        "typography_line_height": { "unit": "em", "size": 1.7, "sizes": [] }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "c071ad5",
+                      "elType": "widget",
+                      "widgetType": "form",
+                      "isInner": false,
+                      "settings": {
+                        "_border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+                        "_title": "Hotel Contact Form",
+                        "form_name": "Hotel Contact Inquiry",
+                        "form_fields": [
+                          {
+                            "_id": "c071ad0",
+                            "custom_id": "full_name",
+                            "field_type": "text",
+                            "field_label": "Full Name",
+                            "required": "true",
+                            "width": "100"
+                          },
+                          {
+                            "_id": "c071ad1",
+                            "custom_id": "phone",
+                            "field_type": "tel",
+                            "field_label": "Phone Number",
+                            "required": "true",
+                            "width": "100"
+                          },
+                          {
+                            "_id": "c071ad2",
+                            "custom_id": "email",
+                            "field_type": "email",
+                            "field_label": "Email",
+                            "required": "true",
+                            "width": "100"
+                          },
+                          {
+                            "_id": "c071ad3",
+                            "custom_id": "inquiry_type",
+                            "field_type": "select",
+                            "field_label": "Inquiry Type",
+                            "required": "true",
+                            "width": "100",
+                            "field_options": "Room Reservation\nRestaurant & Dining\nEvent & Banquet\nGeneral Inquiry"
+                          },
+                          {
+                            "_id": "c071ad4",
+                            "custom_id": "message",
+                            "field_type": "textarea",
+                            "field_label": "Message",
+                            "required": "true",
+                            "width": "100",
+                            "rows": 5
+                          }
+                        ],
+                        "input_size": "md",
+                        "show_labels": "true",
+                        "mark_required": "yes",
+                        "row_gap": { "unit": "px", "size": 16, "sizes": [] },
+                        "label_spacing": { "unit": "px", "size": 6, "sizes": [] },
+                        "label_color": "#101828",
+                        "mark_required_color": "#A3161B",
+                        "label_typography_typography": "custom",
+                        "label_typography_font_family": "Inter",
+                        "label_typography_font_size": { "unit": "px", "size": 14, "sizes": [] },
+                        "label_typography_font_weight": "600",
+                        "label_typography_line_height": { "unit": "em", "size": 1.5, "sizes": [] },
+                        "field_text_color": "#101828",
+                        "field_background_color": "#FFFFFF",
+                        "field_border_color": "#D5DBE3",
+                        "field_border_width": { "unit": "px", "top": "1", "right": "1", "bottom": "1", "left": "1", "isLinked": true },
+                        "field_border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+                        "field_typography_typography": "custom",
+                        "field_typography_font_family": "Inter",
+                        "field_typography_font_size": { "unit": "px", "size": 16, "sizes": [] },
+                        "field_typography_font_weight": "400",
+                        "field_typography_line_height": { "unit": "em", "size": 1.5, "sizes": [] },
+                        "button_text": "Submit",
+                        "button_width": "100",
+                        "button_size": "md",
+                        "button_background_color": "#C81E24",
+                        "button_text_color": "#FFFFFF",
+                        "button_background_hover_color": "#A3161B",
+                        "button_hover_color": "#FFFFFF",
+                        "button_border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+                        "button_text_padding": { "unit": "px", "top": "14", "right": "24", "bottom": "14", "left": "24", "isLinked": false },
+                        "button_typography_typography": "custom",
+                        "button_typography_font_family": "Inter",
+                        "button_typography_font_size": { "unit": "px", "size": 15, "sizes": [] },
+                        "button_typography_font_weight": "600",
+                        "button_typography_line_height": { "unit": "em", "size": 1.5, "sizes": [] },
+                        "submit_actions": [
+                          "email"
+                        ],
+                        "email_to": "info@hotelaristocratsinn.com",
+                        "email_subject": "New hotel website inquiry",
+                        "email_content": "[all-fields]",
+                        "email_from_name": "Hotel Aristocrats Inn",
+                        "email_reply_to": "email",
+                        "form_metadata": [],
+                        "custom_messages": "yes",
+                        "success_message": "Thank you. Your message has been sent to our team.",
+                        "error_message": "We could not send your message. Please try again or call the front desk.",
+                        "server_message": "We could not send your message. Please try again or call the front desk.",
+                        "invalid_message": "Please check the highlighted fields and try again."
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c071ae0",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "_title": "Map and Facebook Column",
+                "container_type": "flex",
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_align_items": "stretch",
+                "flex_gap": { "unit": "px", "column": "20", "row": "20", "isLinked": true },
+                "padding": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+                "border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+                "width": { "unit": "%", "size": 50, "sizes": [] },
+                "width_mobile": { "unit": "%", "size": 100, "sizes": [] },
+                "_flex_size": "shrink",
+                "_flex_size_mobile": "none",
+                "css_classes": "arc-contact-column"
+              },
+              "elements": [
+                {
+                  "id": "c071adb",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "_title": "Google Map Frame",
+                    "container_type": "flex",
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "flex_align_items": "stretch",
+                    "flex_gap": { "unit": "px", "column": "0", "row": "0", "isLinked": true },
+                    "padding": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+                    "border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+                    "width": { "unit": "%", "size": 100, "sizes": [] },
+                    "border_border": "solid",
+                    "border_width": { "unit": "px", "top": "1", "right": "1", "bottom": "1", "left": "1", "isLinked": true },
+                    "border_color": "#D5DBE3",
+                    "background_background": "classic",
+                    "background_color": "#FFFFFF"
+                  },
+                  "elements": [
+                    {
+                      "id": "c071ada",
+                      "elType": "widget",
+                      "widgetType": "google_maps",
+                      "isInner": false,
+                      "settings": {
+                        "_border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+                        "address": "Hotel Aristocrats Inn",
+                        "zoom": { "unit": "px", "size": 16, "sizes": [] },
+                        "height": { "unit": "px", "size": 420, "sizes": [] },
+                        "border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true }
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "c071adf",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "_title": "Direct Connect",
+                    "container_type": "flex",
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "flex_align_items": "stretch",
+                    "flex_gap": { "unit": "px", "column": "12", "row": "12", "isLinked": true },
+                    "padding": { "unit": "px", "top": "28", "right": "28", "bottom": "28", "left": "28", "isLinked": true },
+                    "border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+                    "width": { "unit": "%", "size": 100, "sizes": [] },
+                    "background_background": "classic",
+                    "background_color": "#F2F6F5",
+                    "padding_mobile": { "unit": "px", "top": "20", "right": "20", "bottom": "20", "left": "20", "isLinked": true }
+                  },
+                  "elements": [
+                    {
+                      "id": "c071adc",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "_border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+                        "title": "Connect with the Front Desk",
+                        "header_size": "h2",
+                        "align": "left",
+                        "title_color": "#2F4F49",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Playfair Display",
+                        "typography_font_size": { "unit": "px", "size": 26, "sizes": [] },
+                        "typography_font_size_mobile": { "unit": "px", "size": 24, "sizes": [] },
+                        "typography_font_weight": "600",
+                        "typography_line_height": { "unit": "em", "size": 1.2, "sizes": [] }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "c071add",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "_border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+                        "editor": "<p>Prefer to chat? Reach the hotel through our official Facebook page.</p>",
+                        "text_color": "#101828",
+                        "align": "left",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Inter",
+                        "typography_font_size": { "unit": "px", "size": 15, "sizes": [] },
+                        "typography_font_weight": "400",
+                        "typography_line_height": { "unit": "em", "size": 1.7, "sizes": [] }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "c071ade",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "_border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+                        "editor": "<p><a href=\"https://www.facebook.com/hotelaristocratsinn/\">Message Us on Facebook</a></p>",
+                        "text_color": "#101828",
+                        "align": "left",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Inter",
+                        "typography_font_size": { "unit": "px", "size": 15, "sizes": [] },
+                        "typography_font_weight": "400",
+                        "typography_line_height": { "unit": "em", "size": 1.7, "sizes": [] },
+                        "_css_classes": "arc-contact-facebook"
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "page_settings": {
+    "template": "elementor_header_footer",
+    "hide_title": "yes",
+    "background_background": "classic",
+    "background_color": "#FFFFFF"
+  },
+  "version": "0.4",
+  "title": "Aristocrats - Contact Us Page",
+  "type": "page"
+}

@@ -33,6 +33,7 @@ class Shortcodes {
 		add_shortcode( 'arc_results', [ $this, 'render_search_results' ] );
 		// add_shortcode( 'arc_room_booking', [ $this, 'render_single_room_booking' ] );
 		add_shortcode( 'arc_track', [ $this, 'render_track_booking' ] );
+		add_shortcode( 'arc_booking_tracker', [ $this, 'render_track_booking' ] );
 		add_shortcode( 'arc_room_meta', [ $this, 'render_room_meta' ] );
 		add_shortcode( 'arc_room_amenities', [ $this, 'render_room_amenities' ] );
 		add_shortcode( 'arc_room_gallery', [ $this, 'render_room_gallery' ] );
@@ -198,7 +199,7 @@ class Shortcodes {
 							<img src="<?php echo esc_url( $thumb_url ); ?>" alt="<?php echo esc_attr( get_the_title( $post_id ) ); ?>" loading="lazy" />
 						</a>
 						<?php if ( ! empty( $cat_name ) ) : ?>
-							<span class="arc-room-badge" style="position: absolute; top: 12px; left: 12px; background: rgba(15,23,42,0.85); color: #fff; padding: 4px 10px; border-radius: 4px; font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px;">
+							<span class="arc-room-badge" style="position: absolute; top: 12px; left: 12px; background: #2F4F49; color: #fff; padding: 4px 10px; border-radius: 4px; font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px;">
 								<?php echo esc_html( $cat_name ); ?>
 							</span>
 						<?php endif; ?>
@@ -328,7 +329,7 @@ class Shortcodes {
 	 * @return string HTML output.
 	 */
 	public function render_search_results(): string {
-		if ( empty( $_GET['check_in'] ) || empty( $_GET['check_out'] ) ) {
+		if ( empty( $_GET['check_in'] ) || empty( $_GET['check_out'] ) || ! is_string( $_GET['check_in'] ) || ! is_string( $_GET['check_out'] ) ) {
 			return '<div class="arc-search-prompt">' .
 				'<p>' . esc_html__( 'Please select your check-in and check-out dates above to search for available rooms.', 'arc-hotel-core' ) . '</p>' .
 				$this->render_search_bar() .
@@ -337,8 +338,8 @@ class Shortcodes {
 
 		$check_in     = sanitize_text_field( wp_unslash( $_GET['check_in'] ) );
 		$check_out    = sanitize_text_field( wp_unslash( $_GET['check_out'] ) );
-		$adults       = isset( $_GET['adults'] ) ? max( 1, absint( $_GET['adults'] ) ) : 2;
-		$children     = isset( $_GET['children'] ) ? absint( $_GET['children'] ) : 0;
+		$adults       = is_string( $_GET['adults'] ?? null ) ? max( 1, absint( $_GET['adults'] ) ) : 2;
+		$children     = is_string( $_GET['children'] ?? null ) ? absint( $_GET['children'] ) : 0;
 		$company_code = Settings::get( 'company_code' );
 
 		$result = Room_Quote::search( $check_in, $check_out, $adults, $children );
@@ -373,50 +374,41 @@ class Shortcodes {
 				$desc      = sanitize_text_field( $room['description'] ?? '' );
 				$amenities = (array) ( $room['amenities'] ?? [] );
 
-				// Normalization fallback from synced post if API row lacks thumb/desc
-				if ( empty( $thumb ) || empty( $desc ) || empty( $amenities ) ) {
-					$synced_posts = get_posts( [
-						'post_type'      => Room_Post_Type::POST_TYPE,
-						'posts_per_page' => 1,
-						'fields'         => 'ids',
-						'meta_query'     => [
-							[ 'key' => '_arc_company_code', 'value' => $company_code ],
-							[
-								'key'     => '_arc_room_type_id',
-								'value'   => $type_id,
-								'compare' => '=',
-							],
-						],
-					] );
+				$synced_posts = get_posts( [
+					'post_type'      => Room_Post_Type::POST_TYPE,
+					'post_status'    => 'publish',
+					'posts_per_page' => 1,
+					'fields'         => 'ids',
+					'meta_query'     => [
+						[ 'key' => '_arc_company_code', 'value' => $company_code ],
+						[ 'key' => '_arc_room_type_id', 'value' => $type_id ],
+					],
+				] );
+				$post_id  = (int) ( $synced_posts[0] ?? 0 );
+				$room_url = $post_id ? get_permalink( $post_id ) : false;
 
-					if ( ! empty( $synced_posts ) ) {
-						$pid = $synced_posts[0];
-						if ( empty( $thumb ) ) {
-							$thumb = get_the_post_thumbnail_url( $pid, 'large' ) ?: get_post_meta( $pid, '_arc_thumbnail_url', true );
-						}
-						if ( empty( $desc ) ) {
-							$p_obj = get_post( $pid );
-							$desc  = wp_strip_all_tags( $p_obj->post_content ?? '' );
-						}
-						if ( empty( $amenities ) ) {
-							$amenities = (array) get_post_meta( $pid, '_arc_amenities', true );
-						}
+				if ( $post_id ) {
+					if ( empty( $thumb ) ) {
+						$thumb = get_the_post_thumbnail_url( $post_id, 'large' ) ?: get_post_meta( $post_id, '_arc_thumbnail_url', true );
+					}
+					if ( empty( $desc ) ) {
+						$desc = wp_strip_all_tags( get_post_field( 'post_content', $post_id, 'raw' ) );
+					}
+					if ( empty( $amenities ) ) {
+						$amenities = (array) get_post_meta( $post_id, '_arc_amenities', true );
 					}
 				}
 
 				$grouped[ $type_id ] = [
-					'roomTypeId'     => $type_id,
 					'roomTypeName'   => $room['roomTypeName'] ?? '',
 					'description'    => $desc,
 					'thumbnailUrl'   => $thumb,
 					'pricePerNight'  => (float) ( $room['pricePerNight'] ?? 0 ),
 					'nights'         => (int) ( $room['nights'] ?? 1 ),
 					'totalPrice'     => (float) ( $room['totalPrice'] ?? 0 ),
-					'maxAdults'      => $max_adults,
-					'maxChildren'    => $max_children,
 					'amenities'      => $amenities,
 					'availableCount' => 1,
-					'sampleRoomId'   => (int) ( $room['roomId'] ?? 0 ),
+					'roomUrl'        => $room_url ? add_query_arg( compact( 'check_in', 'check_out', 'adults', 'children' ), $room_url ) : '',
 				];
 			} else {
 				$grouped[ $type_id ]['availableCount']++;
@@ -467,7 +459,7 @@ class Shortcodes {
 								<span class="arc-amenity-pill"><?php echo esc_html( $amenity ); ?></span>
 							<?php endforeach; ?>
 						</div>
-						<div class="arc-rooms-left" style="color: #059669; font-weight: 600; font-size: 13px; margin-top: 8px;">
+						<div class="arc-rooms-left" style="color: #2F4F49; font-weight: 600; font-size: 13px; margin-top: 8px;">
 							&#10004; <?php printf( esc_html__( '%d rooms currently available for your dates', 'arc-hotel-core' ), absint( $group['availableCount'] ) ); ?>
 						</div>
 					</div>
@@ -486,19 +478,13 @@ class Shortcodes {
 							);
 							?>
 						</div>
-						<form method="post" action="<?php echo esc_url( wc_get_checkout_url() ); ?>" class="arc-book-now-form">
-							<?php wp_nonce_field( 'arc_add_room_to_cart', 'arc_book_nonce' ); ?>
-							<input type="hidden" name="arc_action" value="book_room" />
-							<input type="hidden" name="room_type_id" value="<?php echo esc_attr( $group['roomTypeId'] ); ?>" />
-							<input type="hidden" name="room_id" value="<?php echo esc_attr( $group['sampleRoomId'] ); ?>" />
-							<input type="hidden" name="check_in" value="<?php echo esc_attr( $check_in ); ?>" />
-							<input type="hidden" name="check_out" value="<?php echo esc_attr( $check_out ); ?>" />
-							<input type="hidden" name="adults" value="<?php echo esc_attr( $adults ); ?>" />
-							<input type="hidden" name="children" value="<?php echo esc_attr( $children ); ?>" />
-							<button type="submit" class="arc-btn arc-btn-primary arc-btn-block">
+						<?php if ( $group['roomUrl'] ) : ?>
+							<a href="<?php echo esc_url( $group['roomUrl'] ); ?>" class="arc-btn arc-btn-primary arc-btn-block">
 								<?php esc_html_e( 'Book Now', 'arc-hotel-core' ); ?>
-							</button>
-						</form>
+							</a>
+						<?php else : ?>
+							<p><?php esc_html_e( 'Online booking is not yet available for this room.', 'arc-hotel-core' ); ?></p>
+						<?php endif; ?>
 					</div>
 				</div>
 			<?php endforeach; ?>

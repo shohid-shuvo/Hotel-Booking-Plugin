@@ -16,8 +16,8 @@ class Track_Controller {
 	private static function input( string $key ): string {
 		return isset( $_POST[ $key ] ) && is_string( $_POST[ $key ] ) ? trim( sanitize_text_field( wp_unslash( $_POST[ $key ] ) ) ) : '';
 	}
-	private function lookup( string $reference, string $phone ): ?array {
-		try { $result = ( new Api_Client() )->get( 'api/v1/public-booking/track/' . rawurlencode( $reference ), [], [ 'use_cache' => false ] ); } catch ( \Throwable $error ) { return null; }
+	public static function lookup( string $reference, string $phone, int $retries = 1 ): ?array {
+		try { $result = ( new Api_Client() )->get( 'api/v1/public-booking/track/' . rawurlencode( $reference ), [], [ 'use_cache' => false, 'retries' => $retries ] ); } catch ( \Throwable $error ) { return null; }
 		return $result->ok() && is_array( $result->data() ) ? Guest_Identity::find_booking( $result->data(), $reference, $phone, Settings::get( 'company_code' ) ) : null;
 	}
 	private static function identity( string $operation ): array {
@@ -33,17 +33,20 @@ class Track_Controller {
 	}
 	private static function public_data( array $row ): array {
 		$data = [];
-		foreach ( [ 'bookingNumber', 'status', 'roomType', 'roomNumber', 'paymentStatus' ] as $key ) { $data[ $key ] = sanitize_text_field( $row[ $key ] ?? '' ); }
+		foreach ( [ 'bookingNumber', 'status', 'roomType', 'paymentStatus' ] as $key ) { $data[ $key ] = sanitize_text_field( $row[ $key ] ?? '' ); }
 		foreach ( [ 'checkInDate', 'checkOutDate' ] as $key ) { $data[ $key ] = substr( sanitize_text_field( $row[ $key ] ?? '' ), 0, 10 ); }
 		foreach ( [ 'totalAmount', 'paidAmount', 'dueAmount', 'totalNights' ] as $key ) { $data[ $key ] = (float) ( $row[ $key ] ?? 0 ); }
-		$data['canCancel'] = strtolower( trim( (string) ( $row['status'] ?? '' ) ) ) === 'reserved';
+		$data['canCancel'] = self::can_cancel( $row );
 		return $data;
+	}
+	public static function can_cancel( array $row ): bool {
+		return 'reserved' === strtolower( trim( (string) ( $row['status'] ?? '' ) ) );
 	}
 	public function ajax_track(): void {
 		check_ajax_referer( 'arc_track_booking_action', 'nonce' );
 		nocache_headers();
 		[ $reference, $phone ] = self::identity( 'track' );
-		$row = $this->lookup( $reference, $phone );
+		$row = self::lookup( $reference, $phone );
 		if ( ! $row ) { wp_send_json_error( [ 'message' => __( 'No reservation found matching these details.', 'arc-hotel-core' ) ], 404 ); }
 		wp_send_json_success( self::public_data( $row ) );
 	}
@@ -51,31 +54,56 @@ class Track_Controller {
 		check_ajax_referer( 'arc_cancel_booking_action', 'nonce' );
 		nocache_headers();
 		[ $reference, $phone ] = self::identity( 'cancel' );
-		$key = 'cancel_' . Settings::get( 'company_code' ) . '_' . $reference;
-		if ( ! Database_Lock::acquire( $key ) ) { wp_send_json_error( [ 'message' => __( 'This cancellation is already being checked. Track the booking again.', 'arc-hotel-core' ) ], 409 ); }
+		$reason = isset( $_POST['reason'] ) && is_string( $_POST['reason'] ) ? sanitize_textarea_field( wp_unslash( $_POST['reason'] ) ) : '';
+		$result = self::cancel_booking( $reference, $phone, $reason );
+		if ( $result instanceof \WP_Error ) {
+			wp_send_json_error( [ 'message' => $result->get_error_message() ], (int) $result->get_error_data() );
+		}
+		wp_send_json_success( [ 'message' => __( 'Your reservation is cancelled. Payment refunds are handled separately by the hotel.', 'arc-hotel-core' ) ] );
+	}
+	public static function cancel_booking( string $reference, string $phone, string $reason, ?\WC_Order $owned_order = null ): true|\WP_Error {
+		if ( '' === trim( $reason ) || strlen( $reason ) > 2000 ) {
+			return new \WP_Error( 'invalid_reason', __( 'Please provide a short cancellation reason.', 'arc-hotel-core' ), 400 );
+		}
+		$company = Settings::get( 'company_code' );
+		$key = 'cancel_' . $company . '_' . $reference;
+		if ( ! Database_Lock::acquire( $key ) ) {
+			return new \WP_Error( 'cancellation_in_progress', __( 'This cancellation is already being checked. Track the booking again.', 'arc-hotel-core' ), 409 );
+		}
 		try {
-			$row = $this->lookup( $reference, $phone );
-			if ( ! $row || ! self::public_data( $row )['canCancel'] ) {
-				Database_Lock::release( $key );
-				wp_send_json_error( [ 'message' => __( 'This reservation cannot be cancelled online. Please contact the hotel.', 'arc-hotel-core' ) ], 409 );
-			}
-			$reason = isset( $_POST['reason'] ) && is_string( $_POST['reason'] ) ? sanitize_textarea_field( wp_unslash( $_POST['reason'] ) ) : '';
-			if ( '' === trim( $reason ) || strlen( $reason ) > 2000 ) { Database_Lock::release( $key ); wp_send_json_error( [ 'message' => __( 'Please provide a short cancellation reason.', 'arc-hotel-core' ) ], 400 ); }
-			try { $result = ( new Api_Client() )->post( 'api/v1/public-booking/cancel-reservation-json', [ 'bookingNumber' => $reference, 'phone' => $row['phone'], 'reason' => $reason ] ); } catch ( \Throwable $error ) { $result = \ARC\HotelCore\Api\Api_Result::error( 'CONNECTION_ERROR', 'Cancellation outcome unknown.', 0 ); }
-			if ( ! $result->ok() || true !== $result->data() ) {
-				Database_Lock::release( $key );
-				wp_send_json_error( [ 'message' => __( 'Cancellation could not be confirmed. Track the booking again or contact the hotel before retrying.', 'arc-hotel-core' ) ], 409 );
+			$row = self::lookup( $reference, $phone );
+			if ( ! $row || ! self::can_cancel( $row ) ) {
+				return new \WP_Error( 'not_cancellable', __( 'This reservation cannot be cancelled online. Please contact the hotel.', 'arc-hotel-core' ), 409 );
 			}
 			try {
-			$orders = Order_Query::get_orders( [ 'limit' => 10, 'meta_query' => [ [ 'key' => '_arc_aspnet_reservation_no', 'value' => $reference ], [ 'key' => '_arc_order_type', 'value' => 'room' ] ] ] );
-			foreach ( $orders as $order ) {
-				if ( Guest_Identity::matching_phone( $order->get_billing_phone(), $phone ) && ! in_array( $order->get_status(), [ 'cancelled', 'refunded' ], true ) ) {
-					$order->update_status( 'cancelled', __( 'Guest cancellation confirmed by the hotel API. Any refund must be processed manually.', 'arc-hotel-core' ) );
-				}
+				$result = ( new Api_Client() )->post( 'api/v1/public-booking/cancel-reservation-json', [
+					'bookingNumber' => $reference,
+					'phone'         => (string) ( $row['phone'] ?? $row['guestPhone'] ?? '' ),
+					'reason'        => $reason,
+				] );
+			} catch ( \Throwable $error ) {
+				$result = null;
 			}
-			} catch ( \Throwable $local_error ) { error_log( 'ARC: confirmed cancellation needs local order reconciliation.' ); }
+			if ( ! $result || ! $result->ok() || true !== $result->data() ) {
+				return new \WP_Error( 'cancellation_unconfirmed', __( 'Cancellation could not be confirmed. Track the booking again or contact the hotel before retrying.', 'arc-hotel-core' ), 409 );
+			}
+			try {
+				$orders = $owned_order ? [ $owned_order ] : Order_Query::get_orders( [ 'limit' => 10, 'meta_query' => [ [ 'key' => '_arc_aspnet_reservation_no', 'value' => $reference ], [ 'key' => '_arc_order_type', 'value' => 'room' ] ] ] );
+				foreach ( $orders as $order ) {
+					$booking = (array) $order->get_meta( '_arc_booking' );
+					if ( ! empty( $booking['company_code'] ) && $booking['company_code'] !== $company ) {
+						continue;
+					}
+					if ( Guest_Identity::matching_phone( $order->get_billing_phone(), $phone ) && ! in_array( $order->get_status(), [ 'cancelled', 'refunded' ], true ) ) {
+						$order->update_status( 'cancelled', __( 'Guest cancellation confirmed by the hotel API. Any refund must be processed manually.', 'arc-hotel-core' ) );
+					}
+				}
+			} catch ( \Throwable $error ) {
+				error_log( 'ARC: confirmed cancellation needs local order reconciliation.' );
+			}
+			return true;
+		} finally {
 			Database_Lock::release( $key );
-			wp_send_json_success( [ 'message' => __( 'Your reservation is cancelled. Payment refunds are handled separately by the hotel.', 'arc-hotel-core' ) ] );
-		} finally { Database_Lock::release( $key ); }
+		}
 	}
 }

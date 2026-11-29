@@ -156,8 +156,8 @@ class Checkout_Fields {
 		$adults = $room_item['adults'] ?? 1;
 		$id_val = $checkout ? $checkout->get_value( 'arc_id_number' ) : '';
 		?>
-		<div class="arc-hotel-checkout-section" style="margin-top: 25px; padding: 20px; background: #fff; border: 1px solid #e2e8f0; border-radius: 8px;">
-			<h3 style="margin-top: 0; color: #1e293b;"><?php esc_html_e( 'Guest Details & Identification', 'arc-hotel-core' ); ?></h3>
+		<div class="arc-hotel-checkout-section" style="margin-top: 25px; padding: 20px; background: #fff; border: 1px solid #D5DBE3; border-radius: 8px;">
+			<h3 style="margin-top: 0; color: #2F4F49;"><?php esc_html_e( 'Guest Details & Identification', 'arc-hotel-core' ); ?></h3>
 
 			<p class="form-row form-row-wide validate-required" id="arc_id_number_field">
 				<label for="arc_id_number" class="">
@@ -166,7 +166,7 @@ class Checkout_Fields {
 				<span class="woocommerce-input-wrapper">
 					<input type="text" class="input-text" name="arc_id_number" id="arc_id_number" placeholder="<?php esc_attr_e( 'e.g. 10/13/17-digit NID or Passport number', 'arc-hotel-core' ); ?>" value="<?php echo esc_attr( $id_val ); ?>" required />
 				</span>
-				<small style="color: #64748b;"><?php esc_html_e( 'Required by Bangladesh hotel regulations for check-in verification.', 'arc-hotel-core' ); ?></small>
+				<small style="color: #475467;"><?php esc_html_e( 'Required by Bangladesh hotel regulations for check-in verification.', 'arc-hotel-core' ); ?></small>
 			</p>
 
 			<?php if ( $adults > 1 ) : ?>

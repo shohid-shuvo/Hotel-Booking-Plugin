@@ -9,8 +9,8 @@
 
 namespace ARC\HotelCore\Cache;
 
-use ARC\HotelCore\Cart\Cart_Guard;
 use ARC\HotelCore\Booking\Room_Quote;
+use ARC\HotelCore\Elementor\Room_Booking_Form;
 
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;
@@ -50,7 +50,7 @@ class Cache_Safety {
 		}
 
 		// Hotel state-changing requests or live search query parameters
-		if ( isset( $_GET['check_in'] ) || isset( $_GET['booking_number'] ) || isset( $_GET['arc_clear_cart'] ) || isset( $_POST['arc_action'] ) ) {
+		if ( isset( $_GET['check_in'] ) || isset( $_GET['booking_number'] ) || isset( $_GET['arc_err'] ) || isset( $_GET['arc_clear_cart'] ) || isset( $_POST['arc_action'] ) ) {
 			return true;
 		}
 
@@ -233,7 +233,7 @@ class Cache_Safety {
 	 */
 	public function rest_get_fresh_nonces(): \WP_REST_Response {
 		$data = [
-			'book_nonce'  => wp_create_nonce( 'arc_book_room' ),
+			'book_nonce'  => wp_create_nonce( Room_Booking_Form::ACTION ),
 			'track_nonce' => wp_create_nonce( 'arc_track_booking_action' ),
 			'cancel_nonce' => wp_create_nonce( 'arc_cancel_booking_action' ),
 		];

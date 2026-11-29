@@ -44,7 +44,6 @@ class Email_Manager {
 		}
 
 		$booking_no   = $order->get_meta( '_arc_aspnet_reservation_no' );
-		$room_no      = $order->get_meta( '_arc_aspnet_room_number' );
 		$booking_info = (array) $order->get_meta( '_arc_booking' );
 		$raw_id       = (string) $order->get_meta( '_arc_id_number' );
 		$masked_id    = strlen( $raw_id ) > 4 ? str_repeat( '•', strlen( $raw_id ) - 4 ) . substr( $raw_id, -4 ) : $raw_id;
@@ -60,9 +59,6 @@ class Email_Manager {
 			echo "OFFICIAL HOTEL RESERVATION DETAILS\n";
 			echo "========================================\n";
 			echo "Booking Reference: " . ( $booking_no ?: 'Pending Sync' ) . "\n";
-			if ( ! empty( $room_no ) ) {
-				echo "Room Number: " . $room_no . "\n";
-			}
 			echo "Dates: " . ( $booking_info['check_in'] ?? '' ) . " to " . ( $booking_info['check_out'] ?? '' ) . " (" . ( $booking_info['nights'] ?? 1 ) . " nights)\n";
 			echo "Guests: " . ( $booking_info['adults'] ?? 1 ) . " Adults, " . ( $booking_info['children'] ?? 0 ) . " Children\n";
 			echo "Guest ID: " . $masked_id . "\n";
@@ -84,22 +80,16 @@ class Email_Manager {
 			return;
 		}
 		?>
-		<div style="margin: 25px 0; padding: 20px; border: 2px solid #0284c7; border-radius: 8px; background-color: #f8fafc; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
-			<h3 style="color: #0369a1; margin-top: 0; margin-bottom: 15px; border-bottom: 1px solid #e2e8f0; padding-bottom: 8px;">
+		<div style="margin: 25px 0; padding: 20px; border: 2px solid #2F4F49; border-radius: 8px; background-color: #F2F6F5; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
+			<h3 style="color: #2F4F49; margin-top: 0; margin-bottom: 15px; border-bottom: 1px solid #D5DBE3; padding-bottom: 8px;">
 				<?php esc_html_e( 'Official Hotel Reservation Details', 'arc-hotel-core' ); ?>
 			</h3>
 
-			<table style="width: 100%; border-collapse: collapse; font-size: 14px; color: #334155;">
+			<table style="width: 100%; border-collapse: collapse; font-size: 14px; color: #101828;">
 				<tr>
 					<td style="padding: 6px 0; width: 40%;"><strong><?php esc_html_e( 'Official Booking Reference:', 'arc-hotel-core' ); ?></strong></td>
-					<td style="padding: 6px 0;"><strong style="color: #0f172a; font-size: 16px;"><?php echo esc_html( $booking_no ?: 'Processing with Hotel...' ); ?></strong></td>
+					<td style="padding: 6px 0;"><strong style="color: #101828; font-size: 16px;"><?php echo esc_html( $booking_no ?: 'Processing with Hotel...' ); ?></strong></td>
 				</tr>
-				<?php if ( ! empty( $room_no ) ) : ?>
-					<tr>
-						<td style="padding: 6px 0;"><strong><?php esc_html_e( 'Assigned Room:', 'arc-hotel-core' ); ?></strong></td>
-						<td style="padding: 6px 0;"><?php echo esc_html( $room_no ); ?></td>
-					</tr>
-				<?php endif; ?>
 				<tr>
 					<td style="padding: 6px 0;"><strong><?php esc_html_e( 'Stay Dates:', 'arc-hotel-core' ); ?></strong></td>
 					<td style="padding: 6px 0;"><?php echo esc_html( ( $booking_info['check_in'] ?? '' ) . ' to ' . ( $booking_info['check_out'] ?? '' ) . ' (' . ( $booking_info['nights'] ?? 1 ) . ' nights)' ); ?></td>
@@ -134,7 +124,7 @@ class Email_Manager {
 			</table>
 
 			<?php if ( ! empty( $policy ) ) : ?>
-				<div style="margin-top: 15px; padding-top: 10px; border-top: 1px dashed #cbd5e1; font-size: 12px; color: #64748b;">
+				<div style="margin-top: 15px; padding-top: 10px; border-top: 1px dashed #D5DBE3; font-size: 12px; color: #101828;">
 					<strong><?php esc_html_e( 'Cancellation Policy:', 'arc-hotel-core' ); ?></strong> <?php echo esc_html( $policy ); ?>
 				</div>
 			<?php endif; ?>

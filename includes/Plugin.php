@@ -12,8 +12,10 @@ use ARC\HotelCore\Api\Api_Logger;
 use ARC\HotelCore\Rooms\Room_Post_Type;
 use ARC\HotelCore\Rooms\Room_Sync;
 use ARC\HotelCore\Cart\Cart_Guard;
+use ARC\HotelCore\Cart\Cart_Presentation;
 use ARC\HotelCore\Checkout\Checkout_Fields;
 use ARC\HotelCore\Checkout\Checkout_Validation;
+use ARC\HotelCore\Account\MyAccount;
 use ARC\HotelCore\Payment\Gateway_Filter;
 use ARC\HotelCore\Booking\Reservation_Sync;
 use ARC\HotelCore\Admin\Order_Meta_Box;
@@ -139,6 +141,7 @@ class Plugin {
 		if ( class_exists( 'WooCommerce' ) ) {
 		// Cart Guard & Price Authority
 		( new Cart_Guard() )->init();
+		( new Cart_Presentation() )->init();
 
 		// Cache Safety for Full-Page Cache Plugins
 		( new \ARC\HotelCore\Cache\Cache_Safety() )->init();
@@ -146,6 +149,7 @@ class Plugin {
 		// Checkout Mode, Scoped Fields, and Anti-Double-Booking Validation
 		( new Checkout_Fields() )->init();
 		( new Checkout_Validation() )->init();
+		( new MyAccount() )->init();
 
 		// Payment Gateways & Filtering
 		( new Gateway_Filter() )->init();
@@ -215,6 +219,7 @@ class Plugin {
 		}
 
 		// Clear rewrite rules
+		delete_option( MyAccount::REWRITE_OPTION );
 		flush_rewrite_rules();
 	}
 
@@ -245,13 +250,12 @@ class Plugin {
 	 * @return int Product ID.
 	 */
 	public static function ensure_room_container_product(): int {
-		if ( ! class_exists( 'WC_Product_Simple' ) ) {
+		if ( ! class_exists( 'WC_Product_Simple' ) || ! function_exists( 'wc_get_product' ) ) {
 			return 0;
 		}
 
-		// Check if product already exists
 		$existing_id = (int) get_option( 'arc_room_product_id', 0 );
-		if ( $existing_id > 0 && get_post( $existing_id ) ) {
+		if ( $existing_id > 0 && self::is_room_container_product( wc_get_product( $existing_id ) ) ) {
 			return $existing_id;
 		}
 
@@ -259,7 +263,8 @@ class Plugin {
 		$query = new \WP_Query( [
 			'post_type'      => 'product',
 			'post_status'    => 'publish',
-			'posts_per_page' => 1,
+			'posts_per_page' => -1,
+			'post__not_in'   => [ $existing_id ],
 			'fields'         => 'ids',
 			'meta_query'     => [
 				[
@@ -269,10 +274,11 @@ class Plugin {
 			],
 		] );
 
-		if ( ! empty( $query->posts ) ) {
-			$found_id = (int) $query->posts[0];
-			update_option( 'arc_room_product_id', $found_id, 'no' );
-			return $found_id;
+		foreach ( $query->posts as $found_id ) {
+			if ( self::is_room_container_product( wc_get_product( $found_id ) ) ) {
+				update_option( 'arc_room_product_id', (int) $found_id, 'no' );
+				return (int) $found_id;
+			}
 		}
 
 		// Ensure category 'hotel-rooms' exists
@@ -292,22 +298,39 @@ class Plugin {
 		$product->set_virtual( true );
 		$product->set_sold_individually( true );
 		$product->set_tax_status( 'none' );
-		$product->set_price( 0 );
-		$product->set_regular_price( 0 );
+		$product->set_manage_stock( false );
+		$product->set_stock_status( 'instock' );
+		$product->set_price( '0' );
+		$product->set_regular_price( '0' );
+		$product->update_meta_data( '_is_hotel_room', 'yes' );
 		$product->set_description( 'Auto-generated container product for hotel room reservations.' );
 
 		if ( $cat_id > 0 ) {
 			$product->set_category_ids( [ $cat_id ] );
 		}
 
-		$product_id = $product->save();
+		try {
+			$product_id = $product->save();
+		} catch ( \WC_Data_Exception $exception ) {
+			return 0;
+		}
 
 		if ( $product_id ) {
-			update_post_meta( $product_id, '_is_hotel_room', 'yes' );
 			update_option( 'arc_room_product_id', $product_id, 'no' );
 		}
 
 		return (int) $product_id;
+	}
+
+	private static function is_room_container_product( $product ): bool {
+		return $product instanceof \WC_Product_Simple
+			&& 'yes' === $product->get_meta( '_is_hotel_room', true, 'edit' )
+			&& 'publish' === $product->get_status( 'edit' )
+			&& 'hidden' === $product->get_catalog_visibility( 'edit' )
+			&& $product->get_virtual( 'edit' )
+			&& '' !== $product->get_price( 'edit' )
+			&& ! $product->get_manage_stock( 'edit' )
+			&& 'instock' === $product->get_stock_status( 'edit' );
 	}
 
 	/**

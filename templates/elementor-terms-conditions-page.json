@@ -1,0 +1,647 @@
+{
+  "title": "Aristocrats - Terms & Conditions Page",
+  "type": "page",
+  "version": "0.4",
+  "page_settings": {
+    "template": "elementor_header_footer",
+    "hide_title": "yes",
+    "background_background": "classic",
+    "background_color": "#FFFFFF"
+  },
+  "content": [
+    {
+      "id": "961bfba",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "_title": "Aristocrats Terms & Conditions Page",
+        "container_type": "flex",
+        "content_width": "full",
+        "flex_direction": "column",
+        "flex_align_items": "stretch",
+        "flex_gap": { "unit": "px", "column": "0", "row": "0", "isLinked": true },
+        "padding": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+        "border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+        "width": { "unit": "%", "size": 100, "sizes": [] },
+        "css_classes": "arc-policy-page",
+        "background_background": "classic",
+        "background_color": "#FFFFFF",
+        "custom_css": "selector, selector *, selector::before, selector::after, selector *::before, selector *::after { border-radius: 0px !important; }\nselector .arc-policy-card { max-inline-size: 920px; min-inline-size: 0; }\nselector .arc-policy-card .elementor-widget-text-editor { max-inline-size: 74ch; }\nselector .elementor-widget-text-editor :is(p, ul) { margin: 0; }\nselector .elementor-widget-text-editor ul { padding-inline-start: 1.35em; }\nselector .elementor-widget-text-editor :is(p, ul) + :is(p, ul) { margin-block-start: 12px; }\nselector .elementor-widget-text-editor li + li { margin-block-start: 6px; }\nselector .elementor-widget-text-editor a:any-link { text-decoration: underline; text-underline-offset: 0.2em; overflow-wrap: anywhere; }\nselector .elementor-widget-text-editor a:is(:hover, :active, :focus-visible) { text-decoration-thickness: 2px; }\nselector .elementor-widget-text-editor a:focus-visible { outline: 2px solid var(--arc-text-dark, #101828); outline-offset: 3px; }\nselector .arc-policy-hero a:any-link { color: #FFFFFF; }\nselector .arc-policy-hero a:focus-visible { outline-color: #FFFFFF; }\nselector .arc-policy-card a:any-link { color: var(--arc-brand-slate, #2F4F49); }\nselector .arc-policy-card a:is(:hover, :active) { color: var(--arc-brand-slate-dark, #1E3531); }\nselector .arc-policy-refund a:any-link { color: var(--arc-primary-red-hover, #A3161B); }\nselector .arc-policy-refund a:is(:hover, :active) { color: var(--arc-text-dark, #101828); }\nselector #cancellation-refund-policy { scroll-margin-block-start: 96px; }"
+      },
+      "elements": [
+        {
+          "id": "8faade8",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "_title": "Architectural Hero",
+            "container_type": "flex",
+            "content_width": "boxed",
+            "flex_direction": "column",
+            "flex_align_items": "stretch",
+            "flex_gap": { "unit": "px", "column": "20", "row": "20", "isLinked": true },
+            "padding": { "unit": "px", "top": "78", "right": "24", "bottom": "82", "left": "24", "isLinked": false },
+            "border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+            "boxed_width": { "unit": "px", "size": 1200, "sizes": [] },
+            "html_tag": "section",
+            "background_background": "classic",
+            "background_color": "#2F4F49",
+            "flex_gap_mobile": { "unit": "px", "column": "16", "row": "16", "isLinked": true },
+            "padding_tablet": { "unit": "px", "top": "66", "right": "24", "bottom": "70", "left": "24", "isLinked": false },
+            "padding_mobile": { "unit": "px", "top": "52", "right": "20", "bottom": "56", "left": "20", "isLinked": false },
+            "border_border": "solid",
+            "border_width": { "unit": "px", "top": "0", "right": "0", "bottom": "4", "left": "0", "isLinked": false },
+            "border_color": "#C81E24",
+            "css_classes": "arc-policy-hero"
+          },
+          "elements": [
+            {
+              "id": "c4ee68b",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "_border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+                "title": "ARISTOCRATS",
+                "header_size": "span",
+                "align": "left",
+                "title_color": "#FFFFFF",
+                "typography_typography": "custom",
+                "typography_font_family": "Inter",
+                "typography_font_size": { "unit": "px", "size": 12, "sizes": [] },
+                "typography_font_weight": "600",
+                "typography_line_height": { "unit": "em", "size": 1.5, "sizes": [] },
+                "typography_letter_spacing": { "unit": "px", "size": 2.5, "sizes": [] }
+              },
+              "elements": []
+            },
+            {
+              "id": "f7001e0",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "_border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+                "title": "Terms & Conditions",
+                "header_size": "h1",
+                "align": "left",
+                "title_color": "#FFFFFF",
+                "typography_typography": "custom",
+                "typography_font_family": "Playfair Display",
+                "typography_font_size": { "unit": "px", "size": 64, "sizes": [] },
+                "typography_font_size_tablet": { "unit": "px", "size": 50, "sizes": [] },
+                "typography_font_size_mobile": { "unit": "px", "size": 40, "sizes": [] },
+                "typography_font_weight": "600",
+                "typography_line_height": { "unit": "em", "size": 1.2, "sizes": [] }
+              },
+              "elements": []
+            },
+            {
+              "id": "ab7c925",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "_border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+                "editor": "<p>Reservation guidelines, house rules, and cancellation policy for Hotel Aristocrats Inn</p>",
+                "text_color": "#FFFFFF",
+                "align": "left",
+                "typography_typography": "custom",
+                "typography_font_family": "Inter",
+                "typography_font_size": { "unit": "px", "size": 17, "sizes": [] },
+                "typography_font_weight": "400",
+                "typography_line_height": { "unit": "em", "size": 1.7, "sizes": [] }
+              },
+              "elements": []
+            },
+            {
+              "id": "f4b20ee",
+              "elType": "widget",
+              "widgetType": "divider",
+              "isInner": false,
+              "settings": {
+                "_border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+                "style": "solid",
+                "color": "#FFFFFF",
+                "weight": { "unit": "px", "size": 2, "sizes": [] },
+                "width": { "unit": "px", "size": 64, "sizes": [] },
+                "align": "left",
+                "gap": { "unit": "px", "size": 0, "sizes": [] },
+                "border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true }
+              },
+              "elements": []
+            },
+            {
+              "id": "cf58152",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "_border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+                "editor": "<p><a href=\"#cancellation-refund-policy\">Jump to Cancellation &amp; Refund Policy</a></p>",
+                "text_color": "#FFFFFF",
+                "align": "left",
+                "typography_typography": "custom",
+                "typography_font_family": "Inter",
+                "typography_font_size": { "unit": "px", "size": 13, "sizes": [] },
+                "typography_font_weight": "600",
+                "typography_line_height": { "unit": "em", "size": 1.7, "sizes": [] },
+                "_css_classes": "arc-policy-hero-note"
+              },
+              "elements": []
+            }
+          ]
+        },
+        {
+          "id": "f69d0ce",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "_title": "Policy Content",
+            "container_type": "flex",
+            "content_width": "boxed",
+            "flex_direction": "column",
+            "flex_align_items": "center",
+            "flex_gap": { "unit": "px", "column": "0", "row": "0", "isLinked": true },
+            "padding": { "unit": "px", "top": "64", "right": "24", "bottom": "64", "left": "24", "isLinked": false },
+            "boxed_width": { "unit": "px", "size": 1200, "sizes": [] },
+            "padding_mobile": { "unit": "px", "top": "40", "right": "20", "bottom": "40", "left": "20", "isLinked": false },
+            "background_background": "classic",
+            "background_color": "#F2F6F5",
+            "border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true }
+          },
+          "elements": [
+            {
+              "id": "c1dbc82",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "_title": "Policy Card",
+                "container_type": "flex",
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_align_items": "stretch",
+                "flex_gap": { "unit": "px", "column": "24", "row": "24", "isLinked": true },
+                "padding": { "unit": "px", "top": "32", "right": "32", "bottom": "32", "left": "32", "isLinked": true },
+                "width": { "unit": "%", "size": 100, "sizes": [] },
+                "html_tag": "article",
+                "css_classes": "arc-policy-card",
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "flex_gap_mobile": { "unit": "px", "column": "20", "row": "20", "isLinked": true },
+                "padding_mobile": { "unit": "px", "top": "20", "right": "20", "bottom": "20", "left": "20", "isLinked": true },
+                "border_border": "solid",
+                "border_width": { "unit": "px", "top": "1", "right": "1", "bottom": "1", "left": "1", "isLinked": true },
+                "border_color": "#D5DBE3",
+                "border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true }
+              },
+              "elements": [
+                {
+                  "id": "05acc00",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "_title": "Reservations & Check-In / Check-Out",
+                    "container_type": "flex",
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "flex_align_items": "stretch",
+                    "flex_gap": { "unit": "px", "column": "14", "row": "14", "isLinked": true },
+                    "padding": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+                    "html_tag": "section",
+                    "flex_gap_mobile": { "unit": "px", "column": "12", "row": "12", "isLinked": true },
+                    "border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true }
+                  },
+                  "elements": [
+                    {
+                      "id": "4dbca3e",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "_border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+                        "title": "Reservations & Check-In / Check-Out",
+                        "header_size": "h2",
+                        "align": "left",
+                        "title_color": "#2F4F49",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Playfair Display",
+                        "typography_font_size": { "unit": "px", "size": 38, "sizes": [] },
+                        "typography_font_size_tablet": { "unit": "px", "size": 34, "sizes": [] },
+                        "typography_font_size_mobile": { "unit": "px", "size": 30, "sizes": [] },
+                        "typography_font_weight": "600",
+                        "typography_line_height": { "unit": "em", "size": 1.2, "sizes": [] }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "46b3be6",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "_border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+                        "editor": "<ul><li><strong>Standard check-in:</strong> 2:00 PM / 14:00</li><li><strong>Standard check-out:</strong> 11:00 AM / 11:00</li></ul><p>Early check-in and late check-out are subject to availability. Please arrange either with the front desk.</p>",
+                        "text_color": "#101828",
+                        "align": "left",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Inter",
+                        "typography_font_size": { "unit": "px", "size": 15, "sizes": [] },
+                        "typography_font_weight": "400",
+                        "typography_line_height": { "unit": "em", "size": 1.7, "sizes": [] }
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "561a41d",
+                  "elType": "widget",
+                  "widgetType": "divider",
+                  "isInner": false,
+                  "settings": {
+                    "_border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+                    "style": "solid",
+                    "color": "#2F4F49",
+                    "weight": { "unit": "px", "size": 1, "sizes": [] },
+                    "width": { "unit": "px", "size": 64, "sizes": [] },
+                    "align": "left",
+                    "gap": { "unit": "px", "size": 0, "sizes": [] },
+                    "border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "70ae4a2",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "_title": "Mandatory Guest Identification",
+                    "container_type": "flex",
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "flex_align_items": "stretch",
+                    "flex_gap": { "unit": "px", "column": "14", "row": "14", "isLinked": true },
+                    "padding": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+                    "html_tag": "section",
+                    "flex_gap_mobile": { "unit": "px", "column": "12", "row": "12", "isLinked": true },
+                    "border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true }
+                  },
+                  "elements": [
+                    {
+                      "id": "cf68b6b",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "_border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+                        "title": "Mandatory Guest Identification",
+                        "header_size": "h2",
+                        "align": "left",
+                        "title_color": "#2F4F49",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Playfair Display",
+                        "typography_font_size": { "unit": "px", "size": 38, "sizes": [] },
+                        "typography_font_size_tablet": { "unit": "px", "size": 34, "sizes": [] },
+                        "typography_font_size_mobile": { "unit": "px", "size": 30, "sizes": [] },
+                        "typography_font_weight": "600",
+                        "typography_line_height": { "unit": "em", "size": 1.2, "sizes": [] }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "02e4bd2",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "_border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+                        "editor": "<p>All adult guests must present a valid government-issued National ID (NID) or passport at the reception desk upon check-in.</p>",
+                        "text_color": "#101828",
+                        "align": "left",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Inter",
+                        "typography_font_size": { "unit": "px", "size": 15, "sizes": [] },
+                        "typography_font_weight": "400",
+                        "typography_line_height": { "unit": "em", "size": 1.7, "sizes": [] }
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "4d6009f",
+                  "elType": "widget",
+                  "widgetType": "divider",
+                  "isInner": false,
+                  "settings": {
+                    "_border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+                    "style": "solid",
+                    "color": "#2F4F49",
+                    "weight": { "unit": "px", "size": 1, "sizes": [] },
+                    "width": { "unit": "px", "size": 64, "sizes": [] },
+                    "align": "left",
+                    "gap": { "unit": "px", "size": 0, "sizes": [] },
+                    "border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "b50b83f",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "_title": "Rates, Taxes & Payment Terms",
+                    "container_type": "flex",
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "flex_align_items": "stretch",
+                    "flex_gap": { "unit": "px", "column": "14", "row": "14", "isLinked": true },
+                    "padding": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+                    "html_tag": "section",
+                    "flex_gap_mobile": { "unit": "px", "column": "12", "row": "12", "isLinked": true },
+                    "border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true }
+                  },
+                  "elements": [
+                    {
+                      "id": "bda449a",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "_border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+                        "title": "Rates, Taxes & Payment Terms",
+                        "header_size": "h2",
+                        "align": "left",
+                        "title_color": "#2F4F49",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Playfair Display",
+                        "typography_font_size": { "unit": "px", "size": 38, "sizes": [] },
+                        "typography_font_size_tablet": { "unit": "px", "size": 34, "sizes": [] },
+                        "typography_font_size_mobile": { "unit": "px", "size": 30, "sizes": [] },
+                        "typography_font_weight": "600",
+                        "typography_line_height": { "unit": "em", "size": 1.2, "sizes": [] }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "24fc83c",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "_border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+                        "editor": "<p>Room rates are quoted in Bangladeshi taka (BDT). Before paying, review the applicable taxes, fees, and total shown at checkout.</p><p>A successful online advance deposit or full payment immediately confirms a reservation for an available room.</p>",
+                        "text_color": "#101828",
+                        "align": "left",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Inter",
+                        "typography_font_size": { "unit": "px", "size": 15, "sizes": [] },
+                        "typography_font_weight": "400",
+                        "typography_line_height": { "unit": "em", "size": 1.7, "sizes": [] }
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "c210b30",
+                  "elType": "widget",
+                  "widgetType": "divider",
+                  "isInner": false,
+                  "settings": {
+                    "_border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+                    "style": "solid",
+                    "color": "#2F4F49",
+                    "weight": { "unit": "px", "size": 1, "sizes": [] },
+                    "width": { "unit": "px", "size": 64, "sizes": [] },
+                    "align": "left",
+                    "gap": { "unit": "px", "size": 0, "sizes": [] },
+                    "border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "73742ba",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "_title": "Cancellation, Modification & Refund Policy",
+                    "container_type": "flex",
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "flex_align_items": "stretch",
+                    "flex_gap": { "unit": "px", "column": "14", "row": "14", "isLinked": true },
+                    "padding": { "unit": "px", "top": "24", "right": "24", "bottom": "24", "left": "24", "isLinked": true },
+                    "html_tag": "section",
+                    "flex_gap_mobile": { "unit": "px", "column": "12", "row": "12", "isLinked": true },
+                    "css_classes": "arc-policy-refund",
+                    "background_background": "classic",
+                    "background_color": "#FDF2F2",
+                    "border_border": "solid",
+                    "border_width": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "4", "isLinked": false },
+                    "border_color": "#A3161B",
+                    "padding_mobile": { "unit": "px", "top": "20", "right": "16", "bottom": "20", "left": "16", "isLinked": false },
+                    "border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true }
+                  },
+                  "elements": [
+                    {
+                      "id": "58733dd",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "_border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+                        "title": "Cancellation, Modification & Refund Policy",
+                        "header_size": "h2",
+                        "align": "left",
+                        "title_color": "#A3161B",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Playfair Display",
+                        "typography_font_size": { "unit": "px", "size": 38, "sizes": [] },
+                        "typography_font_size_tablet": { "unit": "px", "size": 34, "sizes": [] },
+                        "typography_font_size_mobile": { "unit": "px", "size": 30, "sizes": [] },
+                        "typography_font_weight": "600",
+                        "typography_line_height": { "unit": "em", "size": 1.2, "sizes": [] },
+                        "_element_id": "cancellation-refund-policy"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "64e0395",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "_border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+                        "editor": "<ul><li><strong>Free cancellation:</strong> Cancel at least 48 hours before your scheduled check-in time to avoid a cancellation charge.</li><li><strong>Booking changes:</strong> Changes are subject to availability and may affect your rate.</li><li><strong>Late cancellations and no-shows:</strong> Cancelling less than 48 hours before check-in or not arriving may incur a one-night charge.</li><li><strong>Online refunds:</strong> We process approved online refunds within 7–10 working days of approval.</li></ul><p>For help with a cancellation, booking change, or refund, email <a href=\"mailto:info@hotelaristocratsinn.com\">info@hotelaristocratsinn.com</a> with your booking reference. If applicable law or your confirmed booking terms provide a shorter refund deadline or more favorable terms, those take precedence.</p>",
+                        "text_color": "#101828",
+                        "align": "left",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Inter",
+                        "typography_font_size": { "unit": "px", "size": 15, "sizes": [] },
+                        "typography_font_weight": "400",
+                        "typography_line_height": { "unit": "em", "size": 1.7, "sizes": [] }
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "61bc03d",
+                  "elType": "widget",
+                  "widgetType": "divider",
+                  "isInner": false,
+                  "settings": {
+                    "_border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+                    "style": "solid",
+                    "color": "#2F4F49",
+                    "weight": { "unit": "px", "size": 1, "sizes": [] },
+                    "width": { "unit": "px", "size": 64, "sizes": [] },
+                    "align": "left",
+                    "gap": { "unit": "px", "size": 0, "sizes": [] },
+                    "border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "ff593cb",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "_title": "House Rules & Conduct",
+                    "container_type": "flex",
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "flex_align_items": "stretch",
+                    "flex_gap": { "unit": "px", "column": "14", "row": "14", "isLinked": true },
+                    "padding": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+                    "html_tag": "section",
+                    "flex_gap_mobile": { "unit": "px", "column": "12", "row": "12", "isLinked": true },
+                    "border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true }
+                  },
+                  "elements": [
+                    {
+                      "id": "6cae31f",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "_border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+                        "title": "House Rules & Conduct",
+                        "header_size": "h2",
+                        "align": "left",
+                        "title_color": "#2F4F49",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Playfair Display",
+                        "typography_font_size": { "unit": "px", "size": 38, "sizes": [] },
+                        "typography_font_size_tablet": { "unit": "px", "size": 34, "sizes": [] },
+                        "typography_font_size_mobile": { "unit": "px", "size": 30, "sizes": [] },
+                        "typography_font_weight": "600",
+                        "typography_line_height": { "unit": "em", "size": 1.2, "sizes": [] }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "c9042e5",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "_border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+                        "editor": "<ul><li>Weapons, illegal substances, and pets are prohibited on hotel premises.</li><li>Check with the front desk before bringing outside food onto the premises.</li><li>Guests are responsible for damage to hotel property caused by them or their visitors.</li></ul>",
+                        "text_color": "#101828",
+                        "align": "left",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Inter",
+                        "typography_font_size": { "unit": "px", "size": 15, "sizes": [] },
+                        "typography_font_weight": "400",
+                        "typography_line_height": { "unit": "em", "size": 1.7, "sizes": [] }
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "2b9681e",
+                  "elType": "widget",
+                  "widgetType": "divider",
+                  "isInner": false,
+                  "settings": {
+                    "_border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+                    "style": "solid",
+                    "color": "#2F4F49",
+                    "weight": { "unit": "px", "size": 1, "sizes": [] },
+                    "width": { "unit": "px", "size": 64, "sizes": [] },
+                    "align": "left",
+                    "gap": { "unit": "px", "size": 0, "sizes": [] },
+                    "border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "153d140",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "_title": "Restaurant & Online Food Orders",
+                    "container_type": "flex",
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "flex_align_items": "stretch",
+                    "flex_gap": { "unit": "px", "column": "14", "row": "14", "isLinked": true },
+                    "padding": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+                    "html_tag": "section",
+                    "flex_gap_mobile": { "unit": "px", "column": "12", "row": "12", "isLinked": true },
+                    "border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true }
+                  },
+                  "elements": [
+                    {
+                      "id": "d9af2e2",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "_border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+                        "title": "Restaurant & Online Food Orders",
+                        "header_size": "h2",
+                        "align": "left",
+                        "title_color": "#2F4F49",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Playfair Display",
+                        "typography_font_size": { "unit": "px", "size": 38, "sizes": [] },
+                        "typography_font_size_tablet": { "unit": "px", "size": 34, "sizes": [] },
+                        "typography_font_size_mobile": { "unit": "px", "size": 30, "sizes": [] },
+                        "typography_font_weight": "600",
+                        "typography_line_height": { "unit": "em", "size": 1.2, "sizes": [] }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "eabde2e",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "_border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+                        "editor": "<p>We prepare orders fresh and deliver within designated zones only. You may cancel a food order only before the kitchen starts preparing it. This does not limit any rights under applicable law.</p>",
+                        "text_color": "#101828",
+                        "align": "left",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Inter",
+                        "typography_font_size": { "unit": "px", "size": 15, "sizes": [] },
+                        "typography_font_weight": "400",
+                        "typography_line_height": { "unit": "em", "size": 1.7, "sizes": [] }
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

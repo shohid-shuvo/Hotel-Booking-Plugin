@@ -1,0 +1,527 @@
+{
+  "content": [
+    {
+      "id": "ac71a01",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "_title": "Account Hero",
+        "content_width": "boxed",
+        "container_type": "flex",
+        "flex_direction": "column",
+        "boxed_width": {"unit":"px","size":1200,"sizes":[]},
+        "html_tag": "section",
+        "flex_align_items": "center",
+        "flex_gap": {"unit":"px","column":"12","row":"12","isLinked":true,"size":12},
+        "background_background": "classic",
+        "background_color": "#2F4F49",
+        "padding": {"unit":"px","top":"48","right":"24","bottom":"44","left":"24","isLinked":false},
+        "padding_mobile": {"unit":"px","top":"34","right":"20","bottom":"32","left":"20","isLinked":false},
+        "custom_css": "selector { background-color: var(--arc-brand-slate, #2F4F49); }"
+      },
+      "elements": [
+        {
+          "id": "ac71a02",
+          "elType": "widget",
+          "widgetType": "heading",
+          "isInner": false,
+          "settings": {
+            "title": "My Account & Reservations",
+            "header_size": "h1",
+            "align": "center",
+            "title_color": "#FFFFFF",
+            "typography_typography": "custom",
+            "typography_font_family": "Playfair Display",
+            "typography_font_size": {"unit":"px","size":46,"sizes":[]},
+            "typography_font_weight": "600",
+            "typography_line_height": {"unit":"em","size":1.2,"sizes":[]},
+            "typography_font_size_tablet": {"unit":"px","size":38,"sizes":[]},
+            "typography_font_size_mobile": {"unit":"px","size":31,"sizes":[]}
+          },
+          "elements": []
+        },
+        {
+          "id": "ac71a03",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "isInner": false,
+          "settings": {
+            "editor": "<p>Manage your hotel room bookings, restaurant food orders, and guest profile</p>",
+            "align": "center",
+            "text_color": "#FFFFFF",
+            "typography_typography": "custom",
+            "typography_font_family": "Inter",
+            "typography_font_size": {"unit":"px","size":16,"sizes":[]},
+            "typography_font_weight": "400",
+            "typography_line_height": {"unit":"em","size":1.65,"sizes":[]},
+            "custom_css": "selector p { margin: 0; }"
+          },
+          "elements": []
+        },
+        {
+          "id": "ac71a04",
+          "elType": "widget",
+          "widgetType": "divider",
+          "isInner": false,
+          "settings": {
+            "style": "solid",
+            "align": "center",
+            "width": {"unit":"%","size":56,"sizes":[]},
+            "color": "#C81E24",
+            "weight": {"unit":"px","size":3,"sizes":[]},
+            "gap": {"unit":"px","size":3,"sizes":[]},
+            "_attributes": "aria-hidden|true",
+            "custom_css": "selector .elementor-divider-separator { max-width: 56px; border-color: var(--arc-primary-red, #C81E24); }"
+          },
+          "elements": []
+        }
+      ]
+    },
+    {
+      "id": "ac71b01",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "_title": "Account Dashboard",
+        "content_width": "boxed",
+        "container_type": "flex",
+        "flex_direction": "column",
+        "boxed_width": {"unit":"px","size":1200,"sizes":[]},
+        "html_tag": "section",
+        "flex_gap": {"unit":"px","column":"0","row":"0","isLinked":true,"size":0},
+        "background_background": "classic",
+        "background_color": "#F2F6F5",
+        "padding": {"unit":"px","top":"42","right":"24","bottom":"46","left":"24","isLinked":false},
+        "padding_mobile": {"unit":"px","top":"26","right":"16","bottom":"30","left":"16","isLinked":false},
+        "custom_css": "selector { background-color: var(--arc-sage-tint, #F2F6F5); }"
+      },
+      "elements": [
+        {
+          "id": "ac71b02",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "_title": "WooCommerce Account Panel",
+            "content_width": "full",
+            "container_type": "flex",
+            "flex_direction": "column",
+            "_element_id": "arc-account-dashboard",
+            "background_background": "classic",
+            "background_color": "#FFFFFF",
+            "border_border": "solid",
+            "border_color": "#D5DBE3",
+            "border_width": {"unit":"px","top":"1","right":"1","bottom":"1","left":"1","isLinked":true},
+            "border_radius": {"unit":"px","top":"16","right":"16","bottom":"16","left":"16","isLinked":true},
+            "padding": {"unit":"px","top":"32","right":"32","bottom":"32","left":"32","isLinked":true},
+            "padding_mobile": {"unit":"px","top":"18","right":"16","bottom":"18","left":"16","isLinked":false},
+            "custom_css": "selector { min-width: 0; color: var(--arc-text-dark, #101828); box-shadow: 0 10px 30px rgba(30, 53, 49, 0.08); }"
+          },
+          "elements": [
+            {
+              "id": "ac71b03",
+              "elType": "widget",
+              "widgetType": "shortcode",
+              "isInner": false,
+              "settings": {
+                "shortcode": "[woocommerce_my_account]"
+              },
+              "elements": []
+            }
+          ]
+        },
+        {
+          "id": "ac71c01",
+          "elType": "widget",
+          "widgetType": "off-canvas",
+          "isInner": false,
+          "settings": {
+            "_title": "Logout Confirmation",
+            "_element_id": "arc-logout-offcanvas",
+            "editing_mode": "",
+            "entrance_animation": "fadeIn",
+            "exit_animation": "fadeIn",
+            "prevent_scroll": "yes",
+            "custom_css": "selector {\n  --e-off-canvas-width: min(32rem, calc(100vw - 2rem));\n  --e-off-canvas-height: auto;\n  --e-off-canvas-justify-content: center;\n  --e-off-canvas-align-items: center;\n  --e-off-canvas-animation-duration: 0.25s;\n}\nselector .e-off-canvas__content {\n  max-height: calc(100vh - 2rem);\n  max-height: calc(100dvh - 2rem);\n  border-radius: 16px;\n  background: #FFFFFF;\n  box-shadow: 0 20px 56px rgba(30, 53, 49, 0.24);\n}\nselector .arc-logout-buttons > .elementor-widget-button { flex: 1 1 0; min-width: 0; }\nselector .arc-logout-buttons .elementor-button { min-height: 44px; }\nselector #arc-logout-stay .elementor-button { color: var(--arc-brand-slate, #2F4F49); background: #FFFFFF; border-color: var(--arc-brand-slate, #2F4F49); }\nselector #arc-logout-stay .elementor-button:is(:hover, :active) { background: var(--arc-sage-tint, #F2F6F5); }\nselector #arc-logout-confirm .elementor-button { color: #FFFFFF; background: var(--arc-primary-red, #C81E24); border-color: transparent; }\nselector #arc-logout-confirm .elementor-button:is(:hover, :active) { background: var(--arc-primary-red-hover, #A3161B); }\nselector .elementor-button:focus-visible { outline: 2px solid var(--arc-brand-slate-dark, #1E3531); outline-offset: 3px; }\nselector #arc-logout-confirm .elementor-button:focus-visible { box-shadow: 0 0 0 3px #FFFFFF; }\n@media (prefers-reduced-motion: reduce) { selector { --e-off-canvas-animation-duration: 0.001s; } }"
+          },
+          "elements": [
+            {
+              "id": "ac71c02",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "_title": "Confirmation Card",
+                "content_width": "full",
+                "container_type": "flex",
+                "flex_direction": "column",
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "flex_gap": {"unit":"px","column":"18","row":"18","isLinked":true,"size":18},
+                "padding": {"unit":"px","top":"30","right":"28","bottom":"28","left":"28","isLinked":false},
+                "padding_mobile": {"unit":"px","top":"24","right":"16","bottom":"20","left":"16","isLinked":false}
+              },
+              "elements": [
+                {
+                  "id": "ac71c03",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "isInner": false,
+                  "settings": {
+                    "title": "Confirm Logout",
+                    "header_size": "h2",
+                    "align": "left",
+                    "title_color": "#2F4F49",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Playfair Display",
+                    "typography_font_size": {"unit":"px","size":30,"sizes":[]},
+                    "typography_font_weight": "600",
+                    "typography_line_height": {"unit":"em","size":1.2,"sizes":[]},
+                    "_element_id": "arc-logout-title",
+                    "typography_font_size_mobile": {"unit":"px","size":26,"sizes":[]}
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "ac71c04",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "_title": "Logout Notice",
+                    "content_width": "full",
+                    "container_type": "flex",
+                    "flex_direction": "column",
+                    "background_background": "classic",
+                    "background_color": "#FDF2F2",
+                    "border_radius": {"unit":"px","top":"8","right":"8","bottom":"8","left":"8","isLinked":true},
+                    "padding": {"unit":"px","top":"12","right":"14","bottom":"12","left":"14","isLinked":false},
+                    "custom_css": "selector { background-color: var(--arc-surface-tint, #FDF2F2); }"
+                  },
+                  "elements": [
+                    {
+                      "id": "ac71c05",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p>Are you sure you want to log out of your Aristocrats account? Any unsaved changes will be lost.</p>",
+                        "align": "left",
+                        "text_color": "#101828",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Inter",
+                        "typography_font_size": {"unit":"px","size":15,"sizes":[]},
+                        "typography_font_weight": "400",
+                        "typography_line_height": {"unit":"em","size":1.65,"sizes":[]},
+                        "custom_css": "selector p { margin: 0; }",
+                        "_element_id": "arc-logout-description"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "ac71c06",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "_title": "Logout Actions",
+                    "content_width": "full",
+                    "container_type": "flex",
+                    "flex_direction": "row",
+                    "css_classes": "arc-logout-buttons",
+                    "flex_align_items": "stretch",
+                    "flex_gap": {"unit":"px","column":"10","row":"10","isLinked":true,"size":10}
+                  },
+                  "elements": [
+                    {
+                      "id": "ac71c07",
+                      "elType": "widget",
+                      "widgetType": "button",
+                      "isInner": false,
+                      "settings": {
+                        "_element_id": "arc-logout-stay",
+                        "text": "Stay Logged In",
+                        "align": "justify",
+                        "size": "md",
+                        "link": {"url":"#","is_external":"","nofollow":"","custom_attributes":""},
+                        "typography_typography": "custom",
+                        "typography_font_family": "Inter",
+                        "typography_font_size": {"unit":"px","size":15,"sizes":[]},
+                        "typography_font_weight": "600",
+                        "typography_line_height": {"unit":"em","size":1.4,"sizes":[]},
+                        "button_text_color": "#2F4F49",
+                        "background_color": "#FFFFFF",
+                        "hover_color": "#2F4F49",
+                        "button_background_hover_color": "#F2F6F5",
+                        "border_border": "solid",
+                        "border_color": "#2F4F49",
+                        "border_width": {"unit":"px","top":"1","right":"1","bottom":"1","left":"1","isLinked":true},
+                        "border_radius": {"unit":"px","top":"8","right":"8","bottom":"8","left":"8","isLinked":true},
+                        "text_padding": {"unit":"px","top":"12","right":"16","bottom":"12","left":"16","isLinked":false}
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "ac71c08",
+                      "elType": "widget",
+                      "widgetType": "button",
+                      "isInner": false,
+                      "settings": {
+                        "_element_id": "arc-logout-confirm",
+                        "text": "Yes, Log Out",
+                        "align": "justify",
+                        "size": "md",
+                        "link": {"url":"#","is_external":"","nofollow":"","custom_attributes":""},
+                        "typography_typography": "custom",
+                        "typography_font_family": "Inter",
+                        "typography_font_size": {"unit":"px","size":15,"sizes":[]},
+                        "typography_font_weight": "600",
+                        "typography_line_height": {"unit":"em","size":1.4,"sizes":[]},
+                        "button_text_color": "#FFFFFF",
+                        "background_color": "#C81E24",
+                        "hover_color": "#FFFFFF",
+                        "button_background_hover_color": "#A3161B",
+                        "border_border": "solid",
+                        "border_color": "#C81E24",
+                        "border_width": {"unit":"px","top":"1","right":"1","bottom":"1","left":"1","isLinked":true},
+                        "border_radius": {"unit":"px","top":"8","right":"8","bottom":"8","left":"8","isLinked":true},
+                        "text_padding": {"unit":"px","top":"12","right":"16","bottom":"12","left":"16","isLinked":false}
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ac71b04",
+          "elType": "widget",
+          "widgetType": "html",
+          "isInner": false,
+          "settings": {
+            "_title": "WooCommerce Logout Handler",
+            "html": "<script>\n(() => {\n  const init = () => {\n    const dashboard = document.getElementById('arc-account-dashboard');\n    const widget = document.getElementById('arc-logout-offcanvas');\n    const dialog = widget?.querySelector('.e-off-canvas');\n    const cancel = widget?.querySelector('#arc-logout-stay .elementor-button');\n    const confirm = widget?.querySelector('#arc-logout-confirm .elementor-button');\n    if (!dashboard || !dialog || !cancel || !confirm || !widget.dataset.id || widget.dataset.arcLogoutBound) return;\n\n    widget.dataset.arcLogoutBound = 'true';\n    dialog.setAttribute('aria-labelledby', 'arc-logout-title');\n    dialog.setAttribute('aria-describedby', 'arc-logout-description');\n    confirm.removeAttribute('href');\n\n    let trigger = null;\n    const isOpen = () => dialog.getAttribute('aria-hidden') === 'false';\n    const runAction = (mode, event) => {\n      const actions = window.elementorFrontend?.utils?.urlActions;\n      if (typeof actions?.createActionHash !== 'function' || typeof actions.runAction !== 'function') return;\n      const hash = actions.createActionHash('off_canvas:' + mode, { id: widget.dataset.id, displayMode: mode });\n      actions.runAction(hash, event);\n    };\n\n    dashboard.addEventListener('click', (event) => {\n      if (event.defaultPrevented || event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;\n      const link = event.target.closest?.('a[href*=\"customer-logout\"], .woocommerce-MyAccount-navigation-link--customer-logout a[href]');\n      if (!link || !dashboard.contains(link)) return;\n      const href = link.getAttribute('href');\n      if (!href) return;\n      let url;\n      try {\n        url = new URL(href, document.baseURI);\n      } catch {\n        return;\n      }\n      if (url.origin !== window.location.origin || url.protocol !== window.location.protocol || !url.searchParams.get('_wpnonce')) return;\n      if (isOpen()) {\n        event.preventDefault();\n        return;\n      }\n\n      confirm.setAttribute('href', href);\n      runAction('open', event);\n      if (!isOpen()) {\n        confirm.removeAttribute('href');\n        return;\n      }\n      event.preventDefault();\n      trigger = link;\n      trigger.setAttribute('aria-haspopup', 'dialog');\n      trigger.setAttribute('aria-controls', dialog.id);\n      trigger.setAttribute('aria-expanded', 'true');\n      cancel.focus({ preventScroll: true });\n    });\n\n    cancel.addEventListener('click', (event) => {\n      event.preventDefault();\n      runAction('close', event);\n    });\n\n    dialog.addEventListener('keydown', (event) => {\n      if (!isOpen() || event.key !== 'Tab') return;\n      if (event.shiftKey ? document.activeElement === cancel : document.activeElement === confirm) {\n        event.preventDefault();\n        (event.shiftKey ? confirm : cancel).focus();\n      }\n    });\n\n    new MutationObserver(() => {\n      if (!trigger || isOpen()) return;\n      confirm.removeAttribute('href');\n      trigger.setAttribute('aria-expanded', 'false');\n      trigger.focus({ preventScroll: true });\n      trigger = null;\n    }).observe(dialog, { attributes: true, attributeFilter: ['aria-hidden'] });\n  };\n\n  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init, { once: true });\n  else init();\n})();\n</script>",
+            "custom_css": "selector { display: none; }"
+          },
+          "elements": []
+        }
+      ]
+    },
+    {
+      "id": "ac71d01",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "_title": "Guest Support & Quick Help",
+        "content_width": "boxed",
+        "container_type": "flex",
+        "flex_direction": "column",
+        "boxed_width": {"unit":"px","size":1200,"sizes":[]},
+        "html_tag": "section",
+        "flex_gap": {"unit":"px","column":"20","row":"20","isLinked":true,"size":20},
+        "background_background": "classic",
+        "background_color": "#FFFFFF",
+        "padding": {"unit":"px","top":"40","right":"24","bottom":"52","left":"24","isLinked":false},
+        "padding_mobile": {"unit":"px","top":"26","right":"16","bottom":"36","left":"16","isLinked":false}
+      },
+      "elements": [
+        {
+          "id": "ac71d02",
+          "elType": "widget",
+          "widgetType": "heading",
+          "isInner": false,
+          "settings": {
+            "title": "Guest Support & Quick Help",
+            "header_size": "h2",
+            "align": "left",
+            "title_color": "#2F4F49",
+            "typography_typography": "custom",
+            "typography_font_family": "Playfair Display",
+            "typography_font_size": {"unit":"px","size":32,"sizes":[]},
+            "typography_font_weight": "600",
+            "typography_line_height": {"unit":"em","size":1.2,"sizes":[]},
+            "typography_font_size_mobile": {"unit":"px","size":27,"sizes":[]}
+          },
+          "elements": []
+        },
+        {
+          "id": "ac71d03",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "_title": "Support Cards",
+            "content_width": "full",
+            "container_type": "flex",
+            "flex_direction": "row",
+            "flex_direction_mobile": "column",
+            "flex_align_items": "stretch",
+            "flex_gap": {"unit":"px","column":"16","row":"16","isLinked":true,"size":16},
+            "custom_css": "selector > .e-con { flex: 1 1 0; min-width: 0; }\n@media (max-width: 767px) { selector > .e-con { flex: 1 1 auto; } }"
+          },
+          "elements": [
+            {
+              "id": "ac71d04",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "_title": "Instant Booking Voucher Access",
+                "content_width": "full",
+                "container_type": "flex",
+                "flex_direction": "column",
+                "background_background": "classic",
+                "background_color": "#F2F6F5",
+                "border_border": "solid",
+                "border_color": "#D5DBE3",
+                "border_width": {"unit":"px","top":"1","right":"1","bottom":"1","left":"1","isLinked":true},
+                "border_radius": {"unit":"px","top":"12","right":"12","bottom":"12","left":"12","isLinked":true},
+                "padding": {"unit":"px","top":"22","right":"20","bottom":"22","left":"20","isLinked":false}
+              },
+              "elements": [
+                {
+                  "id": "ac71d05",
+                  "elType": "widget",
+                  "widgetType": "icon-box",
+                  "isInner": false,
+                  "settings": {
+                    "selected_icon": {"value":"fas fa-file-alt","library":"fa-solid"},
+                    "view": "default",
+                    "position": "top",
+                    "text_align": "left",
+                    "title_size": "h3",
+                    "title_text": "Instant Booking Voucher Access",
+                    "description_text": "Open confirmed hotel booking vouchers from Hotel Bookings whenever you need them.",
+                    "primary_color": "#2F4F49",
+                    "title_color": "#2F4F49",
+                    "description_color": "#101828",
+                    "icon_size": {"unit":"px","size":23,"sizes":[]},
+                    "icon_space": {"unit":"px","size":12,"sizes":[]},
+                    "title_bottom_space": {"unit":"px","size":6,"sizes":[]},
+                    "title_typography_typography": "custom",
+                    "title_typography_font_family": "Inter",
+                    "title_typography_font_size": {"unit":"px","size":18,"sizes":[]},
+                    "title_typography_font_weight": "600",
+                    "title_typography_line_height": {"unit":"em","size":1.4,"sizes":[]},
+                    "description_typography_typography": "custom",
+                    "description_typography_font_family": "Inter",
+                    "description_typography_font_size": {"unit":"px","size":14,"sizes":[]},
+                    "description_typography_font_weight": "400",
+                    "description_typography_line_height": {"unit":"em","size":1.65,"sizes":[]}
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "ac71d06",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "_title": "Flexible Reservation Management",
+                "content_width": "full",
+                "container_type": "flex",
+                "flex_direction": "column",
+                "background_background": "classic",
+                "background_color": "#F2F6F5",
+                "border_border": "solid",
+                "border_color": "#D5DBE3",
+                "border_width": {"unit":"px","top":"1","right":"1","bottom":"1","left":"1","isLinked":true},
+                "border_radius": {"unit":"px","top":"12","right":"12","bottom":"12","left":"12","isLinked":true},
+                "padding": {"unit":"px","top":"22","right":"20","bottom":"22","left":"20","isLinked":false}
+              },
+              "elements": [
+                {
+                  "id": "ac71d07",
+                  "elType": "widget",
+                  "widgetType": "icon-box",
+                  "isInner": false,
+                  "settings": {
+                    "selected_icon": {"value":"fas fa-calendar-alt","library":"fa-solid"},
+                    "view": "default",
+                    "position": "top",
+                    "text_align": "left",
+                    "title_size": "h3",
+                    "title_text": "Flexible Reservation Management",
+                    "description_text": "Review upcoming stays and check whether a reservation can be cancelled online.",
+                    "primary_color": "#2F4F49",
+                    "title_color": "#2F4F49",
+                    "description_color": "#101828",
+                    "icon_size": {"unit":"px","size":23,"sizes":[]},
+                    "icon_space": {"unit":"px","size":12,"sizes":[]},
+                    "title_bottom_space": {"unit":"px","size":6,"sizes":[]},
+                    "title_typography_typography": "custom",
+                    "title_typography_font_family": "Inter",
+                    "title_typography_font_size": {"unit":"px","size":18,"sizes":[]},
+                    "title_typography_font_weight": "600",
+                    "title_typography_line_height": {"unit":"em","size":1.4,"sizes":[]},
+                    "description_typography_typography": "custom",
+                    "description_typography_font_family": "Inter",
+                    "description_typography_font_size": {"unit":"px","size":14,"sizes":[]},
+                    "description_typography_font_weight": "400",
+                    "description_typography_line_height": {"unit":"em","size":1.65,"sizes":[]}
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "ac71d08",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "_title": "24/7 Front Desk & Order Support",
+                "content_width": "full",
+                "container_type": "flex",
+                "flex_direction": "column",
+                "background_background": "classic",
+                "background_color": "#F2F6F5",
+                "border_border": "solid",
+                "border_color": "#D5DBE3",
+                "border_width": {"unit":"px","top":"1","right":"1","bottom":"1","left":"1","isLinked":true},
+                "border_radius": {"unit":"px","top":"12","right":"12","bottom":"12","left":"12","isLinked":true},
+                "padding": {"unit":"px","top":"22","right":"20","bottom":"22","left":"20","isLinked":false}
+              },
+              "elements": [
+                {
+                  "id": "ac71d09",
+                  "elType": "widget",
+                  "widgetType": "icon-box",
+                  "isInner": false,
+                  "settings": {
+                    "selected_icon": {"value":"fas fa-headset","library":"fa-solid"},
+                    "view": "default",
+                    "position": "top",
+                    "text_align": "left",
+                    "title_size": "h3",
+                    "title_text": "24/7 Front Desk & Order Support",
+                    "description_text": "Contact the front desk for help with a reservation, payment, or restaurant order.",
+                    "primary_color": "#2F4F49",
+                    "title_color": "#2F4F49",
+                    "description_color": "#101828",
+                    "icon_size": {"unit":"px","size":23,"sizes":[]},
+                    "icon_space": {"unit":"px","size":12,"sizes":[]},
+                    "title_bottom_space": {"unit":"px","size":6,"sizes":[]},
+                    "title_typography_typography": "custom",
+                    "title_typography_font_family": "Inter",
+                    "title_typography_font_size": {"unit":"px","size":18,"sizes":[]},
+                    "title_typography_font_weight": "600",
+                    "title_typography_line_height": {"unit":"em","size":1.4,"sizes":[]},
+                    "description_typography_typography": "custom",
+                    "description_typography_font_family": "Inter",
+                    "description_typography_font_size": {"unit":"px","size":14,"sizes":[]},
+                    "description_typography_font_weight": "400",
+                    "description_typography_line_height": {"unit":"em","size":1.65,"sizes":[]}
+                  },
+                  "elements": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "page_settings": {"template":"elementor_header_footer","hide_title":"yes","background_background":"classic","background_color":"#FFFFFF"},
+  "version": "0.4",
+  "title": "Aristocrats — My Account & Reservations",
+  "type": "page"
+}

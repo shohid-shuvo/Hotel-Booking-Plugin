@@ -79,6 +79,10 @@ class Cart_Guard {
 		return false;
 	}
 
+	public static function food_conflict_message(): string {
+		return __( 'You cannot book a hotel room while restaurant food items are in your cart. Please remove the food items and try again.', 'arc-hotel-core' );
+	}
+
 	/**
 	 * Handle Book Room POST submission.
 	 *
@@ -101,6 +105,11 @@ class Cart_Guard {
 		 */
 		if ( ! $nonce_valid ) {
 			wc_add_notice( __( 'Security token expired. Please try searching again.', 'arc-hotel-core' ), 'error' );
+			return;
+		}
+
+		if ( self::cart_has_food() ) {
+			wc_add_notice( self::food_conflict_message(), 'error' );
 			return;
 		}
 
@@ -257,10 +266,6 @@ class Cart_Guard {
 	 * @return void
 	 */
 	public function override_cart_price( \WC_Cart $cart ): void {
-		if ( is_admin() && ! defined( 'DOING_AJAX' ) ) {
-			return;
-		}
-
 		foreach ( $cart->get_cart() as $cart_item_key => $cart_item ) {
 			if ( ! empty( $cart_item['arc_room']['total_price'] ) ) {
 				$total_price = (float) $cart_item['arc_room']['total_price'];

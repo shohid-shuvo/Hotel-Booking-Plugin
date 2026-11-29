@@ -201,9 +201,15 @@ class Settings_Page {
 			];
 		}
 		?>
-		<div class="wrap arc-settings-wrap" style="max-width: 1200px;">
+		<style>
+.arc-settings-wrap .button-primary{background:var(--arc-primary-red,#C81E24)!important;color:#FFFFFF!important;border-color:var(--arc-primary-red-hover,#A3161B)}
+.arc-settings-wrap .button-primary:hover{background:var(--arc-primary-red-hover,#A3161B)!important;color:#FFFFFF!important}
+.arc-settings-wrap .button:focus-visible{outline:2px solid var(--arc-text-dark,#101828);outline-offset:4px;box-shadow:0 0 0 2px #FFFFFF}
+.arc-settings-wrap #arc-hero-sync-btn{border-color:#FFFFFF!important}
+.arc-settings-wrap #arc-hero-sync-btn:focus-visible{outline-color:#FFFFFF;box-shadow:0 0 0 1px #FFFFFF}
+</style><div class="wrap arc-settings-wrap" style="max-width: 1200px;">
 			<h1 style="display: flex; align-items: center; gap: 10px; margin-bottom: 5px;">
-				<span class="dashicons dashicons-building" style="font-size: 30px; width: 30px; height: 30px; color: #1e3a8a;"></span>
+				<span class="dashicons dashicons-building" style="font-size: 30px; width: 30px; height: 30px; color: #2F4F49;"></span>
 				<?php esc_html_e( 'Hotel Management — Core Settings', 'arc-hotel-core' ); ?>
 			</h1>
 			<p class="description" style="margin-bottom: 15px;">
@@ -241,10 +247,10 @@ class Settings_Page {
 			<?php endif; ?>
 
 			<!-- Live Connected Hotel Status Card -->
-			<div style="background: linear-gradient(135deg, #0f172a, #1e3a8a); color: #fff; padding: 22px 26px; border-radius: 8px; margin: 15px 0 25px; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.15);">
+			<div style="background: linear-gradient(135deg, #1E3531, #2F4F49); color: #fff; padding: 22px 26px; border-radius: 8px; margin: 15px 0 25px; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.15);">
 				<div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 20px;">
 					<div>
-						<span style="background: #10b981; color: #fff; padding: 3px 10px; border-radius: 20px; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">
+						<span style="background: #C81E24; color: #fff; padding: 3px 10px; border-radius: 20px; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">
 							● <?php esc_html_e( 'Cloud API Connected', 'arc-hotel-core' ); ?> &bull; Tenant: <?php echo esc_html( $settings['company_code'] ); ?>
 						</span>
 						<h2 style="color: #fff; margin: 10px 0 6px; font-size: 24px; font-weight: 700;">
@@ -261,17 +267,17 @@ class Settings_Page {
 
 					<div style="display: flex; gap: 15px; align-items: center;">
 						<!-- Categories Count -->
-						<div style="background: rgba(255,255,255,0.12); padding: 10px 16px; border-radius: 6px; text-align: center; border: 1px solid rgba(255,255,255,0.1);">
+						<div style="background: #2F4F49; padding: 10px 16px; border-radius: 6px; text-align: center; border: 1px solid rgba(255,255,255,0.1);">
 							<span style="font-size: 24px; font-weight: 700; display: block; line-height: 1;"><?php echo absint( $categories_count ); ?></span>
 							<span style="font-size: 11px; text-transform: uppercase; opacity: 0.85;"><?php esc_html_e( 'Categories', 'arc-hotel-core' ); ?></span>
 						</div>
 						<!-- Physical Rooms Count -->
-						<div style="background: rgba(255,255,255,0.12); padding: 10px 16px; border-radius: 6px; text-align: center; border: 1px solid rgba(255,255,255,0.1);">
-							<span style="font-size: 24px; font-weight: 700; display: block; line-height: 1; color: #34d399;"><?php echo absint( $total_inventory ); ?></span>
+						<div style="background: #2F4F49; padding: 10px 16px; border-radius: 6px; text-align: center; border: 1px solid rgba(255,255,255,0.1);">
+							<span style="font-size: 24px; font-weight: 700; display: block; line-height: 1; color: #FFFFFF;"><?php echo absint( $total_inventory ); ?></span>
 							<span style="font-size: 11px; text-transform: uppercase; opacity: 0.85;"><?php esc_html_e( 'Total Rooms', 'arc-hotel-core' ); ?></span>
 						</div>
 
-						<button type="button" id="arc-hero-sync-btn" class="button button-primary button-hero" style="background: #10b981; border-color: #059669; font-weight: 600; display: inline-flex; align-items: center; gap: 6px; height: 42px;">
+						<button type="button" id="arc-hero-sync-btn" class="button button-primary button-hero" style="color: #FFFFFF; background: #C81E24; border-color: #A3161B; font-weight: 600; display: inline-flex; align-items: center; gap: 6px; height: 42px;">
 							<span class="dashicons dashicons-update" style="margin-top: 4px;"></span>
 							<?php esc_html_e( 'Sync Rooms Now', 'arc-hotel-core' ); ?>
 						</button>
@@ -283,7 +289,7 @@ class Settings_Page {
 					<div style="margin-top: 15px; padding-top: 12px; border-top: 1px solid rgba(255,255,255,0.15); display: flex; gap: 12px; flex-wrap: wrap; font-size: 12px;">
 						<span style="opacity: 0.8; font-weight: 600;"><?php esc_html_e( 'Inventory Breakdown:', 'arc-hotel-core' ); ?></span>
 						<?php foreach ( $category_breakdown as $cb ) : ?>
-							<span style="background: rgba(255,255,255,0.15); padding: 2px 10px; border-radius: 12px;">
+							<span style="background: #2F4F49; padding: 2px 10px; border-radius: 12px;">
 								<strong><?php echo esc_html( $cb['title'] ); ?>:</strong> <?php printf( esc_html__( '%d physical rooms', 'arc-hotel-core' ), absint( $cb['count'] ) ); ?> (<?php echo esc_html( Settings::format_price( $cb['price'] ) ); ?>/night)
 							</span>
 						<?php endforeach; ?>
@@ -293,12 +299,12 @@ class Settings_Page {
 
 			<div style="display: flex; gap: 24px; flex-wrap: wrap;">
 				<!-- Left Form Panel -->
-				<div style="flex: 2; min-width: 500px; background: #fff; padding: 25px; border: 1px solid #e2e8f0; border-radius: 8px; box-shadow: 0 1px 3px rgba(0,0,0,0.05);">
+				<div style="flex: 2; min-width: 500px; background: #fff; padding: 25px; border: 1px solid #D5DBE3; border-radius: 8px; box-shadow: 0 1px 3px rgba(0,0,0,0.05);">
 					<form method="post" action="">
 						<?php wp_nonce_field( 'arc_save_settings_action', 'arc_save_settings_nonce' ); ?>
 
 						<!-- 1. Tenant Authentication -->
-						<h2 style="font-size: 17px; border-bottom: 2px solid #f1f5f9; padding-bottom: 8px; margin-top: 0; color: #1e293b;">
+						<h2 style="font-size: 17px; border-bottom: 2px solid #F2F6F5; padding-bottom: 8px; margin-top: 0; color: #2F4F49;">
 							&#128273; <?php esc_html_e( '1. Hotel Company Code (Tenant ID)', 'arc-hotel-core' ); ?>
 						</h2>
 						<table class="form-table" role="presentation">
@@ -307,12 +313,12 @@ class Settings_Page {
 									<label for="company_code"><strong><?php esc_html_e( 'Company Code', 'arc-hotel-core' ); ?></strong></label>
 								</th>
 								<td>
-									<input type="text" name="company_code" id="company_code" value="<?php echo esc_attr( Settings::get( 'company_code' ) ); ?>" class="regular-text" style="font-size: 16px; font-weight: bold; letter-spacing: 1px; color: #1e3a8a;" required />
+									<input type="text" name="company_code" id="company_code" value="<?php echo esc_attr( Settings::get( 'company_code' ) ); ?>" class="regular-text" style="font-size: 16px; font-weight: bold; letter-spacing: 1px; color: #2F4F49;" required />
 									<p class="description" style="margin-top: 6px;">
 										<?php esc_html_e( 'The unique hotel property code registered in the central Hotel Management System (e.g. GPH01). Whenever this code is changed and saved, the plugin automatically switches to that hotel and syncs all of its room categories, inventory, and rates.', 'arc-hotel-core' ); ?>
 									</p>
 									<?php if ( defined( 'ARC_COMPANY_CODE' ) && ! empty( ARC_COMPANY_CODE ) ) : ?>
-										<p style="color: #059669; font-weight: 600; margin: 4px 0 0;">
+										<p style="color: #2F4F49; font-weight: 600; margin: 4px 0 0;">
 											&#10004; <?php printf( esc_html__( 'Overridden in wp-config.php via ARC_COMPANY_CODE = "%s"', 'arc-hotel-core' ), esc_html( ARC_COMPANY_CODE ) ); ?>
 										</p>
 									<?php endif; ?>
@@ -321,7 +327,7 @@ class Settings_Page {
 							<tr>
 								<th scope="row"><?php esc_html_e( 'API Connection', 'arc-hotel-core' ); ?></th>
 								<td>
-									<span style="color: #059669; font-weight: 600;">● <?php echo esc_html( ! empty( $hotel_info['_verified'] ) ? __( 'Hotel Profile Verified (HTTPS)', 'arc-hotel-core' ) : __( 'Use Test API Connection to verify setup', 'arc-hotel-core' ) ); ?></span>
+									<span style="color: #2F4F49; font-weight: 600;">● <?php echo esc_html( ! empty( $hotel_info['_verified'] ) ? __( 'Hotel Profile Verified (HTTPS)', 'arc-hotel-core' ) : __( 'Use Test API Connection to verify setup', 'arc-hotel-core' ) ); ?></span>
 									<p class="description"><?php esc_html_e( 'Backend API endpoints are securely locked internally to prevent accidental client disruption.', 'arc-hotel-core' ); ?></p>
 								</td>
 							</tr>
@@ -329,14 +335,14 @@ class Settings_Page {
 								<tr>
 									<th scope="row"><?php esc_html_e( 'Mock Test Mode', 'arc-hotel-core' ); ?></th>
 									<td>
-										<span style="background: #fef3c7; color: #92400e; padding: 3px 8px; border-radius: 4px; font-weight: 700; font-size: 12px;"><?php esc_html_e( 'MOCK FIXTURES MODE ACTIVE', 'arc-hotel-core' ); ?></span>
+										<span style="background: #FDF2F2; color: #A3161B; padding: 3px 8px; border-radius: 4px; font-weight: 700; font-size: 12px;"><?php esc_html_e( 'MOCK FIXTURES MODE ACTIVE', 'arc-hotel-core' ); ?></span>
 									</td>
 								</tr>
 							<?php endif; ?>
 						</table>
 
 						<!-- 2. Website Booking Limits & Search -->
-						<h2 style="font-size: 17px; border-bottom: 2px solid #f1f5f9; padding-bottom: 8px; margin-top: 30px; color: #1e293b;">
+						<h2 style="font-size: 17px; border-bottom: 2px solid #F2F6F5; padding-bottom: 8px; margin-top: 30px; color: #2F4F49;">
 							&#128197; <?php esc_html_e( '2. Website Booking & Stay Rules', 'arc-hotel-core' ); ?>
 						</h2>
 						<table class="form-table" role="presentation">
@@ -380,7 +386,7 @@ class Settings_Page {
 						</table>
 
 						<!-- 3. Payment Gateways & Policies -->
-						<h2 style="font-size: 17px; border-bottom: 2px solid #f1f5f9; padding-bottom: 8px; margin-top: 30px; color: #1e293b;">
+						<h2 style="font-size: 17px; border-bottom: 2px solid #F2F6F5; padding-bottom: 8px; margin-top: 30px; color: #2F4F49;">
 							&#128179; <?php esc_html_e( '3. Checkout & Payment Options', 'arc-hotel-core' ); ?>
 						</h2>
 						<table class="form-table" role="presentation">
@@ -424,7 +430,7 @@ class Settings_Page {
 						</table>
 
 						<!-- 4. Automation -->
-						<h2 style="font-size: 17px; border-bottom: 2px solid #f1f5f9; padding-bottom: 8px; margin-top: 30px; color: #1e293b;">
+						<h2 style="font-size: 17px; border-bottom: 2px solid #F2F6F5; padding-bottom: 8px; margin-top: 30px; color: #2F4F49;">
 							&#9881; <?php esc_html_e( '4. Synchronization Schedule & Cache', 'arc-hotel-core' ); ?>
 						</h2>
 						<table class="form-table" role="presentation">
@@ -442,7 +448,7 @@ class Settings_Page {
 							</tr>
 						</table>
 
-						<div style="margin-top: 25px; padding-top: 15px; border-top: 1px solid #e2e8f0; display: flex; align-items: center; justify-content: space-between;">
+						<div style="margin-top: 25px; padding-top: 15px; border-top: 1px solid #D5DBE3; display: flex; align-items: center; justify-content: space-between;">
 							<label>
 								<input type="checkbox" name="arc_trigger_sync_on_save" value="1" checked />
 								<strong><?php esc_html_e( 'Immediately synchronize room categories upon saving', 'arc-hotel-core' ); ?></strong>
@@ -468,31 +474,31 @@ class Settings_Page {
 					$wc_healthy     = $wc_installed && $container_ok && $checkout_ok;
 					?>
 					<!-- WooCommerce Integration Health Card -->
-					<div style="background: #fff; padding: 22px; border: 1px solid #e2e8f0; border-radius: 8px; box-shadow: 0 1px 3px rgba(0,0,0,0.05); margin-bottom: 24px; border-left: 4px solid <?php echo $wc_healthy ? '#10b981' : '#f59e0b'; ?>;">
+					<div style="background: #fff; padding: 22px; border: 1px solid #D5DBE3; border-radius: 8px; box-shadow: 0 1px 3px rgba(0,0,0,0.05); margin-bottom: 24px; border-left: 4px solid <?php echo $wc_healthy ? '#C81E24' : '#A3161B'; ?>;">
 						<div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;">
-							<h3 style="margin: 0; font-size: 16px; color: #1e293b; display: flex; align-items: center; gap: 8px;">
-								<span class="dashicons dashicons-cart" style="color: <?php echo $wc_healthy ? '#10b981' : '#f59e0b'; ?>;"></span>
+							<h3 style="margin: 0; font-size: 16px; color: #2F4F49; display: flex; align-items: center; gap: 8px;">
+								<span class="dashicons dashicons-cart" style="color: <?php echo $wc_healthy ? '#C81E24' : '#A3161B'; ?>;"></span>
 								<?php esc_html_e( 'WooCommerce Integration', 'arc-hotel-core' ); ?>
 							</h3>
-							<span style="font-size: 11px; font-weight: 700; padding: 3px 8px; border-radius: 12px; background: <?php echo $wc_healthy ? '#ecfdf5' : '#fef3c7'; ?>; color: <?php echo $wc_healthy ? '#065f46' : '#92400e'; ?>;">
+							<span style="font-size: 11px; font-weight: 700; padding: 3px 8px; border-radius: 12px; background: <?php echo $wc_healthy ? '#F2F6F5' : '#FDF2F2'; ?>; color: <?php echo $wc_healthy ? '#2F4F49' : '#A3161B'; ?>;">
 								<?php echo $wc_healthy ? '● ' . esc_html__( 'Connected & Ready', 'arc-hotel-core' ) : '▲ ' . esc_html__( 'Action Required', 'arc-hotel-core' ); ?>
 							</span>
 						</div>
 
-						<p style="font-size: 13px; color: #64748b; margin: 0 0 14px;">
+						<p style="font-size: 13px; color: #475467; margin: 0 0 14px;">
 							<?php esc_html_e( 'Hotel rooms check out through WooCommerce. Here is your current setup status:', 'arc-hotel-core' ); ?>
 						</p>
 
 						<table style="width: 100%; font-size: 12.5px; border-collapse: collapse; margin-bottom: 15px;">
-							<tr style="border-bottom: 1px solid #f1f5f9;">
-								<td style="padding: 6px 0; color: #475569;"><strong><?php esc_html_e( 'WooCommerce Plugin:', 'arc-hotel-core' ); ?></strong></td>
-								<td style="padding: 6px 0; text-align: right; color: <?php echo $wc_installed ? '#059669' : '#dc2626'; ?>; font-weight: 600;">
+							<tr style="border-bottom: 1px solid #F2F6F5;">
+								<td style="padding: 6px 0; color: #475467;"><strong><?php esc_html_e( 'WooCommerce Plugin:', 'arc-hotel-core' ); ?></strong></td>
+								<td style="padding: 6px 0; text-align: right; color: <?php echo $wc_installed ? '#2F4F49' : '#A3161B'; ?>; font-weight: 600;">
 									<?php echo $wc_installed ? '&#10004; Active' . ( defined( 'WC_VERSION' ) ? ' (v' . esc_html( WC_VERSION ) . ')' : '' ) : '&#10008; Not Active'; ?>
 								</td>
 							</tr>
-							<tr style="border-bottom: 1px solid #f1f5f9;">
-								<td style="padding: 6px 0; color: #475569;"><strong><?php esc_html_e( 'Booking Product:', 'arc-hotel-core' ); ?></strong></td>
-								<td style="padding: 6px 0; text-align: right; color: <?php echo $container_ok ? '#059669' : '#dc2626'; ?>; font-weight: 600;">
+							<tr style="border-bottom: 1px solid #F2F6F5;">
+								<td style="padding: 6px 0; color: #475467;"><strong><?php esc_html_e( 'Booking Product:', 'arc-hotel-core' ); ?></strong></td>
+								<td style="padding: 6px 0; text-align: right; color: <?php echo $container_ok ? '#2F4F49' : '#A3161B'; ?>; font-weight: 600;">
 									<?php if ( $container_ok ) : ?>
 										&#10004; <?php printf( esc_html__( 'Connected (#%d)', 'arc-hotel-core' ), $container_id ); ?>
 									<?php else : ?>
@@ -500,15 +506,15 @@ class Settings_Page {
 									<?php endif; ?>
 								</td>
 							</tr>
-							<tr style="border-bottom: 1px solid #f1f5f9;">
-								<td style="padding: 6px 0; color: #475569;"><strong><?php esc_html_e( 'Checkout Page:', 'arc-hotel-core' ); ?></strong></td>
-								<td style="padding: 6px 0; text-align: right; color: <?php echo $checkout_ok ? '#059669' : '#dc2626'; ?>; font-weight: 600;">
+							<tr style="border-bottom: 1px solid #F2F6F5;">
+								<td style="padding: 6px 0; color: #475467;"><strong><?php esc_html_e( 'Checkout Page:', 'arc-hotel-core' ); ?></strong></td>
+								<td style="padding: 6px 0; text-align: right; color: <?php echo $checkout_ok ? '#2F4F49' : '#A3161B'; ?>; font-weight: 600;">
 									<?php echo $checkout_ok ? '&#10004; Ready' : '&#10008; Missing Page'; ?>
 								</td>
 							</tr>
 							<tr>
-								<td style="padding: 6px 0; color: #475569;"><strong><?php esc_html_e( 'Cart Isolation:', 'arc-hotel-core' ); ?></strong></td>
-								<td style="padding: 6px 0; text-align: right; color: #059669; font-weight: 600;">
+								<td style="padding: 6px 0; color: #475467;"><strong><?php esc_html_e( 'Cart Isolation:', 'arc-hotel-core' ); ?></strong></td>
+								<td style="padding: 6px 0; text-align: right; color: #2F4F49; font-weight: 600;">
 									&#10004; <?php esc_html_e( 'Enforced', 'arc-hotel-core' ); ?>
 								</td>
 							</tr>
@@ -517,7 +523,7 @@ class Settings_Page {
 						<form method="post" action="">
 							<?php wp_nonce_field( 'arc_wc_sync_action', 'arc_wc_sync_nonce' ); ?>
 							<input type="hidden" name="arc_action" value="sync_woocommerce">
-							<button type="submit" class="button button-primary" style="width: 100%; display: flex; align-items: center; justify-content: center; gap: 6px; font-weight: 600; padding: 7px 12px; height: auto; background: #2563eb; border-color: #1d4ed8;">
+							<button type="submit" class="button button-primary" style="color: #FFFFFF; width: 100%; display: flex; align-items: center; justify-content: center; gap: 6px; font-weight: 600; padding: 7px 12px; height: auto; background: #C81E24; border-color: #A3161B;">
 								<span class="dashicons dashicons-update" style="margin-top: 2px;"></span>
 								<?php esc_html_e( 'Verify / Connect WooCommerce Integration', 'arc-hotel-core' ); ?>
 							</button>
@@ -525,9 +531,9 @@ class Settings_Page {
 					</div>
 
 					<!-- Quick Actions Card -->
-					<div style="background: #fff; padding: 22px; border: 1px solid #e2e8f0; border-radius: 8px; box-shadow: 0 1px 3px rgba(0,0,0,0.05); margin-bottom: 24px;">
-						<h3 style="margin-top: 0; font-size: 16px; color: #1e293b; display: flex; align-items: center; gap: 8px;">
-							<span class="dashicons dashicons-controls-play" style="color: #2563eb;"></span>
+					<div style="background: #fff; padding: 22px; border: 1px solid #D5DBE3; border-radius: 8px; box-shadow: 0 1px 3px rgba(0,0,0,0.05); margin-bottom: 24px;">
+						<h3 style="margin-top: 0; font-size: 16px; color: #2F4F49; display: flex; align-items: center; gap: 8px;">
+							<span class="dashicons dashicons-controls-play" style="color: #C81E24;"></span>
 							<?php esc_html_e( 'Quick Cloud Actions', 'arc-hotel-core' ); ?>
 						</h3>
 						<p class="description" style="margin-bottom: 15px;">
@@ -539,7 +545,7 @@ class Settings_Page {
 							<?php esc_html_e( 'Test API Connection', 'arc-hotel-core' ); ?>
 						</button>
 
-						<button type="button" id="arc-sync-now-btn" class="button button-secondary" style="width: 100%; margin-bottom: 10px; padding: 6px 12px; height: auto; font-weight: 600; color: #047857;">
+						<button type="button" id="arc-sync-now-btn" class="button button-secondary" style="width: 100%; margin-bottom: 10px; padding: 6px 12px; height: auto; font-weight: 600; color: #2F4F49;">
 							<span class="dashicons dashicons-update" style="margin-top: 2px;"></span>
 							<?php esc_html_e( 'Sync Room Categories Now', 'arc-hotel-core' ); ?>
 						</button>
@@ -553,15 +559,15 @@ class Settings_Page {
 					</div>
 
 					<!-- Diagnostics Info Card -->
-					<div style="background: #fff; padding: 22px; border: 1px solid #e2e8f0; border-radius: 8px; box-shadow: 0 1px 3px rgba(0,0,0,0.05); margin-bottom: 24px;">
-						<h3 style="margin-top: 0; font-size: 16px; color: #1e293b; display: flex; align-items: center; gap: 8px;">
-							<span class="dashicons dashicons-dashboard" style="color: #64748b;"></span>
+					<div style="background: #fff; padding: 22px; border: 1px solid #D5DBE3; border-radius: 8px; box-shadow: 0 1px 3px rgba(0,0,0,0.05); margin-bottom: 24px;">
+						<h3 style="margin-top: 0; font-size: 16px; color: #2F4F49; display: flex; align-items: center; gap: 8px;">
+							<span class="dashicons dashicons-dashboard" style="color: #475467;"></span>
 							<?php esc_html_e( 'System & Shortcodes', 'arc-hotel-core' ); ?>
 						</h3>
-						<p style="font-size: 13px; color: #475569; margin-bottom: 12px;">
+						<p style="font-size: 13px; color: #475467; margin-bottom: 12px;">
 							<?php esc_html_e( 'Use these shortcodes anywhere in Elementor, Gutenberg, or pages:', 'arc-hotel-core' ); ?>
 						</p>
-						<ul style="background: #f8fafc; padding: 12px 15px; border: 1px solid #e2e8f0; border-radius: 6px; font-family: monospace; font-size: 12px; margin: 0; line-height: 1.8;">
+						<ul style="background: #F2F6F5; color: #101828; padding: 12px 15px; border: 1px solid #D5DBE3; border-radius: 6px; font-family: monospace; font-size: 12px; margin: 0; line-height: 1.8;">
 							<li><code>[arc_search]</code> &mdash; Search bar</li>
 							<li><code>[arc_rooms]</code> &mdash; Room grid catalog</li>
 							<li><code>[arc_results]</code> &mdash; Live search results</li>
@@ -579,9 +585,9 @@ class Settings_Page {
 				var $res = $('#arc-action-results');
 				$res.css({
 					'display': 'block',
-					'background': isSuccess ? '#ecfdf5' : '#fef2f2',
-					'color': isSuccess ? '#065f46' : '#991b1b',
-					'border': '1px solid ' + (isSuccess ? '#a7f3d0' : '#fecaca')
+					'background': isSuccess ? '#F2F6F5' : '#FDF2F2',
+					'color': isSuccess ? '#2F4F49' : '#A3161B',
+					'border': '1px solid ' + (isSuccess ? '#D5DBE3' : '#D5DBE3')
 				}).html(html);
 			}
 

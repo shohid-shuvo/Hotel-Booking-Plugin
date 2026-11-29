@@ -1,0 +1,2363 @@
+{
+  "version": "0.4",
+  "title": "Aristocrats Fine Dining - Restaurant Menu",
+  "type": "page",
+  "page_settings": {
+    "template": "elementor_header_footer",
+    "hide_title": "yes",
+    "background_background": "classic",
+    "background_color": "#FFFFFF"
+  },
+  "content": [
+    {
+      "id": "a7c0004",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "_title": "Dining hero",
+        "container_type": "flex",
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "flex_gap": {
+          "unit": "px",
+          "size": 12,
+          "column": "12",
+          "row": "12",
+          "isLinked": true
+        },
+        "padding": {
+          "unit": "px",
+          "top": "92",
+          "right": "24",
+          "bottom": "92",
+          "left": "24",
+          "isLinked": false
+        },
+        "boxed_width": {
+          "unit": "px",
+          "size": 1140,
+          "sizes": []
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "72",
+          "right": "20",
+          "bottom": "72",
+          "left": "20",
+          "isLinked": false
+        },
+        "flex_align_items": "center",
+        "flex_justify_content": "center",
+        "background_background": "classic",
+        "background_color": "#1E3531",
+        "background_image": {
+          "id": "",
+          "url": "https://images.pexels.com/photos/10398943/pexels-photo-10398943.jpeg?auto=compress&cs=tinysrgb&w=1400"
+        },
+        "background_position": "center center",
+        "background_size": "cover",
+        "background_repeat": "no-repeat",
+        "background_attachment": "fixed",
+        "background_attachment_mobile": "scroll",
+        "background_overlay_background": "classic",
+        "background_overlay_color": "#1E3531",
+        "background_overlay_opacity": {
+          "unit": "px",
+          "size": 0.76,
+          "sizes": []
+        },
+        "custom_css": "@media (max-width:1023px),(hover:none),(prefers-reduced-motion:reduce) {selector {background-attachment:scroll!important;}} @supports (height:100svh) {selector {--min-height:100svh;}}",
+        "html_tag": "header",
+        "min_height": {
+          "unit": "vh",
+          "size": 100,
+          "sizes": []
+        },
+        "min_height_mobile": {
+          "unit": "vh",
+          "size": 100,
+          "sizes": []
+        }
+      },
+      "elements": [
+        {
+          "id": "a7c0001",
+          "elType": "widget",
+          "widgetType": "heading",
+          "isInner": false,
+          "settings": {
+            "title": "Art of Cooking",
+            "header_size": "h1",
+            "align": "center",
+            "title_color": "#FFFFFF",
+            "typography_typography": "custom",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 88,
+              "sizes": []
+            },
+            "typography_font_size_mobile": {
+              "unit": "px",
+              "size": 50,
+              "sizes": []
+            },
+            "typography_font_weight": "600",
+            "typography_line_height": {
+              "unit": "em",
+              "size": 1.15,
+              "sizes": []
+            },
+            "typography_font_size_tablet": {
+              "unit": "px",
+              "size": 70,
+              "sizes": []
+            },
+            "typography_font_family": "Georgia",
+            "typography_font_style": "italic"
+          },
+          "elements": []
+        },
+        {
+          "id": "a7c0002",
+          "elType": "widget",
+          "widgetType": "divider",
+          "isInner": false,
+          "settings": {
+            "align": "center",
+            "style": "solid",
+            "width": {
+              "unit": "px",
+              "size": 56,
+              "sizes": []
+            },
+            "weight": {
+              "unit": "px",
+              "size": 2,
+              "sizes": []
+            },
+            "gap": {
+              "unit": "px",
+              "size": 4,
+              "sizes": []
+            },
+            "color": "#FFFFFF"
+          },
+          "elements": []
+        },
+        {
+          "id": "a7c0003",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "isInner": false,
+          "settings": {
+            "editor": "<p>Aristocrats Fine Dining<br>Seasonal ingredients, warm hospitality, and modern fusion cooking.</p>",
+            "align": "center",
+            "text_color": "#FFFFFF",
+            "typography_typography": "custom",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 19,
+              "sizes": []
+            },
+            "typography_font_size_mobile": {
+              "unit": "px",
+              "size": 16,
+              "sizes": []
+            },
+            "typography_line_height": {
+              "unit": "em",
+              "size": 1.65,
+              "sizes": []
+            },
+            "custom_css": "selector p {margin:0;} selector .elementor-widget-container {max-width:38rem;margin-inline:auto;}"
+          },
+          "elements": []
+        }
+      ]
+    },
+    {
+      "id": "a7c000d",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "_title": "About the kitchen",
+        "container_type": "flex",
+        "content_width": "boxed",
+        "flex_direction": "row",
+        "flex_gap": {
+          "unit": "px",
+          "size": 0,
+          "column": "0",
+          "row": "0",
+          "isLinked": true
+        },
+        "padding": {
+          "unit": "px",
+          "top": "84",
+          "right": "24",
+          "bottom": "84",
+          "left": "24",
+          "isLinked": false
+        },
+        "boxed_width": {
+          "unit": "px",
+          "size": 1140,
+          "sizes": []
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "48",
+          "right": "16",
+          "bottom": "48",
+          "left": "16",
+          "isLinked": false
+        },
+        "flex_direction_mobile": "column",
+        "flex_align_items": "center",
+        "flex_align_items_mobile": "stretch",
+        "flex_gap_mobile": {
+          "unit": "px",
+          "size": 26,
+          "column": "26",
+          "row": "26",
+          "isLinked": true
+        },
+        "background_background": "classic",
+        "background_color": "#FFFFFF",
+        "custom_css": "selector .e-con {min-width:0;}"
+      },
+      "elements": [
+        {
+          "id": "a7c0006",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "_title": "Kitchen team photo",
+            "container_type": "flex",
+            "content_width": "full",
+            "flex_direction": "column",
+            "flex_gap": {
+              "unit": "px",
+              "size": 0,
+              "column": "0",
+              "row": "0",
+              "isLinked": true
+            },
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
+            },
+            "width": {
+              "unit": "%",
+              "size": 50,
+              "sizes": []
+            },
+            "width_mobile": {
+              "unit": "%",
+              "size": 100,
+              "sizes": []
+            }
+          },
+          "elements": [
+            {
+              "id": "a7c0005",
+              "elType": "widget",
+              "widgetType": "image",
+              "isInner": false,
+              "settings": {
+                "_title": "Restaurant kitchen team at work",
+                "image": {
+                  "id": "",
+                  "url": "https://images.pexels.com/photos/4253309/pexels-photo-4253309.jpeg?auto=compress&cs=tinysrgb&w=1400"
+                },
+                "image_size": "full",
+                "width": {
+                  "unit": "%",
+                  "size": 100,
+                  "sizes": []
+                },
+                "image_border_radius": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "custom_css": "selector img {display:block;width:100%;max-width:100%;height:auto;aspect-ratio:6 / 5;object-fit:cover;object-position:center;border-radius:0;}"
+              },
+              "elements": []
+            }
+          ]
+        },
+        {
+          "id": "a7c000c",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "_title": "Culinary story",
+            "container_type": "flex",
+            "content_width": "full",
+            "flex_direction": "column",
+            "flex_gap": {
+              "unit": "px",
+              "size": 12,
+              "column": "12",
+              "row": "12",
+              "isLinked": true
+            },
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "40",
+              "isLinked": false
+            },
+            "width": {
+              "unit": "%",
+              "size": 50,
+              "sizes": []
+            },
+            "width_mobile": {
+              "unit": "%",
+              "size": 100,
+              "sizes": []
+            },
+            "padding_mobile": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
+            },
+            "padding_tablet": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "24",
+              "isLinked": false
+            }
+          },
+          "elements": [
+            {
+              "id": "a7c0007",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "DISCOVER OUR STORY",
+                "header_size": "p",
+                "align": "left",
+                "title_color": "#475467",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 13,
+                  "sizes": []
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 13,
+                  "sizes": []
+                },
+                "typography_font_weight": "700",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.45,
+                  "sizes": []
+                },
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 1.75,
+                  "sizes": []
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "a7c0008",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "MODERN FINE DINING & FUSION CUISINE",
+                "header_size": "h2",
+                "align": "left",
+                "title_color": "#2F4F49",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 37,
+                  "sizes": []
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 28,
+                  "sizes": []
+                },
+                "typography_font_weight": "700",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.15,
+                  "sizes": []
+                },
+                "typography_font_size_tablet": {
+                  "unit": "px",
+                  "size": 31,
+                  "sizes": []
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "a7c0009",
+              "elType": "widget",
+              "widgetType": "divider",
+              "isInner": false,
+              "settings": {
+                "align": "left",
+                "style": "solid",
+                "width": {
+                  "unit": "px",
+                  "size": 56,
+                  "sizes": []
+                },
+                "weight": {
+                  "unit": "px",
+                  "size": 2,
+                  "sizes": []
+                },
+                "gap": {
+                  "unit": "px",
+                  "size": 4,
+                  "sizes": []
+                },
+                "color": "#2F4F49"
+              },
+              "elements": []
+            },
+            {
+              "id": "a7c000a",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p>Our kitchen brings the warmth of Bangladeshi hospitality to a menu shaped by flavors from across Asia and beyond. Fragrant rice, bright citrus, slow-simmered broths, and dishes finished to order bring depth without losing the character of each ingredient.</p>",
+                "align": "left",
+                "text_color": "#101828",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 16,
+                  "sizes": []
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 16,
+                  "sizes": []
+                },
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.65,
+                  "sizes": []
+                },
+                "custom_css": "selector p {margin:0;} "
+              },
+              "elements": []
+            },
+            {
+              "id": "a7c000b",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "The Aristocrats Kitchen",
+                "header_size": "p",
+                "align": "left",
+                "title_color": "#2F4F49",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 24,
+                  "sizes": []
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 22,
+                  "sizes": []
+                },
+                "typography_font_weight": "500",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.45,
+                  "sizes": []
+                },
+                "typography_font_family": "Georgia",
+                "typography_font_style": "italic"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a7c003b",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "_title": "Chef Recommended banner",
+        "container_type": "flex",
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "flex_gap": {
+          "unit": "px",
+          "size": 12,
+          "column": "12",
+          "row": "12",
+          "isLinked": true
+        },
+        "padding": {
+          "unit": "px",
+          "top": "35",
+          "right": "24",
+          "bottom": "26",
+          "left": "24",
+          "isLinked": false
+        },
+        "boxed_width": {
+          "unit": "px",
+          "size": 1140,
+          "sizes": []
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "24",
+          "right": "16",
+          "bottom": "18",
+          "left": "16",
+          "isLinked": false
+        },
+        "flex_align_items": "center",
+        "flex_justify_content": "flex-end",
+        "background_background": "classic",
+        "background_color": "#1E3531",
+        "background_image": {
+          "id": "",
+          "url": "https://images.pexels.com/photos/8164708/pexels-photo-8164708.jpeg?auto=compress&cs=tinysrgb&w=1400"
+        },
+        "background_position": "center center",
+        "background_size": "cover",
+        "background_repeat": "no-repeat",
+        "background_attachment": "fixed",
+        "background_attachment_mobile": "scroll",
+        "background_overlay_background": "classic",
+        "background_overlay_color": "#1E3531",
+        "background_overlay_opacity": {
+          "unit": "px",
+          "size": 0.76,
+          "sizes": []
+        },
+        "custom_css": "@media (max-width:1023px),(hover:none),(prefers-reduced-motion:reduce) {selector {background-attachment:scroll!important;}}",
+        "min_height": {
+          "unit": "px",
+          "size": 280,
+          "sizes": []
+        },
+        "min_height_mobile": {
+          "unit": "px",
+          "size": 180,
+          "sizes": []
+        }
+      },
+      "elements": [
+        {
+          "id": "a7c003a",
+          "elType": "widget",
+          "widgetType": "heading",
+          "isInner": false,
+          "settings": {
+            "title": "Chef Recommended",
+            "header_size": "h2",
+            "align": "center",
+            "title_color": "#FFFFFF",
+            "typography_typography": "custom",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 58,
+              "sizes": []
+            },
+            "typography_font_size_mobile": {
+              "unit": "px",
+              "size": 36,
+              "sizes": []
+            },
+            "typography_font_weight": "600",
+            "typography_line_height": {
+              "unit": "em",
+              "size": 1.15,
+              "sizes": []
+            },
+            "typography_font_size_tablet": {
+              "unit": "px",
+              "size": 48,
+              "sizes": []
+            },
+            "typography_font_family": "Georgia",
+            "typography_font_style": "italic"
+          },
+          "elements": []
+        }
+      ]
+    },
+    {
+      "id": "a7c000f",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "_title": "Chef Recommended products",
+        "container_type": "flex",
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "flex_gap": {
+          "unit": "px",
+          "size": 0,
+          "column": "0",
+          "row": "0",
+          "isLinked": true
+        },
+        "padding": {
+          "unit": "px",
+          "top": "88",
+          "right": "24",
+          "bottom": "92",
+          "left": "24",
+          "isLinked": false
+        },
+        "boxed_width": {
+          "unit": "px",
+          "size": 1140,
+          "sizes": []
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "46",
+          "right": "16",
+          "bottom": "50",
+          "left": "16",
+          "isLinked": false
+        },
+        "background_background": "classic",
+        "background_color": "#FFFFFF"
+      },
+      "elements": [
+        {
+          "id": "a7c000e",
+          "elType": "widget",
+          "widgetType": "loop-grid",
+          "isInner": false,
+          "settings": {
+            "_title": "Chef Recommended | Set Featured and exclude hotel rooms",
+            "_skin": "product",
+            "post_type": "product",
+            "template_id": "932",
+            "columns": 3,
+            "columns_tablet": 2,
+            "columns_mobile": 1,
+            "posts_per_page": 6,
+            "equal_height": "yes",
+            "product_query_post_type": "by_id",
+            "product_query_posts_ids": [
+              "0"
+            ],
+            "product_query_exclude": [
+              "terms"
+            ],
+            "product_query_exclude_term_ids": [],
+            "product_query_orderby": "date",
+            "product_query_order": "desc"
+          },
+          "elements": []
+        }
+      ]
+    },
+    {
+      "id": "a7c003d",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "_title": "Popular Dishes banner",
+        "container_type": "flex",
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "flex_gap": {
+          "unit": "px",
+          "size": 12,
+          "column": "12",
+          "row": "12",
+          "isLinked": true
+        },
+        "padding": {
+          "unit": "px",
+          "top": "35",
+          "right": "24",
+          "bottom": "26",
+          "left": "24",
+          "isLinked": false
+        },
+        "boxed_width": {
+          "unit": "px",
+          "size": 1140,
+          "sizes": []
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "24",
+          "right": "16",
+          "bottom": "18",
+          "left": "16",
+          "isLinked": false
+        },
+        "flex_align_items": "center",
+        "flex_justify_content": "flex-end",
+        "background_background": "classic",
+        "background_color": "#1E3531",
+        "background_image": {
+          "id": "",
+          "url": "https://images.pexels.com/photos/23627792/pexels-photo-23627792.jpeg?auto=compress&cs=tinysrgb&w=1400"
+        },
+        "background_position": "center center",
+        "background_size": "cover",
+        "background_repeat": "no-repeat",
+        "background_attachment": "fixed",
+        "background_attachment_mobile": "scroll",
+        "background_overlay_background": "classic",
+        "background_overlay_color": "#1E3531",
+        "background_overlay_opacity": {
+          "unit": "px",
+          "size": 0.76,
+          "sizes": []
+        },
+        "custom_css": "@media (max-width:1023px),(hover:none),(prefers-reduced-motion:reduce) {selector {background-attachment:scroll!important;}}",
+        "min_height": {
+          "unit": "px",
+          "size": 280,
+          "sizes": []
+        },
+        "min_height_mobile": {
+          "unit": "px",
+          "size": 180,
+          "sizes": []
+        }
+      },
+      "elements": [
+        {
+          "id": "a7c003c",
+          "elType": "widget",
+          "widgetType": "heading",
+          "isInner": false,
+          "settings": {
+            "title": "Popular Dishes",
+            "header_size": "h2",
+            "align": "center",
+            "title_color": "#FFFFFF",
+            "typography_typography": "custom",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 58,
+              "sizes": []
+            },
+            "typography_font_size_mobile": {
+              "unit": "px",
+              "size": 36,
+              "sizes": []
+            },
+            "typography_font_weight": "600",
+            "typography_line_height": {
+              "unit": "em",
+              "size": 1.15,
+              "sizes": []
+            },
+            "typography_font_size_tablet": {
+              "unit": "px",
+              "size": 48,
+              "sizes": []
+            },
+            "typography_font_family": "Georgia",
+            "typography_font_style": "italic"
+          },
+          "elements": []
+        }
+      ]
+    },
+    {
+      "id": "a7c0012",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "_title": "Full interactive food menu",
+        "container_type": "flex",
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "flex_gap": {
+          "unit": "px",
+          "size": 24,
+          "column": "24",
+          "row": "24",
+          "isLinked": true
+        },
+        "padding": {
+          "unit": "px",
+          "top": "76",
+          "right": "24",
+          "bottom": "94",
+          "left": "24",
+          "isLinked": false
+        },
+        "boxed_width": {
+          "unit": "px",
+          "size": 1140,
+          "sizes": []
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "42",
+          "right": "16",
+          "bottom": "54",
+          "left": "16",
+          "isLinked": false
+        },
+        "background_background": "classic",
+        "background_color": "#FFFFFF"
+      },
+      "elements": [
+        {
+          "id": "a7c0011",
+          "elType": "widget",
+          "widgetType": "taxonomy-filter",
+          "isInner": false,
+          "settings": {
+            "_title": "Food category filters",
+            "selected_element": "a7c0010",
+            "taxonomy": "product_cat",
+            "direction": "horizontal",
+            "item_alignment_horizontal": "start",
+            "horizontal_scroll": "disable",
+            "horizontal_scroll_mobile": "enable",
+            "show_empty_items": "no",
+            "show_child_taxonomy": "no",
+            "show_first_item": "yes",
+            "first_item_title": "All Menu",
+            "taxonomy_filter_items_space_between": {
+              "unit": "px",
+              "size": 8,
+              "sizes": []
+            },
+            "taxonomy_filter_normal_text_color": "#2F4F49",
+            "taxonomy_filter_normal_background_background": "classic",
+            "taxonomy_filter_normal_background_color": "#FFFFFF",
+            "taxonomy_filter_hover_text_color": "#FFFFFF",
+            "taxonomy_filter_hover_background_background": "classic",
+            "taxonomy_filter_hover_background_color": "#1E3531",
+            "taxonomy_filter_active_text_color": "#FFFFFF",
+            "taxonomy_filter_active_background_background": "classic",
+            "taxonomy_filter_active_background_color": "#C81E24",
+            "custom_css": "selector {min-width:0;max-width:100%;} selector .e-filter {max-width:100%;padding:5px;} selector .e-filter-item {min-height:44px;border:1px solid var(--arc-border-light,#D5DBE3);border-radius:999px;padding:8px 16px;} selector .e-filter-item[data-filter=\"hotel-rooms\"] {display:none!important;} selector .e-filter-item:focus-visible {outline:2px solid var(--arc-text-dark,#101828);outline-offset:2px;box-shadow:0 0 0 2px #FFFFFF;} @media (max-width:767px) {selector .e-filter {overflow-x:auto;overflow-y:hidden;flex-wrap:nowrap;justify-content:flex-start;overscroll-behavior-x:contain;} selector .e-filter-item {flex:0 0 auto;}}"
+          },
+          "elements": []
+        },
+        {
+          "id": "a7c0010",
+          "elType": "widget",
+          "widgetType": "loop-grid",
+          "isInner": false,
+          "settings": {
+            "_title": "Full Menu | Set Latest Products and exclude hotel rooms",
+            "_skin": "product",
+            "post_type": "product",
+            "template_id": "932",
+            "columns": 3,
+            "columns_tablet": 2,
+            "columns_mobile": 1,
+            "posts_per_page": 9,
+            "equal_height": "yes",
+            "product_query_post_type": "by_id",
+            "product_query_posts_ids": [
+              "0"
+            ],
+            "product_query_exclude": [
+              "terms"
+            ],
+            "product_query_exclude_term_ids": [],
+            "product_query_orderby": "popularity",
+            "product_query_order": "desc",
+            "pagination_type": "numbers_and_prev_next",
+            "pagination_load_type": "ajax",
+            "pagination_individual_handle": "yes",
+            "pagination_align": "center",
+            "custom_css": "selector .elementor-pagination {display:flex;flex-wrap:wrap;justify-content:center;gap:8px;padding:20px 4px 4px;} selector .elementor-pagination .page-numbers {display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;padding:4px 8px;color:var(--arc-brand-slate,#2F4F49);background:#FFFFFF;} selector .elementor-pagination a:hover {color:var(--arc-brand-slate-dark,#1E3531);text-decoration:underline;} selector .elementor-pagination .current {color:#FFFFFF;background:var(--arc-primary-red,#C81E24);} selector .elementor-pagination a:focus-visible {outline:2px solid var(--arc-text-dark,#101828);outline-offset:2px;box-shadow:0 0 0 2px #FFFFFF;}"
+          },
+          "elements": []
+        }
+      ]
+    },
+    {
+      "id": "a7c003f",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "_title": "Ingredients banner",
+        "container_type": "flex",
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "flex_gap": {
+          "unit": "px",
+          "size": 12,
+          "column": "12",
+          "row": "12",
+          "isLinked": true
+        },
+        "padding": {
+          "unit": "px",
+          "top": "35",
+          "right": "24",
+          "bottom": "26",
+          "left": "24",
+          "isLinked": false
+        },
+        "boxed_width": {
+          "unit": "px",
+          "size": 1140,
+          "sizes": []
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "24",
+          "right": "16",
+          "bottom": "18",
+          "left": "16",
+          "isLinked": false
+        },
+        "flex_align_items": "center",
+        "flex_justify_content": "flex-end",
+        "background_background": "classic",
+        "background_color": "#1E3531",
+        "background_image": {
+          "id": "",
+          "url": "https://images.pexels.com/photos/34707336/pexels-photo-34707336.jpeg?auto=compress&cs=tinysrgb&w=1400"
+        },
+        "background_position": "center center",
+        "background_size": "cover",
+        "background_repeat": "no-repeat",
+        "background_attachment": "fixed",
+        "background_attachment_mobile": "scroll",
+        "background_overlay_background": "classic",
+        "background_overlay_color": "#1E3531",
+        "background_overlay_opacity": {
+          "unit": "px",
+          "size": 0.76,
+          "sizes": []
+        },
+        "custom_css": "@media (max-width:1023px),(hover:none),(prefers-reduced-motion:reduce) {selector {background-attachment:scroll!important;}}",
+        "min_height": {
+          "unit": "px",
+          "size": 280,
+          "sizes": []
+        },
+        "min_height_mobile": {
+          "unit": "px",
+          "size": 180,
+          "sizes": []
+        }
+      },
+      "elements": [
+        {
+          "id": "a7c003e",
+          "elType": "widget",
+          "widgetType": "heading",
+          "isInner": false,
+          "settings": {
+            "title": "Ingredients",
+            "header_size": "h2",
+            "align": "center",
+            "title_color": "#FFFFFF",
+            "typography_typography": "custom",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 58,
+              "sizes": []
+            },
+            "typography_font_size_mobile": {
+              "unit": "px",
+              "size": 36,
+              "sizes": []
+            },
+            "typography_font_weight": "600",
+            "typography_line_height": {
+              "unit": "em",
+              "size": 1.15,
+              "sizes": []
+            },
+            "typography_font_size_tablet": {
+              "unit": "px",
+              "size": 48,
+              "sizes": []
+            },
+            "typography_font_family": "Georgia",
+            "typography_font_style": "italic"
+          },
+          "elements": []
+        }
+      ]
+    },
+    {
+      "id": "a7c0020",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "_title": "Dining experience and collage",
+        "container_type": "flex",
+        "content_width": "boxed",
+        "flex_direction": "row",
+        "flex_gap": {
+          "unit": "px",
+          "size": 0,
+          "column": "0",
+          "row": "0",
+          "isLinked": true
+        },
+        "padding": {
+          "unit": "px",
+          "top": "84",
+          "right": "24",
+          "bottom": "84",
+          "left": "24",
+          "isLinked": false
+        },
+        "boxed_width": {
+          "unit": "px",
+          "size": 1140,
+          "sizes": []
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "48",
+          "right": "16",
+          "bottom": "48",
+          "left": "16",
+          "isLinked": false
+        },
+        "flex_direction_mobile": "column",
+        "flex_align_items": "center",
+        "flex_align_items_mobile": "stretch",
+        "flex_gap_mobile": {
+          "unit": "px",
+          "size": 26,
+          "column": "26",
+          "row": "26",
+          "isLinked": true
+        },
+        "background_background": "classic",
+        "background_color": "#FFFFFF",
+        "custom_css": "selector .e-con {min-width:0;}"
+      },
+      "elements": [
+        {
+          "id": "a7c0016",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "_title": "The dining experience",
+            "container_type": "flex",
+            "content_width": "full",
+            "flex_direction": "column",
+            "flex_gap": {
+              "unit": "px",
+              "size": 12,
+              "column": "12",
+              "row": "12",
+              "isLinked": true
+            },
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "40",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            },
+            "width": {
+              "unit": "%",
+              "size": 50,
+              "sizes": []
+            },
+            "width_mobile": {
+              "unit": "%",
+              "size": 100,
+              "sizes": []
+            },
+            "padding_mobile": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
+            },
+            "padding_tablet": {
+              "unit": "px",
+              "top": "0",
+              "right": "24",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            }
+          },
+          "elements": [
+            {
+              "id": "a7c0013",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "We Offer Best Dining Experience for You & Your Family",
+                "header_size": "h2",
+                "align": "left",
+                "title_color": "#2F4F49",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 38,
+                  "sizes": []
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 28,
+                  "sizes": []
+                },
+                "typography_font_weight": "700",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.15,
+                  "sizes": []
+                },
+                "typography_font_size_tablet": {
+                  "unit": "px",
+                  "size": 32,
+                  "sizes": []
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "a7c0014",
+              "elType": "widget",
+              "widgetType": "divider",
+              "isInner": false,
+              "settings": {
+                "align": "left",
+                "style": "solid",
+                "width": {
+                  "unit": "px",
+                  "size": 56,
+                  "sizes": []
+                },
+                "weight": {
+                  "unit": "px",
+                  "size": 2,
+                  "sizes": []
+                },
+                "gap": {
+                  "unit": "px",
+                  "size": 4,
+                  "sizes": []
+                },
+                "color": "#2F4F49"
+              },
+              "elements": []
+            },
+            {
+              "id": "a7c0015",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p>Come for a slow meal with family, a birthday toast, or a quiet dinner for two. Share a few starters, then follow with something from the grill and a dessert for the table. Whether you stay for the evening or take dinner home, there is always room for a little celebration.</p>",
+                "align": "left",
+                "text_color": "#101828",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 16,
+                  "sizes": []
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 16,
+                  "sizes": []
+                },
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.65,
+                  "sizes": []
+                },
+                "custom_css": "selector p {margin:0;} "
+              },
+              "elements": []
+            }
+          ]
+        },
+        {
+          "id": "a7c001f",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "_title": "Two by two dining collage",
+            "container_type": "flex",
+            "content_width": "full",
+            "flex_direction": "row",
+            "flex_gap": {
+              "unit": "px",
+              "size": 0,
+              "column": "0",
+              "row": "0",
+              "isLinked": true
+            },
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
+            },
+            "width": {
+              "unit": "%",
+              "size": 50,
+              "sizes": []
+            },
+            "width_mobile": {
+              "unit": "%",
+              "size": 100,
+              "sizes": []
+            },
+            "flex_wrap": "wrap"
+          },
+          "elements": [
+            {
+              "id": "a7c0018",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "_title": "Chef preparing a dish",
+                "container_type": "flex",
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 0,
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "4",
+                  "right": "4",
+                  "bottom": "4",
+                  "left": "4",
+                  "isLinked": true
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 50,
+                  "sizes": []
+                },
+                "width_mobile": {
+                  "unit": "%",
+                  "size": 50,
+                  "sizes": []
+                }
+              },
+              "elements": [
+                {
+                  "id": "a7c0017",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "isInner": false,
+                  "settings": {
+                    "_title": "Chef preparing a dish",
+                    "image": {
+                      "id": "",
+                      "url": "https://images.pexels.com/photos/2977514/pexels-photo-2977514.jpeg?auto=compress&cs=tinysrgb&w=1400"
+                    },
+                    "image_size": "full",
+                    "width": {
+                      "unit": "%",
+                      "size": 100,
+                      "sizes": []
+                    },
+                    "image_border_radius": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": true
+                    },
+                    "custom_css": "selector img {display:block;width:100%;max-width:100%;height:auto;aspect-ratio:1 / 1;object-fit:cover;object-position:center;border-radius:0;}"
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "a7c001a",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "_title": "Plated fine-dining dish",
+                "container_type": "flex",
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 0,
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "4",
+                  "right": "4",
+                  "bottom": "4",
+                  "left": "4",
+                  "isLinked": true
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 50,
+                  "sizes": []
+                },
+                "width_mobile": {
+                  "unit": "%",
+                  "size": 50,
+                  "sizes": []
+                }
+              },
+              "elements": [
+                {
+                  "id": "a7c0019",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "isInner": false,
+                  "settings": {
+                    "_title": "Plated fine-dining dish",
+                    "image": {
+                      "id": "",
+                      "url": "https://images.pexels.com/photos/38431749/pexels-photo-38431749.jpeg?auto=compress&cs=tinysrgb&w=1400"
+                    },
+                    "image_size": "full",
+                    "width": {
+                      "unit": "%",
+                      "size": 100,
+                      "sizes": []
+                    },
+                    "image_border_radius": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": true
+                    },
+                    "custom_css": "selector img {display:block;width:100%;max-width:100%;height:auto;aspect-ratio:1 / 1;object-fit:cover;object-position:center;border-radius:0;}"
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "a7c001c",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "_title": "Steak with roasted potatoes",
+                "container_type": "flex",
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 0,
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "4",
+                  "right": "4",
+                  "bottom": "4",
+                  "left": "4",
+                  "isLinked": true
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 50,
+                  "sizes": []
+                },
+                "width_mobile": {
+                  "unit": "%",
+                  "size": 50,
+                  "sizes": []
+                }
+              },
+              "elements": [
+                {
+                  "id": "a7c001b",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "isInner": false,
+                  "settings": {
+                    "_title": "Steak with roasted potatoes",
+                    "image": {
+                      "id": "",
+                      "url": "https://images.pexels.com/photos/36523166/pexels-photo-36523166.jpeg?auto=compress&cs=tinysrgb&w=1400"
+                    },
+                    "image_size": "full",
+                    "width": {
+                      "unit": "%",
+                      "size": 100,
+                      "sizes": []
+                    },
+                    "image_border_radius": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": true
+                    },
+                    "custom_css": "selector img {display:block;width:100%;max-width:100%;height:auto;aspect-ratio:1 / 1;object-fit:cover;object-position:center;border-radius:0;}"
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "a7c001e",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "_title": "Restaurant table setting",
+                "container_type": "flex",
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 0,
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "4",
+                  "right": "4",
+                  "bottom": "4",
+                  "left": "4",
+                  "isLinked": true
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 50,
+                  "sizes": []
+                },
+                "width_mobile": {
+                  "unit": "%",
+                  "size": 50,
+                  "sizes": []
+                }
+              },
+              "elements": [
+                {
+                  "id": "a7c001d",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "isInner": false,
+                  "settings": {
+                    "_title": "Restaurant table setting",
+                    "image": {
+                      "id": "",
+                      "url": "https://images.pexels.com/photos/8693897/pexels-photo-8693897.jpeg?auto=compress&cs=tinysrgb&w=1400"
+                    },
+                    "image_size": "full",
+                    "width": {
+                      "unit": "%",
+                      "size": 100,
+                      "sizes": []
+                    },
+                    "image_border_radius": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": true
+                    },
+                    "custom_css": "selector img {display:block;width:100%;max-width:100%;height:auto;aspect-ratio:1 / 1;object-fit:cover;object-position:center;border-radius:0;}"
+                  },
+                  "elements": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+     "id": "a7c0818",
+     "elType": "container",
+     "isInner": false,
+     "settings": {
+      "_title": "Our Chef",
+      "container_type": "flex",
+      "content_width": "boxed",
+      "flex_direction": "column",
+      "flex_gap": {
+       "unit": "px",
+       "size": 12,
+       "column": "12",
+       "row": "12",
+       "isLinked": true
+      },
+      "padding": {
+       "unit": "px",
+       "top": "85",
+       "right": "24",
+       "bottom": "98",
+       "left": "24",
+       "isLinked": false
+      },
+      "boxed_width": {
+       "unit": "px",
+       "size": 1140,
+       "sizes": []
+      },
+      "padding_mobile": {
+       "unit": "px",
+       "top": "52",
+       "right": "16",
+       "bottom": "60",
+       "left": "16",
+       "isLinked": false
+      },
+      "flex_align_items": "center",
+      "flex_justify_content": "center",
+      "background_background": "classic",
+      "background_color": "#1E3531",
+      "background_image": {
+       "id": "",
+       "url": "https://images.pexels.com/photos/14803087/pexels-photo-14803087.jpeg?auto=compress&cs=tinysrgb&w=1400"
+      },
+      "background_position": "center center",
+      "background_size": "cover",
+      "background_repeat": "no-repeat",
+      "background_attachment": "fixed",
+      "background_attachment_mobile": "scroll",
+      "background_overlay_background": "classic",
+      "background_overlay_color": "#1E3531",
+      "background_overlay_opacity": {
+       "unit": "px",
+       "size": 0.76,
+       "sizes": []
+      },
+      "custom_css": "@media (max-width:1023px),(hover:none),(prefers-reduced-motion:reduce) {selector {background-attachment:scroll!important;}}"
+     },
+     "elements": [
+      {
+       "id": "a7c0816",
+       "elType": "widget",
+       "widgetType": "heading",
+       "isInner": false,
+       "settings": {
+        "title": "Our Chef",
+        "header_size": "h2",
+        "title_color": "#FFFFFF",
+        "align": "center",
+        "typography_typography": "custom",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 62,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 38,
+         "sizes": []
+        },
+        "typography_font_weight": "600",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.2,
+         "sizes": []
+        },
+        "typography_font_size_tablet": {
+         "unit": "px",
+         "size": 50,
+         "sizes": []
+        },
+        "typography_font_family": "Georgia",
+        "typography_font_style": "italic"
+       },
+       "elements": []
+      },
+      {
+       "id": "a7c0817",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "isInner": false,
+       "settings": {
+        "editor": "<p>The craft behind each plate starts in our kitchen.</p>",
+        "align": "center",
+        "text_color": "#FFFFFF",
+        "typography_typography": "custom",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        },
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.65,
+         "sizes": []
+        },
+        "custom_css": "selector p {margin:0;}"
+       },
+       "elements": []
+      },
+      {
+       "id": "a7c0815",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "_title": "Kitchen profiles",
+        "container_type": "flex",
+        "content_width": "full",
+        "flex_direction": "row",
+        "flex_gap": {
+         "unit": "px",
+         "size": 0,
+         "column": "0",
+         "row": "0",
+         "isLinked": true
+        },
+        "padding": {
+         "unit": "px",
+         "top": "24",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": false
+        },
+        "padding_mobile": {
+         "unit": "px",
+         "top": "14",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": false
+        },
+        "flex_direction_mobile": "column",
+        "width": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        },
+        "flex_align_items": "stretch",
+        "flex_gap_mobile": {
+         "unit": "px",
+         "size": 18,
+         "column": "18",
+         "row": "18",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "a7c0806",
+         "elType": "container",
+         "isInner": true,
+         "settings": {
+          "_title": "Executive Chef column",
+          "container_type": "flex",
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+           "unit": "px",
+           "size": 0,
+           "column": "0",
+           "row": "0",
+           "isLinked": true
+          },
+          "padding": {
+           "unit": "px",
+           "top": "0",
+           "right": "8",
+           "bottom": "0",
+           "left": "8",
+           "isLinked": false
+          },
+          "padding_mobile": {
+           "unit": "px",
+           "top": "0",
+           "right": "0",
+           "bottom": "0",
+           "left": "0",
+           "isLinked": true
+          },
+          "width": {
+           "unit": "%",
+           "size": 33.333,
+           "sizes": []
+          },
+          "width_mobile": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          }
+         },
+         "elements": [
+          {
+           "id": "a7c0805",
+           "elType": "container",
+           "isInner": true,
+           "settings": {
+            "_title": "Executive Chef profile card",
+            "container_type": "flex",
+            "content_width": "full",
+            "flex_direction": "column",
+            "flex_gap": {
+             "unit": "px",
+             "size": 0,
+             "column": "0",
+             "row": "0",
+             "isLinked": true
+            },
+            "padding": {
+             "unit": "px",
+             "top": "0",
+             "right": "0",
+             "bottom": "0",
+             "left": "0",
+             "isLinked": true
+            },
+            "background_background": "classic",
+            "background_color": "#FFFFFF",
+            "_flex_size": "grow"
+           },
+           "elements": [
+            {
+             "id": "a7c0800",
+             "elType": "widget",
+             "widgetType": "image",
+             "isInner": false,
+             "settings": {
+              "_title": "Executive Chef portrait placeholder",
+              "image": {
+               "id": "",
+               "url": "https://images.pexels.com/photos/32224391/pexels-photo-32224391.jpeg?auto=compress&cs=tinysrgb&w=1400"
+              },
+              "image_size": "full",
+              "width": {
+               "unit": "%",
+               "size": 100,
+               "sizes": []
+              },
+              "image_border_radius": {
+               "unit": "px",
+               "top": "0",
+               "right": "0",
+               "bottom": "0",
+               "left": "0",
+               "isLinked": true
+              },
+              "custom_css": "selector img {display:block;width:100%;max-width:100%;height:auto;aspect-ratio:1 / 1;object-fit:cover;object-position:center 33%;border-radius:0;}"
+             },
+             "elements": []
+            },
+            {
+             "id": "a7c0804",
+             "elType": "container",
+             "isInner": true,
+             "settings": {
+              "_title": "Executive Chef profile text",
+              "container_type": "flex",
+              "content_width": "full",
+              "flex_direction": "column",
+              "flex_gap": {
+               "unit": "px",
+               "size": 6,
+               "column": "6",
+               "row": "6",
+               "isLinked": true
+              },
+              "padding": {
+               "unit": "px",
+               "top": "18",
+               "right": "18",
+               "bottom": "20",
+               "left": "18",
+               "isLinked": false
+              },
+              "background_background": "classic",
+              "background_color": "#FFFFFF",
+              "_flex_size": "grow"
+             },
+             "elements": [
+              {
+               "id": "a7c0801",
+               "elType": "widget",
+               "widgetType": "heading",
+               "isInner": false,
+               "settings": {
+                "title": "Executive Chef",
+                "header_size": "h3",
+                "title_color": "#2F4F49",
+                "align": "left",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                 "unit": "px",
+                 "size": 23,
+                 "sizes": []
+                },
+                "typography_font_size_mobile": {
+                 "unit": "px",
+                 "size": 22,
+                 "sizes": []
+                },
+                "typography_font_weight": "600",
+                "typography_line_height": {
+                 "unit": "em",
+                 "size": 1.2,
+                 "sizes": []
+                }
+               },
+               "elements": []
+              },
+              {
+               "id": "a7c0802",
+               "elType": "widget",
+               "widgetType": "heading",
+               "isInner": false,
+               "settings": {
+                "title": "Culinary Direction",
+                "header_size": "p",
+                "title_color": "#475467",
+                "align": "left",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                 "unit": "px",
+                 "size": 13,
+                 "sizes": []
+                },
+                "typography_font_size_mobile": {
+                 "unit": "px",
+                 "size": 13,
+                 "sizes": []
+                },
+                "typography_font_weight": "600",
+                "typography_line_height": {
+                 "unit": "em",
+                 "size": 1.4,
+                 "sizes": []
+                }
+               },
+               "elements": []
+              },
+              {
+               "id": "a7c0803",
+               "elType": "widget",
+               "widgetType": "text-editor",
+               "isInner": false,
+               "settings": {
+                "editor": "<p>Shapes the menu around seasonal ingredients and balanced flavors, from dishes for sharing to a quiet dinner.</p>",
+                "align": "left",
+                "text_color": "#101828",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                 "unit": "px",
+                 "size": 15,
+                 "sizes": []
+                },
+                "typography_line_height": {
+                 "unit": "em",
+                 "size": 1.65,
+                 "sizes": []
+                },
+                "custom_css": "selector p {margin:0;}"
+               },
+               "elements": []
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "a7c080d",
+         "elType": "container",
+         "isInner": true,
+         "settings": {
+          "_title": "Sous Chef column",
+          "container_type": "flex",
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+           "unit": "px",
+           "size": 0,
+           "column": "0",
+           "row": "0",
+           "isLinked": true
+          },
+          "padding": {
+           "unit": "px",
+           "top": "0",
+           "right": "8",
+           "bottom": "0",
+           "left": "8",
+           "isLinked": false
+          },
+          "padding_mobile": {
+           "unit": "px",
+           "top": "0",
+           "right": "0",
+           "bottom": "0",
+           "left": "0",
+           "isLinked": true
+          },
+          "width": {
+           "unit": "%",
+           "size": 33.333,
+           "sizes": []
+          },
+          "width_mobile": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          }
+         },
+         "elements": [
+          {
+           "id": "a7c080c",
+           "elType": "container",
+           "isInner": true,
+           "settings": {
+            "_title": "Sous Chef profile card",
+            "container_type": "flex",
+            "content_width": "full",
+            "flex_direction": "column",
+            "flex_gap": {
+             "unit": "px",
+             "size": 0,
+             "column": "0",
+             "row": "0",
+             "isLinked": true
+            },
+            "padding": {
+             "unit": "px",
+             "top": "0",
+             "right": "0",
+             "bottom": "0",
+             "left": "0",
+             "isLinked": true
+            },
+            "background_background": "classic",
+            "background_color": "#FFFFFF",
+            "_flex_size": "grow"
+           },
+           "elements": [
+            {
+             "id": "a7c0807",
+             "elType": "widget",
+             "widgetType": "image",
+             "isInner": false,
+             "settings": {
+              "_title": "Sous Chef portrait placeholder",
+              "image": {
+               "id": "",
+               "url": "https://images.pexels.com/photos/16816198/pexels-photo-16816198.jpeg?auto=compress&cs=tinysrgb&w=1400"
+              },
+              "image_size": "full",
+              "width": {
+               "unit": "%",
+               "size": 100,
+               "sizes": []
+              },
+              "image_border_radius": {
+               "unit": "px",
+               "top": "0",
+               "right": "0",
+               "bottom": "0",
+               "left": "0",
+               "isLinked": true
+              },
+              "custom_css": "selector img {display:block;width:100%;max-width:100%;height:auto;aspect-ratio:1 / 1;object-fit:cover;object-position:center 33%;border-radius:0;}"
+             },
+             "elements": []
+            },
+            {
+             "id": "a7c080b",
+             "elType": "container",
+             "isInner": true,
+             "settings": {
+              "_title": "Sous Chef profile text",
+              "container_type": "flex",
+              "content_width": "full",
+              "flex_direction": "column",
+              "flex_gap": {
+               "unit": "px",
+               "size": 6,
+               "column": "6",
+               "row": "6",
+               "isLinked": true
+              },
+              "padding": {
+               "unit": "px",
+               "top": "18",
+               "right": "18",
+               "bottom": "20",
+               "left": "18",
+               "isLinked": false
+              },
+              "background_background": "classic",
+              "background_color": "#FFFFFF",
+              "_flex_size": "grow"
+             },
+             "elements": [
+              {
+               "id": "a7c0808",
+               "elType": "widget",
+               "widgetType": "heading",
+               "isInner": false,
+               "settings": {
+                "title": "Sous Chef",
+                "header_size": "h3",
+                "title_color": "#2F4F49",
+                "align": "left",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                 "unit": "px",
+                 "size": 23,
+                 "sizes": []
+                },
+                "typography_font_size_mobile": {
+                 "unit": "px",
+                 "size": 22,
+                 "sizes": []
+                },
+                "typography_font_weight": "600",
+                "typography_line_height": {
+                 "unit": "em",
+                 "size": 1.2,
+                 "sizes": []
+                }
+               },
+               "elements": []
+              },
+              {
+               "id": "a7c0809",
+               "elType": "widget",
+               "widgetType": "heading",
+               "isInner": false,
+               "settings": {
+                "title": "Kitchen & Service",
+                "header_size": "p",
+                "title_color": "#475467",
+                "align": "left",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                 "unit": "px",
+                 "size": 13,
+                 "sizes": []
+                },
+                "typography_font_size_mobile": {
+                 "unit": "px",
+                 "size": 13,
+                 "sizes": []
+                },
+                "typography_font_weight": "600",
+                "typography_line_height": {
+                 "unit": "em",
+                 "size": 1.4,
+                 "sizes": []
+                }
+               },
+               "elements": []
+              },
+              {
+               "id": "a7c080a",
+               "elType": "widget",
+               "widgetType": "text-editor",
+               "isInner": false,
+               "settings": {
+                "editor": "<p>Coordinates the kitchen during service, from slow-cooked bases to the fresh garnishes that finish each plate.</p>",
+                "align": "left",
+                "text_color": "#101828",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                 "unit": "px",
+                 "size": 15,
+                 "sizes": []
+                },
+                "typography_line_height": {
+                 "unit": "em",
+                 "size": 1.65,
+                 "sizes": []
+                },
+                "custom_css": "selector p {margin:0;}"
+               },
+               "elements": []
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "a7c0814",
+         "elType": "container",
+         "isInner": true,
+         "settings": {
+          "_title": "Pastry Chef column",
+          "container_type": "flex",
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+           "unit": "px",
+           "size": 0,
+           "column": "0",
+           "row": "0",
+           "isLinked": true
+          },
+          "padding": {
+           "unit": "px",
+           "top": "0",
+           "right": "8",
+           "bottom": "0",
+           "left": "8",
+           "isLinked": false
+          },
+          "padding_mobile": {
+           "unit": "px",
+           "top": "0",
+           "right": "0",
+           "bottom": "0",
+           "left": "0",
+           "isLinked": true
+          },
+          "width": {
+           "unit": "%",
+           "size": 33.333,
+           "sizes": []
+          },
+          "width_mobile": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          }
+         },
+         "elements": [
+          {
+           "id": "a7c0813",
+           "elType": "container",
+           "isInner": true,
+           "settings": {
+            "_title": "Pastry Chef profile card",
+            "container_type": "flex",
+            "content_width": "full",
+            "flex_direction": "column",
+            "flex_gap": {
+             "unit": "px",
+             "size": 0,
+             "column": "0",
+             "row": "0",
+             "isLinked": true
+            },
+            "padding": {
+             "unit": "px",
+             "top": "0",
+             "right": "0",
+             "bottom": "0",
+             "left": "0",
+             "isLinked": true
+            },
+            "background_background": "classic",
+            "background_color": "#FFFFFF",
+            "_flex_size": "grow"
+           },
+           "elements": [
+            {
+             "id": "a7c080e",
+             "elType": "widget",
+             "widgetType": "image",
+             "isInner": false,
+             "settings": {
+              "_title": "Pastry Chef portrait placeholder",
+              "image": {
+               "id": "",
+               "url": "https://images.pexels.com/photos/39576881/pexels-photo-39576881.jpeg?auto=compress&cs=tinysrgb&w=1400"
+              },
+              "image_size": "full",
+              "width": {
+               "unit": "%",
+               "size": 100,
+               "sizes": []
+              },
+              "image_border_radius": {
+               "unit": "px",
+               "top": "0",
+               "right": "0",
+               "bottom": "0",
+               "left": "0",
+               "isLinked": true
+              },
+              "custom_css": "selector img {display:block;width:100%;max-width:100%;height:auto;aspect-ratio:1 / 1;object-fit:cover;object-position:center 33%;border-radius:0;}"
+             },
+             "elements": []
+            },
+            {
+             "id": "a7c0812",
+             "elType": "container",
+             "isInner": true,
+             "settings": {
+              "_title": "Pastry Chef profile text",
+              "container_type": "flex",
+              "content_width": "full",
+              "flex_direction": "column",
+              "flex_gap": {
+               "unit": "px",
+               "size": 6,
+               "column": "6",
+               "row": "6",
+               "isLinked": true
+              },
+              "padding": {
+               "unit": "px",
+               "top": "18",
+               "right": "18",
+               "bottom": "20",
+               "left": "18",
+               "isLinked": false
+              },
+              "background_background": "classic",
+              "background_color": "#FFFFFF",
+              "_flex_size": "grow"
+             },
+             "elements": [
+              {
+               "id": "a7c080f",
+               "elType": "widget",
+               "widgetType": "heading",
+               "isInner": false,
+               "settings": {
+                "title": "Pastry Chef",
+                "header_size": "h3",
+                "title_color": "#2F4F49",
+                "align": "left",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                 "unit": "px",
+                 "size": 23,
+                 "sizes": []
+                },
+                "typography_font_size_mobile": {
+                 "unit": "px",
+                 "size": 22,
+                 "sizes": []
+                },
+                "typography_font_weight": "600",
+                "typography_line_height": {
+                 "unit": "em",
+                 "size": 1.2,
+                 "sizes": []
+                }
+               },
+               "elements": []
+              },
+              {
+               "id": "a7c0810",
+               "elType": "widget",
+               "widgetType": "heading",
+               "isInner": false,
+               "settings": {
+                "title": "Desserts & Presentation",
+                "header_size": "p",
+                "title_color": "#475467",
+                "align": "left",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                 "unit": "px",
+                 "size": 13,
+                 "sizes": []
+                },
+                "typography_font_size_mobile": {
+                 "unit": "px",
+                 "size": 13,
+                 "sizes": []
+                },
+                "typography_font_weight": "600",
+                "typography_line_height": {
+                 "unit": "em",
+                 "size": 1.4,
+                 "sizes": []
+                }
+               },
+               "elements": []
+              },
+              {
+               "id": "a7c0811",
+               "elType": "widget",
+               "widgetType": "text-editor",
+               "isInner": false,
+               "settings": {
+                "editor": "<p>Develops plated desserts that balance fruit, chocolate, and contrasting textures for a light finish.</p>",
+                "align": "left",
+                "text_color": "#101828",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                 "unit": "px",
+                 "size": 15,
+                 "sizes": []
+                },
+                "typography_line_height": {
+                 "unit": "em",
+                 "size": 1.65,
+                 "sizes": []
+                },
+                "custom_css": "selector p {margin:0;}"
+               },
+               "elements": []
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+  ]
+}

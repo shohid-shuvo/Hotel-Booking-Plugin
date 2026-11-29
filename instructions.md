@@ -6,24 +6,31 @@ Each task names the files it touches so the change stays reviewable.
 
 ## Website Brand Colors
 
-This is the user-approved palette extracted from the Aristocrats website logo. It supersedes the earlier green/gold and generic blue styling for this website.
+The official HOTEL ARISTOCRATS INN logo palette supersedes all previous blue/orange and green/gold styling. `assets/css/hotel-core.css` defines the canonical properties below.
 
-| Color role | Value | Use |
+| CSS property | Value | Role and mandatory foreground |
 | --- | --- | --- |
-| Primary Navy Blue | `#082465` | Headings, body text, prices, dark gallery surfaces and category badges |
-| Brand Teal / Ocean Blue | `#0A74A6` | Secondary text, links, input borders and focus indicators |
-| Bright Cyan / Aqua | `#1B9EC2` | Decorative accents, gallery selection borders and highlight effects |
-| Signature Amber Orange | `#F48C06` | Primary action backgrounds and price/availability accents |
-| Hover / Deep Orange | `#D97706` | Primary action hover background |
-| Light Tint Background | `#F0F8FB` | Amenities, light panels and subtle highlights |
+| `--arc-primary-red` | `#C81E24` | Book Now, Check Availability, Confirm Booking, active pagination; `#FFFFFF` |
+| `--arc-primary-red-hover` | `#A3161B` | CTA hover; `#FFFFFF` |
+| `--arc-brand-slate` | `#2F4F49` | Headings/card titles on white or sage; summary/hero/footer surfaces with `#FFFFFF` |
+| `--arc-brand-slate-dark` | `#1E3531` | Dark header/hover surfaces; `#FFFFFF` |
+| `--arc-surface-tint` | `#FDF2F2` | Warm rose surface; only `#101828` or `#A3161B` |
+| `--arc-sage-tint` | `#F2F6F5` | Sage surface; only `#101828` or `#2F4F49` |
+| `--arc-text-dark` | `#101828` | Primary body copy on white/light surfaces |
+| `--arc-text-muted` | `#475467` | Muted labels/subtitles on white only |
+| `--arc-border-light` | `#D5DBE3` | Decorative input/card borders; not a focus ring |
 
-- `assets/css/hotel-core.css` defines reusable `--arc-brand-*` custom properties. Apply these defaults to new plugin UI and Elementor designs; white surfaces and translucent versions of these brand colors are allowed.
-- Use Navy text on Orange and Hover Orange buttons. Their contrast ratios are approximately **5.93:1** and **4.54:1**. White text on these backgrounds does not meet the 4.5:1 target for normal text.
-- Teal text is suitable on white and Light Tint backgrounds. Cyan is an accent color; do not use it for normal-sized text on these light surfaces.
-- Keep keyboard focus visible. Indicate availability and status with readable text and an accent, rather than relying on color alone. Preserve the meaning of genuine success/error messages when designing future states.
-- Derive borders, shadows and light highlights from the brand RGB tokens. Keep color changes separate from unrelated layout or booking behavior changes.
-- These are this website's defaults, not API room data. Tenant configuration may override the tokens when future white-label support is implemented.
-- Elementor templates can have their own scoped Custom CSS and saved color controls. An already imported template must be updated separately to adopt a new palette.
+### Strict WCAG AA+ contrast rules
+
+- AA+ is the project's policy: require **at least 4.5:1** for all text, meaningful icons, button/badge labels, pagination and focus indicators, including hover, active/current, visited, disabled, placeholder and validation states. It is not a separate WCAG conformance level.
+- Red, red hover, slate and dark slate backgrounds must use **white foreground text/icons**. Never place `--arc-text-dark` or `--arc-text-muted` on these backgrounds. Their measured contrast against white is **5.73:1**, **7.81:1**, **8.99:1**, and **13.05:1** respectively.
+- Rose backgrounds allow only `--arc-text-dark` (**16.19:1**) or `--arc-primary-red-hover` (**7.13:1**). Sage backgrounds allow only `--arc-text-dark` (**16.29:1**) or `--arc-brand-slate` (**8.25:1**). White, bright red and muted text/icons are forbidden on both tints. These explicit pairings apply even when another color numerically passes.
+- On white, `--arc-text-dark` is **17.75:1**, muted text is **7.69:1**, slate is **8.99:1**, and primary red is **5.73:1**. Use slate for headings/card titles and dark text for body copy.
+- Use dark focus rings on light surfaces and white focus rings on dark surfaces, with at least 4.5:1 against the adjacent background. Red buttons on light surfaces need a white inner separator plus a dark outer ring. `--arc-border-light` is only **1.39:1** against white and must never be the sole focus indicator.
+- Preserve status meaning with text/icons, not color alone. Prefer opaque foregrounds, and check actual inherited colors and composited backgrounds before introducing transparency, images or gradients behind text.
+- Use the canonical variables for new UI. Legacy token names remain compatibility aliases only. PHP inline styles and email fallbacks must use the same approved values/pairings; email clients may not support CSS variables.
+- Change presentation only: do not alter API payloads, price authority, checkout validation, booking behavior or Elementor element/Container structure during a palette migration.
+- Elementor saved color controls and scoped Custom CSS must agree. Already imported templates require a separate re-import/update to adopt the revised JSON palette.
 
 ---
 

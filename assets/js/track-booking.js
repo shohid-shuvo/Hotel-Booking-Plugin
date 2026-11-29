@@ -33,7 +33,7 @@
             result.empty();
             if (!response.success) { result.append($('<p>').text(response.data.message || 'No matching reservation found.')); return; }
             var details = response.data, table = $('<dl>');
-            var labels = { bookingNumber: 'Booking number', status: 'Status', roomType: 'Room type', roomNumber: 'Assigned room', checkInDate: 'Check-in', checkOutDate: 'Check-out', totalNights: 'Nights', totalAmount: 'Total amount', paidAmount: 'Paid', dueAmount: 'Due', paymentStatus: 'Payment status' };
+            var labels = { bookingNumber: 'Booking number', status: 'Status', roomType: 'Room type', checkInDate: 'Check-in', checkOutDate: 'Check-out', totalNights: 'Nights', totalAmount: 'Total amount', paidAmount: 'Paid', dueAmount: 'Due', paymentStatus: 'Payment status' };
             $.each(labels, function (key, label) { if (details[key] !== undefined) { table.append($('<dt>').text(label), $('<dd>').text(String(details[key]))); } });
             result.append(table);
             wrap.data('arcVerifiedBooking', { reference: details.bookingNumber, phone: phone });

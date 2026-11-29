@@ -1,0 +1,1197 @@
+{
+  "content": [
+    {
+      "id": "ab00004",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "container_type": "flex",
+        "content_width": "boxed",
+        "boxed_width": {
+          "unit": "px",
+          "size": 1200,
+          "sizes": []
+        },
+        "width": {
+          "unit": "%",
+          "size": 100,
+          "sizes": []
+        },
+        "flex_direction": "column",
+        "flex_align_items": "center",
+        "flex_gap": {
+          "unit": "px",
+          "size": 16,
+          "column": "16",
+          "row": "16",
+          "isLinked": true
+        },
+        "padding": {
+          "unit": "px",
+          "top": "48",
+          "right": "24",
+          "bottom": "52",
+          "left": "24",
+          "isLinked": false
+        },
+        "margin": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": true
+        },
+        "html_tag": "section",
+        "_title": "Compact Search Hero",
+        "css_classes": "arc-search-hero",
+        "background_background": "classic",
+        "background_color": "#2F4F49",
+        "padding_tablet": {
+          "unit": "px",
+          "top": "42",
+          "right": "24",
+          "bottom": "46",
+          "left": "24",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "36",
+          "right": "20",
+          "bottom": "40",
+          "left": "20",
+          "isLinked": false
+        },
+        "custom_css": "/* The crimson divider is decorative; all hero text stays white. */\nselector { background: var(--arc-brand-slate, #2F4F49); color: #FFFFFF; }\nselector .elementor-widget { min-width: 0; margin-bottom: 0; }\nselector .elementor-heading-title, selector .elementor-widget-text-editor { color: #FFFFFF; }\nselector .arc-search-hero-copy { max-width: 680px; margin-inline: auto; }\nselector .elementor-widget-text-editor p { margin: 0; color: #FFFFFF; }\nselector .elementor-divider-separator { border-color: var(--arc-primary-red, #C81E24); }\nselector a, selector a:visited, selector a:hover { color: #FFFFFF; }\nselector a:focus-visible { outline: 2px solid #FFFFFF; outline-offset: 4px; }\n"
+      },
+      "elements": [
+        {
+          "id": "ab00001",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "_margin": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
+            },
+            "_padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
+            },
+            "title": "Available Rooms & Rates",
+            "header_size": "h1",
+            "title_color": "#FFFFFF",
+            "align": "center",
+            "_css_classes": "arc-search-hero-title",
+            "typography_typography": "custom",
+            "typography_font_family": "Playfair Display",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 46,
+              "sizes": []
+            },
+            "typography_font_weight": "600",
+            "typography_line_height": {
+              "unit": "em",
+              "size": 1.2,
+              "sizes": []
+            },
+            "typography_font_size_tablet": {
+              "unit": "px",
+              "size": 40,
+              "sizes": []
+            },
+            "typography_font_size_mobile": {
+              "unit": "px",
+              "size": 32,
+              "sizes": []
+            }
+          },
+          "elements": []
+        },
+        {
+          "id": "ab00002",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+            "_margin": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
+            },
+            "_padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
+            },
+            "editor": "<p>Find your stay at Aristocrats Inn. Compare available rooms and current rates for your dates and guests.</p>",
+            "align": "center",
+            "text_color": "#FFFFFF",
+            "_css_classes": "arc-search-hero-copy",
+            "typography_typography": "custom",
+            "typography_font_family": "Inter",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 16,
+              "sizes": []
+            },
+            "typography_font_weight": "400",
+            "typography_line_height": {
+              "unit": "em",
+              "size": 1.7,
+              "sizes": []
+            }
+          },
+          "elements": []
+        },
+        {
+          "id": "ab00003",
+          "elType": "widget",
+          "widgetType": "divider",
+          "settings": {
+            "_margin": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
+            },
+            "_padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
+            },
+            "style": "solid",
+            "color": "#C81E24",
+            "weight": {
+              "unit": "px",
+              "size": 3,
+              "sizes": []
+            },
+            "width": {
+              "unit": "px",
+              "size": 64,
+              "sizes": []
+            },
+            "align": "center",
+            "gap": {
+              "unit": "px",
+              "size": 0,
+              "sizes": []
+            }
+          },
+          "elements": []
+        }
+      ]
+    },
+    {
+      "id": "ab00009",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "container_type": "flex",
+        "content_width": "boxed",
+        "boxed_width": {
+          "unit": "px",
+          "size": 1200,
+          "sizes": []
+        },
+        "width": {
+          "unit": "%",
+          "size": 100,
+          "sizes": []
+        },
+        "flex_direction": "column",
+        "flex_align_items": "stretch",
+        "flex_gap": {
+          "unit": "px",
+          "size": 16,
+          "column": "16",
+          "row": "16",
+          "isLinked": true
+        },
+        "padding": {
+          "unit": "px",
+          "top": "20",
+          "right": "24",
+          "bottom": "20",
+          "left": "24",
+          "isLinked": false
+        },
+        "margin": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": true
+        },
+        "html_tag": "section",
+        "_title": "Sticky Modify Search",
+        "css_classes": "arc-search-modify",
+        "background_background": "classic",
+        "background_color": "#FDF2F2",
+        "padding_mobile": {
+          "unit": "px",
+          "top": "16",
+          "right": "16",
+          "bottom": "16",
+          "left": "16",
+          "isLinked": true
+        },
+        "sticky": "top",
+        "sticky_on": [
+          "desktop",
+          "tablet"
+        ],
+        "sticky_offset": 0,
+        "sticky_effects_offset": 0,
+        "z_index": 40,
+        "custom_css": "/* The verified shortcode owns submission, dates, and guest values. */\nselector {\n  background: var(--arc-surface-tint, #FDF2F2);\n  color: var(--arc-text-dark, #101828);\n  z-index: 40;\n  overflow: visible;\n  border-bottom: 1px solid var(--arc-border-light, #D5DBE3);\n}\nselector.elementor-sticky--active { box-shadow: 0 8px 24px rgba(47, 79, 73, .08); }\nselector .elementor-widget { min-width: 0; margin-bottom: 0; }\nselector .elementor-widget-text-editor p { margin: 0; }\nselector .arc-search-form {\n  display: flex;\n  flex-wrap: wrap;\n  align-items: flex-end;\n  gap: 16px;\n  width: 100%;\n  margin: 0;\n  padding: 0;\n  border: 0;\n  background: #FFFFFF;\n  box-shadow: none;\n}\nselector .arc-search-field {\n  display: flex;\n  flex: 1 1 180px;\n  flex-direction: column;\n  gap: 7px;\n  min-width: 0;\n  width: auto;\n  margin: 0;\n  padding: 0;\n}\nselector .arc-field-adults, selector .arc-field-children { flex: .7 1 100px; }\nselector .arc-field-submit { flex: 1 1 180px; }\nselector .arc-search-field label {\n  margin: 0;\n  color: var(--arc-text-dark, #101828);\n  font-family: Inter, Arial, sans-serif;\n  font-size: 12px;\n  font-weight: 600;\n  line-height: 1.5;\n}\nselector .arc-search-field input, selector .arc-search-field select {\n  box-sizing: border-box;\n  width: 100%;\n  min-width: 0;\n  min-height: 48px;\n  margin: 0;\n  padding: 10px 12px;\n  border: 1px solid var(--arc-border-light, #D5DBE3);\n  border-radius: 6px;\n  background: #FFFFFF;\n  color: var(--arc-text-dark, #101828);\n  font-family: Inter, Arial, sans-serif;\n  font-size: 14px;\n  line-height: 1.5;\n  opacity: 1;\n  color-scheme: light;\n}\nselector .arc-search-field :is(input, select):hover { border-color: var(--arc-brand-slate, #2F4F49); }\nselector .arc-search-field :is(input, select):focus {\n  border-color: var(--arc-text-dark, #101828);\n  outline: 2px solid var(--arc-text-dark, #101828);\n  outline-offset: 3px;\n}\nselector .arc-search-field input::placeholder { color: var(--arc-text-muted, #475467); opacity: 1; }\nselector .arc-search-field :is(input, select):disabled {\n  background: var(--arc-sage-tint, #F2F6F5);\n  color: var(--arc-text-dark, #101828);\n  opacity: 1;\n}\nselector .arc-search-field :is(input, select)[aria-invalid=\"true\"],\nselector .arc-search-field input:user-invalid {\n  border-color: var(--arc-primary-red-hover, #A3161B);\n  background: var(--arc-surface-tint, #FDF2F2);\n  color: var(--arc-text-dark, #101828);\n}\nselector .arc-search-submit {\n  display: inline-flex;\n  align-items: center;\n  justify-content: center;\n  width: 100%;\n  min-height: 48px;\n  margin: 0;\n  padding: 12px 16px;\n  border: 1px solid var(--arc-primary-red, #C81E24);\n  border-radius: 6px;\n  background: var(--arc-primary-red, #C81E24);\n  color: #FFFFFF;\n  font-family: Inter, Arial, sans-serif;\n  font-size: 14px;\n  font-weight: 600;\n  line-height: 1.5;\n  text-decoration: none;\n  white-space: normal;\n  cursor: pointer;\n  opacity: 1;\n  box-shadow: none;\n}\nselector .arc-search-submit:hover, selector .arc-search-submit:active {\n  border-color: var(--arc-primary-red-hover, #A3161B);\n  background: var(--arc-primary-red-hover, #A3161B);\n  color: #FFFFFF;\n}\nselector .arc-search-submit:disabled {\n  border-color: var(--arc-brand-slate, #2F4F49);\n  background: var(--arc-brand-slate, #2F4F49);\n  color: #FFFFFF;\n  cursor: not-allowed;\n  opacity: 1;\n}\nselector .arc-search-submit:focus-visible {\n  outline: 2px solid var(--arc-text-dark, #101828);\n  outline-offset: 4px;\n  box-shadow: 0 0 0 2px #FFFFFF;\n}\n@media (max-width: 1024px) {\n  selector .arc-search-form { gap: 12px; }\n  selector .arc-search-field { flex: 1 1 calc(25% - 12px); }\n  selector .arc-field-submit { flex-basis: 100%; }\n}\n@media (max-width: 767px) {\n  selector .arc-search-field { flex: 1 1 calc(50% - 12px); }\n  selector .arc-field-submit { flex-basis: 100%; }\n  selector .arc-search-field input, selector .arc-search-field select { font-size: 16px; padding-inline: 8px; }\n}\n"
+      },
+      "elements": [
+        {
+          "id": "ab00008",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "container_type": "flex",
+            "content_width": "full",
+            "width": {
+              "unit": "%",
+              "size": 100,
+              "sizes": []
+            },
+            "flex_direction": "column",
+            "flex_align_items": "stretch",
+            "flex_gap": {
+              "unit": "px",
+              "size": 10,
+              "column": "10",
+              "row": "10",
+              "isLinked": true
+            },
+            "padding": {
+              "unit": "px",
+              "top": "24",
+              "right": "24",
+              "bottom": "24",
+              "left": "24",
+              "isLinked": true
+            },
+            "margin": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
+            },
+            "html_tag": "div",
+            "_title": "Modify Search Card",
+            "css_classes": "arc-search-modify-card",
+            "background_background": "classic",
+            "background_color": "#FFFFFF",
+            "border_border": "solid",
+            "border_width": {
+              "unit": "px",
+              "top": "1",
+              "right": "1",
+              "bottom": "1",
+              "left": "1",
+              "isLinked": true
+            },
+            "border_color": "#D5DBE3",
+            "border_radius": {
+              "unit": "px",
+              "top": "12",
+              "right": "12",
+              "bottom": "12",
+              "left": "12",
+              "isLinked": true
+            },
+            "padding_tablet": {
+              "unit": "px",
+              "top": "20",
+              "right": "20",
+              "bottom": "20",
+              "left": "20",
+              "isLinked": true
+            },
+            "padding_mobile": {
+              "unit": "px",
+              "top": "18",
+              "right": "18",
+              "bottom": "18",
+              "left": "18",
+              "isLinked": true
+            }
+          },
+          "elements": [
+            {
+              "id": "ab00005",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "_margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "_padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "title": "Modify your search",
+                "header_size": "h2",
+                "title_color": "#2F4F49",
+                "align": "left",
+                "_css_classes": "arc-search-modify-title",
+                "typography_typography": "custom",
+                "typography_font_family": "Inter",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 22,
+                  "sizes": []
+                },
+                "typography_font_weight": "600",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.5,
+                  "sizes": []
+                },
+                "typography_font_size_tablet": {
+                  "unit": "px",
+                  "size": 21,
+                  "sizes": []
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 20,
+                  "sizes": []
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "ab00006",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "_margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "_padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "editor": "<p>Adjust your check-in, check-out and guest count to refresh availability.</p>",
+                "align": "left",
+                "text_color": "#475467",
+                "_css_classes": "arc-search-modify-copy",
+                "typography_typography": "custom",
+                "typography_font_family": "Inter",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 14,
+                  "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.7,
+                  "sizes": []
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "ab00007",
+              "elType": "widget",
+              "widgetType": "shortcode",
+              "settings": {
+                "_margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "_padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "shortcode": "[arc_search]",
+                "_css_classes": "arc-search-modify-shortcode"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ab0000b",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "container_type": "flex",
+        "content_width": "boxed",
+        "boxed_width": {
+          "unit": "px",
+          "size": 1200,
+          "sizes": []
+        },
+        "width": {
+          "unit": "%",
+          "size": 100,
+          "sizes": []
+        },
+        "flex_direction": "column",
+        "flex_align_items": "stretch",
+        "flex_gap": {
+          "unit": "px",
+          "size": 16,
+          "column": "16",
+          "row": "16",
+          "isLinked": true
+        },
+        "padding": {
+          "unit": "px",
+          "top": "72",
+          "right": "24",
+          "bottom": "80",
+          "left": "24",
+          "isLinked": false
+        },
+        "margin": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": true
+        },
+        "html_tag": "section",
+        "_title": "Live Room Search Results",
+        "css_classes": "arc-search-results",
+        "background_background": "classic",
+        "background_color": "#FFFFFF",
+        "padding_tablet": {
+          "unit": "px",
+          "top": "60",
+          "right": "24",
+          "bottom": "64",
+          "left": "24",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "48",
+          "right": "20",
+          "bottom": "52",
+          "left": "20",
+          "isLinked": false
+        },
+        "custom_css": "/* API data, availability, prices, and checkout remain owned by [arc_results]. */\nselector { background: #FFFFFF; color: var(--arc-text-dark, #101828); overflow: visible; }\nselector .elementor-widget { min-width: 0; width: 100%; margin-bottom: 0; }\nselector .arc-search-summary { margin: 0 0 28px; padding: 0; border: 0; background: #FFFFFF; color: var(--arc-text-dark, #101828); }\nselector .arc-search-summary h2 {\n  margin: 0 0 12px;\n  color: var(--arc-brand-slate, #2F4F49);\n  font-family: 'Playfair Display', Georgia, serif;\n  font-size: 38px;\n  font-weight: 600;\n  line-height: 1.2;\n}\nselector .arc-search-summary p {\n  margin: 0;\n  color: var(--arc-text-dark, #101828);\n  font-family: Inter, Arial, sans-serif;\n  font-size: 15px;\n  line-height: 1.7;\n}\nselector .arc-results-list { display: flex; flex-direction: column; gap: 28px; width: 100%; margin: 0; }\nselector .arc-result-card {\n  display: flex;\n  align-items: stretch;\n  gap: 0;\n  width: 100%;\n  min-width: 0;\n  margin: 0;\n  padding: 0;\n  overflow: visible;\n  border: 1px solid var(--arc-border-light, #D5DBE3);\n  border-radius: 12px;\n  background: #FFFFFF;\n  color: var(--arc-text-dark, #101828);\n  box-shadow: 0 5px 20px rgba(47, 79, 73, .04);\n}\nselector .arc-result-thumb { flex: 0 0 260px; width: 260px; min-height: 240px; margin: 0; overflow: hidden; border-radius: 11px 0 0 11px; }\nselector .arc-result-thumb img { display: block; width: 100%; max-width: 100%; height: 100%; object-fit: cover; object-position: center; }\nselector .arc-result-info { display: flex; flex: 1 1 0; flex-direction: column; gap: 14px; min-width: 0; padding: 24px; background: #FFFFFF; }\nselector .arc-result-info h3 {\n  margin: 0;\n  color: var(--arc-brand-slate, #2F4F49);\n  font-family: 'Playfair Display', Georgia, serif;\n  font-size: 25px;\n  font-weight: 600;\n  line-height: 1.25;\n  overflow-wrap: anywhere;\n}\nselector .arc-result-desc { margin: 0; color: var(--arc-text-dark, #101828); font-family: Inter, Arial, sans-serif; font-size: 14px; line-height: 1.7; }\nselector .arc-result-amenities { display: flex; flex-wrap: wrap; gap: 6px; margin: 0; }\nselector .arc-amenity-pill {\n  display: inline-flex;\n  max-width: 100%;\n  margin: 0;\n  padding: 5px 8px;\n  border: 1px solid var(--arc-border-light, #D5DBE3);\n  border-radius: 4px;\n  background: var(--arc-sage-tint, #F2F6F5);\n  color: var(--arc-text-dark, #101828);\n  font-family: Inter, Arial, sans-serif;\n  font-size: 12px;\n  line-height: 1.5;\n  opacity: 1;\n  overflow-wrap: anywhere;\n}\nselector .arc-rooms-left {\n  margin-top: auto !important;\n  color: var(--arc-brand-slate, #2F4F49) !important;\n  font-family: Inter, Arial, sans-serif;\n  line-height: 1.7;\n  opacity: 1;\n}\nselector .arc-result-pricing {\n  display: flex;\n  flex: 0 0 250px;\n  flex-direction: column;\n  justify-content: center;\n  gap: 16px;\n  box-sizing: border-box;\n  width: 250px;\n  min-width: 0;\n  margin: 0;\n  padding: 24px;\n  border-left: 1px solid var(--arc-border-light, #D5DBE3);\n  border-radius: 0 11px 11px 0;\n  background: var(--arc-sage-tint, #F2F6F5);\n  color: var(--arc-text-dark, #101828);\n  text-align: left;\n}\nselector .arc-rate-per-night { margin: 0; color: var(--arc-text-dark, #101828); font-family: Inter, Arial, sans-serif; font-size: 13px; line-height: 1.5; }\nselector .arc-rate-per-night strong { display: block; color: var(--arc-brand-slate, #2F4F49); font-family: 'Playfair Display', Georgia, serif; font-size: 28px; font-weight: 600; line-height: 1.25; overflow-wrap: anywhere; }\nselector .arc-rate-per-night span { color: var(--arc-text-dark, #101828); opacity: 1; }\nselector .arc-stay-total {\n  margin: 0;\n  padding: 12px;\n  border-radius: 6px;\n  background: var(--arc-brand-slate, #2F4F49);\n  color: #FFFFFF;\n  font-family: Inter, Arial, sans-serif;\n  font-size: 13px;\n  line-height: 1.7;\n  overflow-wrap: anywhere;\n}\nselector .arc-stay-total strong { color: #FFFFFF; }\nselector .arc-book-now-form { width: 100%; margin: 0; padding: 0; border: 0; background: transparent; }\nselector .arc-book-now-form .arc-btn-primary {\n  display: inline-flex;\n  align-items: center;\n  justify-content: center;\n  box-sizing: border-box;\n  width: 100%;\n  min-height: 48px;\n  margin: 0;\n  padding: 12px 16px;\n  border: 1px solid var(--arc-primary-red, #C81E24);\n  border-radius: 6px;\n  background: var(--arc-primary-red, #C81E24);\n  color: #FFFFFF;\n  font-family: Inter, Arial, sans-serif;\n  font-size: 14px;\n  font-weight: 600;\n  line-height: 1.5;\n  text-decoration: none;\n  white-space: normal;\n  cursor: pointer;\n  opacity: 1;\n  box-shadow: none;\n}\nselector .arc-book-now-form .arc-btn-primary:hover, selector .arc-book-now-form .arc-btn-primary:active {\n  border-color: var(--arc-primary-red-hover, #A3161B);\n  background: var(--arc-primary-red-hover, #A3161B);\n  color: #FFFFFF;\n}\nselector .arc-book-now-form .arc-btn-primary:disabled {\n  border-color: var(--arc-brand-slate, #2F4F49);\n  background: var(--arc-brand-slate, #2F4F49);\n  color: #FFFFFF;\n  cursor: not-allowed;\n  opacity: 1;\n}\nselector .arc-book-now-form .arc-btn-primary:focus-visible {\n  outline: 2px solid var(--arc-text-dark, #101828);\n  outline-offset: 4px;\n  box-shadow: 0 0 0 2px #FFFFFF;\n}\nselector :is(a, input, select):focus-visible { outline: 2px solid var(--arc-text-dark, #101828); outline-offset: 3px; }\nselector a, selector a:visited { color: var(--arc-primary-red-hover, #A3161B); text-decoration: underline; }\nselector .arc-search-prompt, selector .arc-notice {\n  margin: 0;\n  padding: 24px;\n  border: 1px solid var(--arc-border-light, #D5DBE3);\n  border-radius: 12px;\n  background: var(--arc-sage-tint, #F2F6F5);\n  color: var(--arc-text-dark, #101828);\n  font-family: Inter, Arial, sans-serif;\n  font-size: 16px;\n  line-height: 1.7;\n}\nselector .arc-notice-error { background: var(--arc-surface-tint, #FDF2F2); border-left: 4px solid var(--arc-primary-red-hover, #A3161B); color: var(--arc-text-dark, #101828); }\nselector .arc-search-prompt p, selector .arc-notice p { margin: 0; color: var(--arc-text-dark, #101828); }\nselector .arc-notice h3 { margin: 0 0 12px; color: var(--arc-text-dark, #101828); font-family: 'Playfair Display', Georgia, serif; font-size: 25px; line-height: 1.25; }\n/* The persistent modify-search bar supplies the visible form in fallback states. */\nselector .arc-search-prompt .arc-search-form, selector .arc-notice .arc-search-form { display: none; }\n@media (max-width: 1024px) {\n  selector .arc-result-thumb { flex-basis: 210px; width: 210px; }\n  selector .arc-result-info { padding: 20px; }\n  selector .arc-result-pricing { flex-basis: 220px; width: 220px; padding: 20px; }\n  selector .arc-search-summary h2 { font-size: 34px; }\n}\n@media (max-width: 767px) {\n  selector .arc-results-list { gap: 22px; }\n  selector .arc-result-card { flex-direction: column; }\n  selector .arc-result-thumb { flex: 0 0 auto; width: 100%; min-height: 0; aspect-ratio: 4 / 3; border-radius: 11px 11px 0 0; }\n  selector .arc-result-info { flex: 1 1 auto; padding: 20px; }\n  selector .arc-result-pricing { flex: 0 0 auto; width: 100%; padding: 20px; border-left: 0; border-top: 1px solid var(--arc-border-light, #D5DBE3); border-radius: 0 0 11px 11px; }\n  selector .arc-search-summary h2 { font-size: 30px; }\n}\n"
+      },
+      "elements": [
+        {
+          "id": "ab0000a",
+          "elType": "widget",
+          "widgetType": "shortcode",
+          "settings": {
+            "_margin": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
+            },
+            "_padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
+            },
+            "shortcode": "[arc_results]",
+            "_css_classes": "arc-search-results-shortcode"
+          },
+          "elements": []
+        }
+      ]
+    },
+    {
+      "id": "ab00014",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "container_type": "flex",
+        "content_width": "boxed",
+        "boxed_width": {
+          "unit": "px",
+          "size": 1200,
+          "sizes": []
+        },
+        "width": {
+          "unit": "%",
+          "size": 100,
+          "sizes": []
+        },
+        "flex_direction": "column",
+        "flex_align_items": "stretch",
+        "flex_gap": {
+          "unit": "px",
+          "size": 32,
+          "column": "32",
+          "row": "32",
+          "isLinked": true
+        },
+        "padding": {
+          "unit": "px",
+          "top": "64",
+          "right": "24",
+          "bottom": "72",
+          "left": "24",
+          "isLinked": false
+        },
+        "margin": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": true
+        },
+        "html_tag": "section",
+        "_title": "Booking Assurance & Policies",
+        "css_classes": "arc-search-assurance",
+        "background_background": "classic",
+        "background_color": "#F2F6F5",
+        "padding_mobile": {
+          "unit": "px",
+          "top": "48",
+          "right": "20",
+          "bottom": "52",
+          "left": "20",
+          "isLinked": false
+        },
+        "custom_css": "selector { background: var(--arc-sage-tint, #F2F6F5); color: var(--arc-text-dark, #101828); }\nselector .elementor-widget { min-width: 0; margin-bottom: 0; }\nselector .arc-search-assurance-card { flex: 1 1 0; min-width: 0; background: var(--arc-sage-tint, #F2F6F5); }\nselector .elementor-heading-title, selector .elementor-icon-box-title { color: var(--arc-brand-slate, #2F4F49); }\nselector .elementor-icon { color: var(--arc-brand-slate, #2F4F49); }\nselector .elementor-icon svg { fill: var(--arc-brand-slate, #2F4F49); }\nselector .elementor-icon-box-description { margin: 0; color: var(--arc-text-dark, #101828); opacity: 1; }\n@media (max-width: 767px) { selector .arc-search-assurance-card { flex: 1 1 auto; width: 100%; } }\n"
+      },
+      "elements": [
+        {
+          "id": "ab00013",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "_margin": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
+            },
+            "_padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
+            },
+            "title": "Book with confidence",
+            "header_size": "h2",
+            "title_color": "#2F4F49",
+            "align": "center",
+            "_css_classes": "arc-search-assurance-title",
+            "typography_typography": "custom",
+            "typography_font_family": "Playfair Display",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 34,
+              "sizes": []
+            },
+            "typography_font_weight": "600",
+            "typography_line_height": {
+              "unit": "em",
+              "size": 1.2,
+              "sizes": []
+            },
+            "typography_font_size_mobile": {
+              "unit": "px",
+              "size": 30,
+              "sizes": []
+            }
+          },
+          "elements": []
+        },
+        {
+          "id": "ab00012",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "container_type": "flex",
+            "content_width": "full",
+            "width": {
+              "unit": "%",
+              "size": 100,
+              "sizes": []
+            },
+            "flex_direction": "row",
+            "flex_align_items": "stretch",
+            "flex_gap": {
+              "unit": "px",
+              "size": 24,
+              "column": "24",
+              "row": "24",
+              "isLinked": true
+            },
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
+            },
+            "margin": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
+            },
+            "html_tag": "div",
+            "_title": "Three Booking Assurance Cards",
+            "css_classes": "arc-search-assurance-row",
+            "flex_direction_mobile": "column"
+          },
+          "elements": [
+            {
+              "id": "ab0000d",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "container_type": "flex",
+                "content_width": "full",
+                "width": {
+                  "unit": "%",
+                  "size": 33.333,
+                  "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_align_items": "stretch",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 16,
+                  "column": "16",
+                  "row": "16",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "24",
+                  "right": "24",
+                  "bottom": "24",
+                  "left": "24",
+                  "isLinked": true
+                },
+                "margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "html_tag": "div",
+                "_title": "Instant Confirmation",
+                "css_classes": "arc-search-assurance-card",
+                "width_mobile": {
+                  "unit": "%",
+                  "size": 100,
+                  "sizes": []
+                },
+                "background_background": "classic",
+                "background_color": "#F2F6F5",
+                "padding_mobile": {
+                  "unit": "px",
+                  "top": "20",
+                  "right": "20",
+                  "bottom": "20",
+                  "left": "20",
+                  "isLinked": true
+                },
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": true
+                },
+                "border_color": "#D5DBE3",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "12",
+                  "right": "12",
+                  "bottom": "12",
+                  "left": "12",
+                  "isLinked": true
+                }
+              },
+              "elements": [
+                {
+                  "id": "ab0000c",
+                  "elType": "widget",
+                  "widgetType": "icon-box",
+                  "settings": {
+                    "_margin": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": true
+                    },
+                    "_padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": true
+                    },
+                    "selected_icon": {
+                      "value": "fas fa-check-circle",
+                      "library": "fa-solid"
+                    },
+                    "view": "default",
+                    "position": "top",
+                    "title_text": "Instant Confirmation",
+                    "description_text": "Review your confirmation after your reservation is successfully completed.",
+                    "title_size": "h3",
+                    "text_align": "center",
+                    "primary_color": "#2F4F49",
+                    "icon_size": {
+                      "unit": "px",
+                      "size": 28,
+                      "sizes": []
+                    },
+                    "icon_space": {
+                      "unit": "px",
+                      "size": 18,
+                      "sizes": []
+                    },
+                    "title_bottom_space": {
+                      "unit": "px",
+                      "size": 10,
+                      "sizes": []
+                    },
+                    "title_color": "#2F4F49",
+                    "description_color": "#101828",
+                    "title_typography_typography": "custom",
+                    "title_typography_font_family": "Inter",
+                    "title_typography_font_size": {
+                      "unit": "px",
+                      "size": 20,
+                      "sizes": []
+                    },
+                    "title_typography_font_weight": "600",
+                    "title_typography_line_height": {
+                      "unit": "em",
+                      "size": 1.4,
+                      "sizes": []
+                    },
+                    "description_typography_typography": "custom",
+                    "description_typography_font_family": "Inter",
+                    "description_typography_font_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    },
+                    "description_typography_font_weight": "400",
+                    "description_typography_line_height": {
+                      "unit": "em",
+                      "size": 1.7,
+                      "sizes": []
+                    },
+                    "_css_classes": "arc-search-assurance-icon-box"
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "ab0000f",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "container_type": "flex",
+                "content_width": "full",
+                "width": {
+                  "unit": "%",
+                  "size": 33.333,
+                  "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_align_items": "stretch",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 16,
+                  "column": "16",
+                  "row": "16",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "24",
+                  "right": "24",
+                  "bottom": "24",
+                  "left": "24",
+                  "isLinked": true
+                },
+                "margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "html_tag": "div",
+                "_title": "Best Rate Guarantee",
+                "css_classes": "arc-search-assurance-card",
+                "width_mobile": {
+                  "unit": "%",
+                  "size": 100,
+                  "sizes": []
+                },
+                "background_background": "classic",
+                "background_color": "#F2F6F5",
+                "padding_mobile": {
+                  "unit": "px",
+                  "top": "20",
+                  "right": "20",
+                  "bottom": "20",
+                  "left": "20",
+                  "isLinked": true
+                },
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": true
+                },
+                "border_color": "#D5DBE3",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "12",
+                  "right": "12",
+                  "bottom": "12",
+                  "left": "12",
+                  "isLinked": true
+                }
+              },
+              "elements": [
+                {
+                  "id": "ab0000e",
+                  "elType": "widget",
+                  "widgetType": "icon-box",
+                  "settings": {
+                    "_margin": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": true
+                    },
+                    "_padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": true
+                    },
+                    "selected_icon": {
+                      "value": "fas fa-tag",
+                      "library": "fa-solid"
+                    },
+                    "view": "default",
+                    "position": "top",
+                    "title_text": "Best Rate Guarantee",
+                    "description_text": "View current room rates supplied directly by the hotel's booking system.",
+                    "title_size": "h3",
+                    "text_align": "center",
+                    "primary_color": "#2F4F49",
+                    "icon_size": {
+                      "unit": "px",
+                      "size": 28,
+                      "sizes": []
+                    },
+                    "icon_space": {
+                      "unit": "px",
+                      "size": 18,
+                      "sizes": []
+                    },
+                    "title_bottom_space": {
+                      "unit": "px",
+                      "size": 10,
+                      "sizes": []
+                    },
+                    "title_color": "#2F4F49",
+                    "description_color": "#101828",
+                    "title_typography_typography": "custom",
+                    "title_typography_font_family": "Inter",
+                    "title_typography_font_size": {
+                      "unit": "px",
+                      "size": 20,
+                      "sizes": []
+                    },
+                    "title_typography_font_weight": "600",
+                    "title_typography_line_height": {
+                      "unit": "em",
+                      "size": 1.4,
+                      "sizes": []
+                    },
+                    "description_typography_typography": "custom",
+                    "description_typography_font_family": "Inter",
+                    "description_typography_font_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    },
+                    "description_typography_font_weight": "400",
+                    "description_typography_line_height": {
+                      "unit": "em",
+                      "size": 1.7,
+                      "sizes": []
+                    },
+                    "_css_classes": "arc-search-assurance-icon-box"
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "ab00011",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "container_type": "flex",
+                "content_width": "full",
+                "width": {
+                  "unit": "%",
+                  "size": 33.333,
+                  "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_align_items": "stretch",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 16,
+                  "column": "16",
+                  "row": "16",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "24",
+                  "right": "24",
+                  "bottom": "24",
+                  "left": "24",
+                  "isLinked": true
+                },
+                "margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "html_tag": "div",
+                "_title": "Flexible Check-in/Check-out",
+                "css_classes": "arc-search-assurance-card",
+                "width_mobile": {
+                  "unit": "%",
+                  "size": 100,
+                  "sizes": []
+                },
+                "background_background": "classic",
+                "background_color": "#F2F6F5",
+                "padding_mobile": {
+                  "unit": "px",
+                  "top": "20",
+                  "right": "20",
+                  "bottom": "20",
+                  "left": "20",
+                  "isLinked": true
+                },
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": true
+                },
+                "border_color": "#D5DBE3",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "12",
+                  "right": "12",
+                  "bottom": "12",
+                  "left": "12",
+                  "isLinked": true
+                }
+              },
+              "elements": [
+                {
+                  "id": "ab00010",
+                  "elType": "widget",
+                  "widgetType": "icon-box",
+                  "settings": {
+                    "_margin": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": true
+                    },
+                    "_padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": true
+                    },
+                    "selected_icon": {
+                      "value": "fas fa-clock",
+                      "library": "fa-solid"
+                    },
+                    "view": "default",
+                    "position": "top",
+                    "title_text": "Flexible Check-in/Check-out",
+                    "description_text": "Contact the hotel about arrival and departure needs; availability and hotel policies apply.",
+                    "title_size": "h3",
+                    "text_align": "center",
+                    "primary_color": "#2F4F49",
+                    "icon_size": {
+                      "unit": "px",
+                      "size": 28,
+                      "sizes": []
+                    },
+                    "icon_space": {
+                      "unit": "px",
+                      "size": 18,
+                      "sizes": []
+                    },
+                    "title_bottom_space": {
+                      "unit": "px",
+                      "size": 10,
+                      "sizes": []
+                    },
+                    "title_color": "#2F4F49",
+                    "description_color": "#101828",
+                    "title_typography_typography": "custom",
+                    "title_typography_font_family": "Inter",
+                    "title_typography_font_size": {
+                      "unit": "px",
+                      "size": 20,
+                      "sizes": []
+                    },
+                    "title_typography_font_weight": "600",
+                    "title_typography_line_height": {
+                      "unit": "em",
+                      "size": 1.4,
+                      "sizes": []
+                    },
+                    "description_typography_typography": "custom",
+                    "description_typography_font_family": "Inter",
+                    "description_typography_font_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    },
+                    "description_typography_font_weight": "400",
+                    "description_typography_line_height": {
+                      "unit": "em",
+                      "size": 1.7,
+                      "sizes": []
+                    },
+                    "_css_classes": "arc-search-assurance-icon-box"
+                  },
+                  "elements": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "page_settings": {
+    "template": "elementor_header_footer",
+    "hide_title": "yes",
+    "background_background": "classic",
+    "background_color": "#FFFFFF"
+  },
+  "version": "0.4",
+  "title": "Aristocrats - Room Search Results Page",
+  "type": "page"
+}

@@ -63,7 +63,7 @@ class Order_Meta_Box {
 
 		$order_type = $order->get_meta( '_arc_order_type' );
 		if ( 'room' !== $order_type ) {
-			echo '<p style="color: #64748b; margin: 0;">' . esc_html__( 'This is a standard restaurant food or merchandise order (No hotel room attached).', 'arc-hotel-core' ) . '</p>';
+			echo '<p style="color: #475467; margin: 0;">' . esc_html__( 'This is a standard restaurant food or merchandise order (No hotel room attached).', 'arc-hotel-core' ) . '</p>';
 			return;
 		}
 
@@ -80,8 +80,11 @@ class Order_Meta_Box {
 		$order_id     = $order->get_id();
 		?>
 		<div class="arc-admin-order-meta">
-			<div style="margin-bottom: 15px;">
-				<span class="arc-status-badge arc-badge-<?php echo esc_attr( $sync_status ); ?>" style="display: inline-block; padding: 4px 10px; border-radius: 4px; font-weight: bold; font-size: 12px; text-transform: uppercase; background: <?php echo 'synced' === $sync_status ? '#e8f5e9; color: #2e7d32;' : ( 'failed' === $sync_status ? '#ffebee; color: #c62828;' : '#fff8e1; color: #f57f17;' ); ?>">
+			<style>
+#arc-retry-sync-btn:hover{background:var(--arc-primary-red-hover,#A3161B)!important;color:#FFFFFF!important;border-color:var(--arc-primary-red-hover,#A3161B)}
+#arc-retry-sync-btn:focus-visible{outline:2px solid var(--arc-text-dark,#101828);outline-offset:4px;box-shadow:0 0 0 2px #FFFFFF}
+</style><div style="margin-bottom: 15px;">
+				<span class="arc-status-badge arc-badge-<?php echo esc_attr( $sync_status ); ?>" style="display: inline-block; padding: 4px 10px; border-radius: 4px; font-weight: bold; font-size: 12px; text-transform: uppercase; background: <?php echo 'synced' === $sync_status ? '#F2F6F5; color: #2F4F49;' : ( 'failed' === $sync_status ? '#FDF2F2; color: #A3161B;' : '#FDF2F2; color: #A3161B;' ); ?>">
 					<?php echo esc_html( ucfirst( $sync_status ) ); ?>
 				</span>
 			</div>
@@ -130,7 +133,7 @@ class Order_Meta_Box {
 			</table>
 
 			<?php if ( ! empty( $last_error ) && 'synced' !== $sync_status ) : ?>
-				<div style="margin-top: 12px; padding: 8px; background: #ffebee; border-left: 3px solid #d32f2f; font-size: 12px; color: #b71c1c;">
+				<div style="margin-top: 12px; padding: 8px; background: #FDF2F2; border-left: 3px solid #A3161B; font-size: 12px; color: #A3161B;">
 					<strong><?php esc_html_e( 'Last Sync Error:', 'arc-hotel-core' ); ?></strong><br>
 					<?php echo esc_html( $last_error ); ?>
 				</div>
@@ -141,7 +144,7 @@ class Order_Meta_Box {
 					<p><label><input type="checkbox" id="arc-erp-checked" /> <?php esc_html_e( 'I checked the hotel ERP for this order and verified its reservation status.', 'arc-hotel-core' ); ?></label></p>
 					<p><label><?php esc_html_e( 'Existing ERP booking number (if found)', 'arc-hotel-core' ); ?><input type="text" id="arc-existing-reference" style="width:100%" /></label></p>
 					<p><?php esc_html_e( 'Enter the existing reference to link it. Leave it empty only after confirming that no reservation exists in the ERP.', 'arc-hotel-core' ); ?></p>
-					<button type="button" id="arc-retry-sync-btn" class="button button-primary" style="width: 100%;" onclick="arcRetrySync(<?php echo esc_attr( $order_id ); ?>);">
+					<button type="button" id="arc-retry-sync-btn" class="button button-primary" style="color: #FFFFFF; background: #C81E24; border-color: #A3161B; width: 100%;" onclick="arcRetrySync(<?php echo esc_attr( $order_id ); ?>);">
 						<?php esc_html_e( 'Link or Retry After ERP Check', 'arc-hotel-core' ); ?>
 					</button>
 				</div>

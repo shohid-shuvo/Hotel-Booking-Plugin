@@ -25,7 +25,6 @@ if ( ! function_exists( 'elementor_theme_do_location' ) || ! elementor_theme_do_
 		$terms      = get_the_terms( $post_id, \ARC\HotelCore\Rooms\Room_Post_Type::TAXONOMY );
 		$cat_name   = ! empty( $terms ) && ! is_wp_error( $terms ) ? $terms[0]->name : '';
 		$floor_name = get_post_meta( $post_id, '_arc_floor_name', true );
-		$room_num   = get_post_meta( $post_id, '_arc_room_number', true );
 		?>
 
 		<main id="primary" class="site-main arc-single-room-container">
