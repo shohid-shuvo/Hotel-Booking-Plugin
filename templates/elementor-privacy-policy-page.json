@@ -1,0 +1,564 @@
+{
+  "title": "Aristocrats - Privacy Policy Page",
+  "type": "page",
+  "version": "0.4",
+  "page_settings": {
+    "template": "elementor_header_footer",
+    "hide_title": "yes",
+    "background_background": "classic",
+    "background_color": "#FFFFFF"
+  },
+  "content": [
+    {
+      "id": "99d4de5",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "_title": "Aristocrats Privacy Policy Page",
+        "container_type": "flex",
+        "content_width": "full",
+        "flex_direction": "column",
+        "flex_align_items": "stretch",
+        "flex_gap": { "unit": "px", "column": "0", "row": "0", "isLinked": true },
+        "padding": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+        "border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+        "width": { "unit": "%", "size": 100, "sizes": [] },
+        "css_classes": "arc-policy-page",
+        "background_background": "classic",
+        "background_color": "#FFFFFF",
+        "custom_css": "selector, selector *, selector::before, selector::after, selector *::before, selector *::after { border-radius: 0px !important; }\nselector .arc-policy-card { max-inline-size: 920px; min-inline-size: 0; }\nselector .arc-policy-card .elementor-widget-text-editor { max-inline-size: 74ch; }\nselector .elementor-widget-text-editor :is(p, ul) { margin: 0; }\nselector .elementor-widget-text-editor ul { padding-inline-start: 1.35em; }\nselector .elementor-widget-text-editor :is(p, ul) + :is(p, ul) { margin-block-start: 12px; }\nselector .elementor-widget-text-editor li + li { margin-block-start: 6px; }\nselector .elementor-widget-text-editor a:any-link { text-decoration: underline; text-underline-offset: 0.2em; overflow-wrap: anywhere; }\nselector .elementor-widget-text-editor a:is(:hover, :active, :focus-visible) { text-decoration-thickness: 2px; }\nselector .elementor-widget-text-editor a:focus-visible { outline: 2px solid var(--arc-text-dark, #101828); outline-offset: 3px; }\nselector .arc-policy-hero a:any-link { color: #FFFFFF; }\nselector .arc-policy-hero a:focus-visible { outline-color: #FFFFFF; }\nselector .arc-policy-card a:any-link { color: var(--arc-brand-slate, #2F4F49); }\nselector .arc-policy-card a:is(:hover, :active) { color: var(--arc-brand-slate-dark, #1E3531); }"
+      },
+      "elements": [
+        {
+          "id": "3571af0",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "_title": "Architectural Hero",
+            "container_type": "flex",
+            "content_width": "boxed",
+            "flex_direction": "column",
+            "flex_align_items": "stretch",
+            "flex_gap": { "unit": "px", "column": "20", "row": "20", "isLinked": true },
+            "padding": { "unit": "px", "top": "78", "right": "24", "bottom": "82", "left": "24", "isLinked": false },
+            "border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+            "boxed_width": { "unit": "px", "size": 1200, "sizes": [] },
+            "html_tag": "section",
+            "background_background": "classic",
+            "background_color": "#2F4F49",
+            "flex_gap_mobile": { "unit": "px", "column": "16", "row": "16", "isLinked": true },
+            "padding_tablet": { "unit": "px", "top": "66", "right": "24", "bottom": "70", "left": "24", "isLinked": false },
+            "padding_mobile": { "unit": "px", "top": "52", "right": "20", "bottom": "56", "left": "20", "isLinked": false },
+            "border_border": "solid",
+            "border_width": { "unit": "px", "top": "0", "right": "0", "bottom": "4", "left": "0", "isLinked": false },
+            "border_color": "#C81E24",
+            "css_classes": "arc-policy-hero"
+          },
+          "elements": [
+            {
+              "id": "5339914",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "_border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+                "title": "ARISTOCRATS",
+                "header_size": "span",
+                "align": "left",
+                "title_color": "#FFFFFF",
+                "typography_typography": "custom",
+                "typography_font_family": "Inter",
+                "typography_font_size": { "unit": "px", "size": 12, "sizes": [] },
+                "typography_font_weight": "600",
+                "typography_line_height": { "unit": "em", "size": 1.5, "sizes": [] },
+                "typography_letter_spacing": { "unit": "px", "size": 2.5, "sizes": [] }
+              },
+              "elements": []
+            },
+            {
+              "id": "07ee68d",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "_border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+                "title": "Privacy Policy",
+                "header_size": "h1",
+                "align": "left",
+                "title_color": "#FFFFFF",
+                "typography_typography": "custom",
+                "typography_font_family": "Playfair Display",
+                "typography_font_size": { "unit": "px", "size": 64, "sizes": [] },
+                "typography_font_size_tablet": { "unit": "px", "size": 50, "sizes": [] },
+                "typography_font_size_mobile": { "unit": "px", "size": 40, "sizes": [] },
+                "typography_font_weight": "600",
+                "typography_line_height": { "unit": "em", "size": 1.2, "sizes": [] }
+              },
+              "elements": []
+            },
+            {
+              "id": "f3de738",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "_border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+                "editor": "<p>How Hotel Aristocrats Inn collects, uses, and protects your personal information</p>",
+                "text_color": "#FFFFFF",
+                "align": "left",
+                "typography_typography": "custom",
+                "typography_font_family": "Inter",
+                "typography_font_size": { "unit": "px", "size": 17, "sizes": [] },
+                "typography_font_weight": "400",
+                "typography_line_height": { "unit": "em", "size": 1.7, "sizes": [] }
+              },
+              "elements": []
+            },
+            {
+              "id": "943d454",
+              "elType": "widget",
+              "widgetType": "divider",
+              "isInner": false,
+              "settings": {
+                "_border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+                "style": "solid",
+                "color": "#FFFFFF",
+                "weight": { "unit": "px", "size": 2, "sizes": [] },
+                "width": { "unit": "px", "size": 64, "sizes": [] },
+                "align": "left",
+                "gap": { "unit": "px", "size": 0, "sizes": [] },
+                "border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true }
+              },
+              "elements": []
+            },
+            {
+              "id": "9d58bcb",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "_border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+                "editor": "<p>Last Updated: November 2026</p>",
+                "text_color": "#FFFFFF",
+                "align": "left",
+                "typography_typography": "custom",
+                "typography_font_family": "Inter",
+                "typography_font_size": { "unit": "px", "size": 13, "sizes": [] },
+                "typography_font_weight": "600",
+                "typography_line_height": { "unit": "em", "size": 1.7, "sizes": [] },
+                "_css_classes": "arc-policy-hero-note"
+              },
+              "elements": []
+            }
+          ]
+        },
+        {
+          "id": "bb2d3eb",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "_title": "Policy Content",
+            "container_type": "flex",
+            "content_width": "boxed",
+            "flex_direction": "column",
+            "flex_align_items": "center",
+            "flex_gap": { "unit": "px", "column": "0", "row": "0", "isLinked": true },
+            "padding": { "unit": "px", "top": "64", "right": "24", "bottom": "64", "left": "24", "isLinked": false },
+            "boxed_width": { "unit": "px", "size": 1200, "sizes": [] },
+            "padding_mobile": { "unit": "px", "top": "40", "right": "20", "bottom": "40", "left": "20", "isLinked": false },
+            "background_background": "classic",
+            "background_color": "#F2F6F5",
+            "border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true }
+          },
+          "elements": [
+            {
+              "id": "6b39b0d",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "_title": "Policy Card",
+                "container_type": "flex",
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_align_items": "stretch",
+                "flex_gap": { "unit": "px", "column": "24", "row": "24", "isLinked": true },
+                "padding": { "unit": "px", "top": "32", "right": "32", "bottom": "32", "left": "32", "isLinked": true },
+                "width": { "unit": "%", "size": 100, "sizes": [] },
+                "html_tag": "article",
+                "css_classes": "arc-policy-card",
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "flex_gap_mobile": { "unit": "px", "column": "20", "row": "20", "isLinked": true },
+                "padding_mobile": { "unit": "px", "top": "20", "right": "20", "bottom": "20", "left": "20", "isLinked": true },
+                "border_border": "solid",
+                "border_width": { "unit": "px", "top": "1", "right": "1", "bottom": "1", "left": "1", "isLinked": true },
+                "border_color": "#D5DBE3",
+                "border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true }
+              },
+              "elements": [
+                {
+                  "id": "ceaf0d7",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "_title": "Information We Collect",
+                    "container_type": "flex",
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "flex_align_items": "stretch",
+                    "flex_gap": { "unit": "px", "column": "14", "row": "14", "isLinked": true },
+                    "padding": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+                    "html_tag": "section",
+                    "flex_gap_mobile": { "unit": "px", "column": "12", "row": "12", "isLinked": true },
+                    "border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true }
+                  },
+                  "elements": [
+                    {
+                      "id": "b29097d",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "_border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+                        "title": "Information We Collect",
+                        "header_size": "h2",
+                        "align": "left",
+                        "title_color": "#2F4F49",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Playfair Display",
+                        "typography_font_size": { "unit": "px", "size": 38, "sizes": [] },
+                        "typography_font_size_tablet": { "unit": "px", "size": 34, "sizes": [] },
+                        "typography_font_size_mobile": { "unit": "px", "size": 30, "sizes": [] },
+                        "typography_font_weight": "600",
+                        "typography_line_height": { "unit": "em", "size": 1.2, "sizes": [] }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "fe098fc",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "_border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+                        "editor": "<p>We collect information you provide when you reserve a room, check in, place a food order, or contact us.</p><ul><li>Your name, phone number, and email address.</li><li>Your National ID (NID) or passport number at check-in to verify your identity and meet applicable guest registration requirements in Bangladesh.</li><li>Your check-in and check-out preferences.</li><li>Your delivery address when you order food for delivery.</li></ul>",
+                        "text_color": "#101828",
+                        "align": "left",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Inter",
+                        "typography_font_size": { "unit": "px", "size": 15, "sizes": [] },
+                        "typography_font_weight": "400",
+                        "typography_line_height": { "unit": "em", "size": 1.7, "sizes": [] }
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "d1ca463",
+                  "elType": "widget",
+                  "widgetType": "divider",
+                  "isInner": false,
+                  "settings": {
+                    "_border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+                    "style": "solid",
+                    "color": "#2F4F49",
+                    "weight": { "unit": "px", "size": 1, "sizes": [] },
+                    "width": { "unit": "px", "size": 64, "sizes": [] },
+                    "align": "left",
+                    "gap": { "unit": "px", "size": 0, "sizes": [] },
+                    "border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "6e43582",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "_title": "How We Use Your Information",
+                    "container_type": "flex",
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "flex_align_items": "stretch",
+                    "flex_gap": { "unit": "px", "column": "14", "row": "14", "isLinked": true },
+                    "padding": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+                    "html_tag": "section",
+                    "flex_gap_mobile": { "unit": "px", "column": "12", "row": "12", "isLinked": true },
+                    "border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true }
+                  },
+                  "elements": [
+                    {
+                      "id": "6e049d9",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "_border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+                        "title": "How We Use Your Information",
+                        "header_size": "h2",
+                        "align": "left",
+                        "title_color": "#2F4F49",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Playfair Display",
+                        "typography_font_size": { "unit": "px", "size": 38, "sizes": [] },
+                        "typography_font_size_tablet": { "unit": "px", "size": 34, "sizes": [] },
+                        "typography_font_size_mobile": { "unit": "px", "size": 30, "sizes": [] },
+                        "typography_font_weight": "600",
+                        "typography_line_height": { "unit": "em", "size": 1.2, "sizes": [] }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "3886f0d",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "_border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+                        "editor": "<ul><li>Process room reservations through our Hotel Management System.</li><li>Prepare and fulfill restaurant orders, including food deliveries.</li><li>Send booking confirmations and updates by email or SMS.</li><li>Verify guest identities at the front desk.</li></ul>",
+                        "text_color": "#101828",
+                        "align": "left",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Inter",
+                        "typography_font_size": { "unit": "px", "size": 15, "sizes": [] },
+                        "typography_font_weight": "400",
+                        "typography_line_height": { "unit": "em", "size": 1.7, "sizes": [] }
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "a68ce70",
+                  "elType": "widget",
+                  "widgetType": "divider",
+                  "isInner": false,
+                  "settings": {
+                    "_border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+                    "style": "solid",
+                    "color": "#2F4F49",
+                    "weight": { "unit": "px", "size": 1, "sizes": [] },
+                    "width": { "unit": "px", "size": 64, "sizes": [] },
+                    "align": "left",
+                    "gap": { "unit": "px", "size": 0, "sizes": [] },
+                    "border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "96c3304",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "_title": "Payment Security",
+                    "container_type": "flex",
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "flex_align_items": "stretch",
+                    "flex_gap": { "unit": "px", "column": "14", "row": "14", "isLinked": true },
+                    "padding": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+                    "html_tag": "section",
+                    "flex_gap_mobile": { "unit": "px", "column": "12", "row": "12", "isLinked": true },
+                    "border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true }
+                  },
+                  "elements": [
+                    {
+                      "id": "76937e4",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "_border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+                        "title": "Payment Security",
+                        "header_size": "h2",
+                        "align": "left",
+                        "title_color": "#2F4F49",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Playfair Display",
+                        "typography_font_size": { "unit": "px", "size": 38, "sizes": [] },
+                        "typography_font_size_tablet": { "unit": "px", "size": 34, "sizes": [] },
+                        "typography_font_size_mobile": { "unit": "px", "size": 30, "sizes": [] },
+                        "typography_font_weight": "600",
+                        "typography_line_height": { "unit": "em", "size": 1.2, "sizes": [] }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "3ad1633",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "_border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+                        "editor": "<p>We process online payments through encrypted WooCommerce payment gateways. We do not store raw credit or debit card numbers or mobile financial services (MFS) PINs on our servers.</p>",
+                        "text_color": "#101828",
+                        "align": "left",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Inter",
+                        "typography_font_size": { "unit": "px", "size": 15, "sizes": [] },
+                        "typography_font_weight": "400",
+                        "typography_line_height": { "unit": "em", "size": 1.7, "sizes": [] }
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "37bb6bf",
+                  "elType": "widget",
+                  "widgetType": "divider",
+                  "isInner": false,
+                  "settings": {
+                    "_border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+                    "style": "solid",
+                    "color": "#2F4F49",
+                    "weight": { "unit": "px", "size": 1, "sizes": [] },
+                    "width": { "unit": "px", "size": 64, "sizes": [] },
+                    "align": "left",
+                    "gap": { "unit": "px", "size": 0, "sizes": [] },
+                    "border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "404f764",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "_title": "Data Sharing & Legal Compliance",
+                    "container_type": "flex",
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "flex_align_items": "stretch",
+                    "flex_gap": { "unit": "px", "column": "14", "row": "14", "isLinked": true },
+                    "padding": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+                    "html_tag": "section",
+                    "flex_gap_mobile": { "unit": "px", "column": "12", "row": "12", "isLinked": true },
+                    "border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true }
+                  },
+                  "elements": [
+                    {
+                      "id": "133471f",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "_border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+                        "title": "Data Sharing & Legal Compliance",
+                        "header_size": "h2",
+                        "align": "left",
+                        "title_color": "#2F4F49",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Playfair Display",
+                        "typography_font_size": { "unit": "px", "size": 38, "sizes": [] },
+                        "typography_font_size_tablet": { "unit": "px", "size": 34, "sizes": [] },
+                        "typography_font_size_mobile": { "unit": "px", "size": 30, "sizes": [] },
+                        "typography_font_weight": "600",
+                        "typography_line_height": { "unit": "em", "size": 1.2, "sizes": [] }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "c298842",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "_border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+                        "editor": "<p>We treat your information as confidential. We share it only with authorized hotel staff and service providers who need it for hotel operations, such as processing payments or delivering food. We disclose guest registration records to local law enforcement or other competent authorities only when required by applicable law in Bangladesh.</p>",
+                        "text_color": "#101828",
+                        "align": "left",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Inter",
+                        "typography_font_size": { "unit": "px", "size": 15, "sizes": [] },
+                        "typography_font_weight": "400",
+                        "typography_line_height": { "unit": "em", "size": 1.7, "sizes": [] }
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "6bdff11",
+                  "elType": "widget",
+                  "widgetType": "divider",
+                  "isInner": false,
+                  "settings": {
+                    "_border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+                    "style": "solid",
+                    "color": "#2F4F49",
+                    "weight": { "unit": "px", "size": 1, "sizes": [] },
+                    "width": { "unit": "px", "size": 64, "sizes": [] },
+                    "align": "left",
+                    "gap": { "unit": "px", "size": 0, "sizes": [] },
+                    "border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "2c539c2",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "_title": "Guest Rights & Contact",
+                    "container_type": "flex",
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "flex_align_items": "stretch",
+                    "flex_gap": { "unit": "px", "column": "14", "row": "14", "isLinked": true },
+                    "padding": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+                    "html_tag": "section",
+                    "flex_gap_mobile": { "unit": "px", "column": "12", "row": "12", "isLinked": true },
+                    "border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true }
+                  },
+                  "elements": [
+                    {
+                      "id": "92f9a0c",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "_border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+                        "title": "Guest Rights & Contact",
+                        "header_size": "h2",
+                        "align": "left",
+                        "title_color": "#2F4F49",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Playfair Display",
+                        "typography_font_size": { "unit": "px", "size": 38, "sizes": [] },
+                        "typography_font_size_tablet": { "unit": "px", "size": 34, "sizes": [] },
+                        "typography_font_size_mobile": { "unit": "px", "size": 30, "sizes": [] },
+                        "typography_font_weight": "600",
+                        "typography_line_height": { "unit": "em", "size": 1.2, "sizes": [] }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "d01b912",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "_border_radius": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+                        "editor": "<p>Subject to applicable law, you may request access to, correction of, or deletion of your personal information. We may verify your identity before acting on your request.</p><p>Email <a href=\"mailto:info@hotelaristocratsinn.com\">info@hotelaristocratsinn.com</a> or contact us through our <a href=\"https://www.facebook.com/hotelaristocratsinn/\">official Facebook page</a>. Please do not send ID documents, card details, or PINs by email or Facebook.</p>",
+                        "text_color": "#101828",
+                        "align": "left",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Inter",
+                        "typography_font_size": { "unit": "px", "size": 15, "sizes": [] },
+                        "typography_font_weight": "400",
+                        "typography_line_height": { "unit": "em", "size": 1.7, "sizes": [] }
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

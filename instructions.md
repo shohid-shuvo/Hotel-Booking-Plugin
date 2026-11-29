@@ -4,6 +4,34 @@ All code, comments, and commit messages in **English**.
 Work through phases in order. Do not start a phase until the previous phase's exit criteria pass.
 Each task names the files it touches so the change stays reviewable.
 
+## Website Brand Colors
+
+The official HOTEL ARISTOCRATS INN logo palette supersedes all previous blue/orange and green/gold styling. `assets/css/hotel-core.css` defines the canonical properties below.
+
+| CSS property | Value | Role and mandatory foreground |
+| --- | --- | --- |
+| `--arc-primary-red` | `#C81E24` | Book Now, Check Availability, Confirm Booking, active pagination; `#FFFFFF` |
+| `--arc-primary-red-hover` | `#A3161B` | CTA hover; `#FFFFFF` |
+| `--arc-brand-slate` | `#2F4F49` | Headings/card titles on white or sage; summary/hero/footer surfaces with `#FFFFFF` |
+| `--arc-brand-slate-dark` | `#1E3531` | Dark header/hover surfaces; `#FFFFFF` |
+| `--arc-surface-tint` | `#FDF2F2` | Warm rose surface; only `#101828` or `#A3161B` |
+| `--arc-sage-tint` | `#F2F6F5` | Sage surface; only `#101828` or `#2F4F49` |
+| `--arc-text-dark` | `#101828` | Primary body copy on white/light surfaces |
+| `--arc-text-muted` | `#475467` | Muted labels/subtitles on white only |
+| `--arc-border-light` | `#D5DBE3` | Decorative input/card borders; not a focus ring |
+
+### Strict WCAG AA+ contrast rules
+
+- AA+ is the project's policy: require **at least 4.5:1** for all text, meaningful icons, button/badge labels, pagination and focus indicators, including hover, active/current, visited, disabled, placeholder and validation states. It is not a separate WCAG conformance level.
+- Red, red hover, slate and dark slate backgrounds must use **white foreground text/icons**. Never place `--arc-text-dark` or `--arc-text-muted` on these backgrounds. Their measured contrast against white is **5.73:1**, **7.81:1**, **8.99:1**, and **13.05:1** respectively.
+- Rose backgrounds allow only `--arc-text-dark` (**16.19:1**) or `--arc-primary-red-hover` (**7.13:1**). Sage backgrounds allow only `--arc-text-dark` (**16.29:1**) or `--arc-brand-slate` (**8.25:1**). White, bright red and muted text/icons are forbidden on both tints. These explicit pairings apply even when another color numerically passes.
+- On white, `--arc-text-dark` is **17.75:1**, muted text is **7.69:1**, slate is **8.99:1**, and primary red is **5.73:1**. Use slate for headings/card titles and dark text for body copy.
+- Use dark focus rings on light surfaces and white focus rings on dark surfaces, with at least 4.5:1 against the adjacent background. Red buttons on light surfaces need a white inner separator plus a dark outer ring. `--arc-border-light` is only **1.39:1** against white and must never be the sole focus indicator.
+- Preserve status meaning with text/icons, not color alone. Prefer opaque foregrounds, and check actual inherited colors and composited backgrounds before introducing transparency, images or gradients behind text.
+- Use the canonical variables for new UI. Legacy token names remain compatibility aliases only. PHP inline styles and email fallbacks must use the same approved values/pairings; email clients may not support CSS variables.
+- Change presentation only: do not alter API payloads, price authority, checkout validation, booking behavior or Elementor element/Container structure during a palette migration.
+- Elementor saved color controls and scoped Custom CSS must agree. Already imported templates require a separate re-import/update to adopt the revised JSON palette.
+
 ---
 
 ## Phase 0 — Baseline and safety net
@@ -299,3 +327,10 @@ Ship only when all of these are true:
 - **Never** retry a write without first checking whether the previous attempt landed.
 - Every new option, transient, table, and cron must be prefixed `arc_` and cleaned up on uninstall.
 - Comments and identifiers in English; user-facing strings wrapped in the `arc-hotel-core` text domain.
+
+## Elementor Pro JSON Architecture Rules (STRICT)
+- **Standard Flexbox Containers ONLY:** When creating sections, wrappers, rows, or grids in any Elementor `.json` template, strictly use standard **Flexbox Container** elements (`"elType": "container"`).
+- **STRICTLY FORBIDDEN Layout Elements:**
+  - NEVER use legacy `"elType": "section"`, `"elType": "column"`, or Inner Section widgets (`"isInner": true` section).
+  - NEVER use Elementor V4 experimental **Atomic Elements / Atomic Widgets** (e.g., `e-flexbox`, `e-div-block`, `e-heading`, `e-image`, `e-button`, or any `atomic` widget types).
+- **Allowed Content Widgets:** Inside `"elType": "container"`, only use classic stable Elementor widgets (`heading`, `text-editor`, `button`, `image`, `icon-list`, `icon-box`, `divider`, `spacer`, `shortcode`).

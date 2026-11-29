@@ -2,8 +2,43 @@
  * Global Styles for Aristocrats Hotel Showcase, Search, and Results
  */
 
+/* Official HOTEL ARISTOCRATS INN palette and strict foreground roles. */
+:root {
+	--arc-primary-red: #C81E24;
+	--arc-primary-red-hover: #A3161B;
+	--arc-brand-slate: #2F4F49;
+	--arc-brand-slate-dark: #1E3531;
+	--arc-surface-tint: #FDF2F2;
+	--arc-sage-tint: #F2F6F5;
+	--arc-text-dark: #101828;
+	--arc-text-muted: #475467;
+	--arc-border-light: #D5DBE3;
+	--arc-surface: #FFFFFF;
+	--arc-primary-red-rgb: 200, 30, 36;
+	--arc-brand-slate-rgb: 47, 79, 73;
+	--arc-text-dark-rgb: 16, 24, 40;
+	--arc-border: var(--arc-border-light);
+	--arc-price-tint: var(--arc-surface-tint);
+
+	/* Compatibility aliases; new UI uses the canonical properties above. */
+	--arc-brand-navy: var(--arc-brand-slate);
+	--arc-brand-teal: var(--arc-brand-slate);
+	--arc-brand-cyan: var(--arc-brand-slate);
+	--arc-brand-orange: var(--arc-primary-red);
+	--arc-brand-orange-hover: var(--arc-primary-red-hover);
+	--arc-brand-tint: var(--arc-sage-tint);
+	--arc-brand-navy-rgb: var(--arc-brand-slate-rgb);
+	--arc-brand-teal-rgb: var(--arc-brand-slate-rgb);
+	--arc-brand-cyan-rgb: var(--arc-brand-slate-rgb);
+	--arc-brand-orange-rgb: var(--arc-primary-red-rgb);
+	--arc-primary-navy: var(--arc-brand-slate);
+	--arc-accent-orange: var(--arc-primary-red);
+}
+
 .arc-rooms-grid {
 	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	align-items: stretch;
 	gap: 25px;
 	margin: 30px 0;
 }
@@ -22,11 +57,14 @@
 }
 
 .arc-room-card {
-	background: #ffffff;
-	border: 1px solid #e2e8f0;
+	box-sizing: border-box;
+	min-width: 0;
+	height: 100%;
+	background: var(--arc-surface);
+	border: 1px solid var(--arc-border-light, #D5DBE3);
 	border-radius: 10px;
 	overflow: hidden;
-	box-shadow: 0 2px 4px rgba(0,0,0,0.04);
+	box-shadow: 0 2px 4px rgba(var(--arc-brand-slate-rgb), 0.04);
 	display: flex;
 	flex-direction: column;
 	transition: transform 0.2s ease, box-shadow 0.2s ease;
@@ -34,13 +72,27 @@
 
 .arc-room-card:hover {
 	transform: translateY(-4px);
-	box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+	box-shadow: 0 10px 15px -3px rgba(var(--arc-brand-slate-rgb), 0.1);
 }
 
 .arc-room-thumb {
 	position: relative;
+	width: 100%;
 	height: 220px;
+	flex-shrink: 0;
 	overflow: hidden;
+}
+
+.arc-room-thumb > a {
+	display: block;
+	width: 100%;
+	height: 100%;
+}
+
+/* Enforce white foregrounds on branded badge backgrounds. */
+.arc-room-badge {
+	background: var(--arc-brand-slate, #2F4F49) !important;
+	color: var(--arc-surface, #FFFFFF) !important;
 }
 
 .arc-room-thumb img {
@@ -56,6 +108,7 @@
 }
 
 .arc-room-details {
+	min-width: 0;
 	padding: 20px;
 	flex: 1;
 	display: flex;
@@ -69,13 +122,18 @@
 }
 
 .arc-room-title a {
-	color: #0f172a;
+	overflow-wrap: anywhere;
+	color: var(--arc-brand-slate, #2F4F49);
 	text-decoration: none;
+}
+
+.arc-room-title a:hover {
+	color: var(--arc-brand-slate, #2F4F49);
 }
 
 .arc-room-capacity {
 	font-size: 13px;
-	color: #64748b;
+	color: var(--arc-text-muted);
 	margin-bottom: 15px;
 }
 
@@ -87,8 +145,8 @@
 }
 
 .arc-amenity-pill {
-	background: #f1f5f9;
-	color: #475569;
+	background: var(--arc-sage-tint);
+	color: var(--arc-text-dark, #101828);
 	font-size: 11px;
 	padding: 3px 8px;
 	border-radius: 4px;
@@ -97,26 +155,30 @@
 .arc-room-footer {
 	margin-top: auto;
 	display: flex;
+	flex-wrap: wrap;
+	gap: 12px;
 	justify-content: space-between;
 	align-items: center;
-	border-top: 1px solid #f1f5f9;
+	border-top: 1px solid var(--arc-border-light, #D5DBE3);
 	padding-top: 15px;
 }
 
 .arc-room-price {
+	min-width: 0;
+	overflow-wrap: anywhere;
 	display: flex;
 	flex-direction: column;
 }
 
 .arc-room-price .arc-from {
 	font-size: 11px;
-	color: #94a3b8;
+	color: var(--arc-text-muted);
 	text-transform: uppercase;
 }
 
 .arc-price-amount {
 	font-size: 18px;
-	color: #059669;
+	color: var(--arc-brand-slate, #2F4F49);
 }
 
 .arc-btn {
@@ -132,19 +194,85 @@
 	transition: background 0.2s;
 }
 
-.arc-btn-primary {
-	background: #0284c7;
-	color: #ffffff;
+.arc-btn-primary,
+.arc-btn.arc-btn-primary {
+	background: var(--arc-primary-red, #C81E24);
+	color: var(--arc-surface, #FFFFFF) !important;
+	text-decoration: none !important;
 }
 
-.arc-btn-primary:hover {
-	background: #0369a1;
-	color: #ffffff;
+.arc-btn-primary:hover,
+.arc-btn.arc-btn-primary:hover {
+	background: var(--arc-primary-red-hover, #A3161B);
+	color: var(--arc-surface, #FFFFFF) !important;
+}
+
+.arc-btn:focus-visible,
+.arc-room-title a:focus-visible {
+	outline: 2px solid var(--arc-text-dark, #101828);
+	outline-offset: 3px;
 }
 
 .arc-btn-block {
+	box-sizing: border-box;
 	display: block;
 	width: 100%;
+}
+
+/* Accessible archive pagination, scoped away from other WordPress pagers. */
+.arc-rooms-pagination {
+	margin: 24px 0 30px;
+}
+
+.arc-rooms-pagination ul.page-numbers {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: 8px;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.arc-rooms-pagination li {
+	margin: 0;
+	padding: 0;
+}
+
+.arc-rooms-pagination a.page-numbers,
+.arc-rooms-pagination span.page-numbers {
+	box-sizing: border-box;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	min-width: 44px;
+	min-height: 44px;
+	padding: 10px 14px;
+	border: 1px solid var(--arc-border-light, #D5DBE3);
+	border-radius: 6px;
+	background: var(--arc-surface-tint);
+	color: var(--arc-text-dark, #101828);
+	font-size: 14px;
+	font-weight: 600;
+	line-height: 1.5;
+	text-decoration: none;
+}
+
+.arc-rooms-pagination span.current,
+.arc-rooms-pagination a.page-numbers:hover {
+	border-color: var(--arc-primary-red, #C81E24);
+	background: var(--arc-primary-red, #C81E24);
+	color: var(--arc-surface, #FFFFFF);
+}
+
+.arc-rooms-pagination span.dots {
+	border-color: transparent;
+	background: transparent;
+}
+
+.arc-rooms-pagination a.page-numbers:focus-visible {
+	outline: 2px solid var(--arc-text-dark, #101828);
+	outline-offset: 3px;
 }
 
 /* Search Bar Form */
@@ -152,11 +280,18 @@
 	display: flex;
 	flex-wrap: wrap;
 	gap: 15px;
-	background: #ffffff;
+	background: var(--arc-surface);
 	padding: 20px;
 	border-radius: 10px;
-	box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.08);
+	box-shadow: 0 4px 6px -1px rgba(var(--arc-brand-slate-rgb), 0.08);
 	align-items: flex-end;
+}
+
+@media (max-width: 600px) {
+	.arc-search-form {
+		padding: 0 !important;
+    	margin-top: 10px !important;
+	}
 }
 
 .arc-search-field {
@@ -169,7 +304,7 @@
 .arc-search-field label {
 	font-size: 12px;
 	font-weight: 600;
-	color: #475569;
+	color: var(--arc-text-dark, #101828);
 	margin-bottom: 6px;
 	text-transform: uppercase;
 }
@@ -177,20 +312,36 @@
 .arc-search-field input,
 .arc-search-field select {
 	padding: 10px 12px;
-	border: 1px solid #cbd5e1;
+	border: 1px solid var(--arc-border-light, #D5DBE3);
 	border-radius: 6px;
 	font-size: 14px;
-	color: #1e293b;
+	color: var(--arc-text-dark, #101828);
+	background: var(--arc-surface);
 	outline: none;
 }
 
 .arc-search-field input:focus,
 .arc-search-field select:focus {
-	border-color: #0284c7;
+	border-color: var(--arc-text-dark, #101828);
+	outline: 2px solid var(--arc-text-dark, #101828);
+	outline-offset: 2px;
 }
 
 .arc-search-field.arc-field-submit {
 	flex: 0 0 auto;
+}
+
+/* Keep the full hotel date field clickable without hiding its native icon. */
+:is([class^="arc-"], [class*=" arc-"], [class*="\9 arc-"], [class*="\a arc-"], [class*="\c arc-"], [class*="\d arc-"]) input[type="date"]:not(:disabled):not([readonly]),
+input[type="date"].arc-date-input:not(:disabled):not([readonly]),
+input[type="date"][name^="arc_"]:not(:disabled):not([readonly]) {
+	cursor: pointer;
+}
+
+:is([class^="arc-"], [class*=" arc-"], [class*="\9 arc-"], [class*="\a arc-"], [class*="\c arc-"], [class*="\d arc-"]) input[type="date"]:not(:disabled):not([readonly])::-webkit-calendar-picker-indicator,
+input[type="date"].arc-date-input:not(:disabled):not([readonly])::-webkit-calendar-picker-indicator,
+input[type="date"][name^="arc_"]:not(:disabled):not([readonly])::-webkit-calendar-picker-indicator {
+	cursor: pointer;
 }
 
 /* Results Card List */
@@ -203,11 +354,11 @@
 
 .arc-result-card {
 	display: flex;
-	background: #ffffff;
-	border: 1px solid #e2e8f0;
+	background: var(--arc-surface);
+	border: 1px solid var(--arc-border-light, #D5DBE3);
 	border-radius: 10px;
 	overflow: hidden;
-	box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+	box-shadow: 0 1px 3px rgba(var(--arc-brand-slate-rgb), 0.05);
 }
 
 @media (max-width: 768px) {
@@ -236,12 +387,12 @@
 .arc-result-info h3 {
 	margin: 0 0 8px 0;
 	font-size: 20px;
-	color: #0f172a;
+	color: var(--arc-brand-slate, #2F4F49);
 }
 
 .arc-result-desc {
 	font-size: 13px;
-	color: #64748b;
+	color: var(--arc-text-muted);
 	margin-bottom: 12px;
 	line-height: 1.5;
 }
@@ -255,15 +406,17 @@
 
 .arc-rooms-left {
 	font-size: 12px;
-	color: #dc2626;
+	color: var(--arc-text-dark, #101828) !important;
 	font-weight: 600;
+	border-inline-start: 3px solid var(--arc-border-light, #D5DBE3);
+	padding-inline-start: 8px;
 }
 
 .arc-result-pricing {
 	flex: 0 0 200px;
 	padding: 20px;
-	background: #f8fafc;
-	border-left: 1px solid #e2e8f0;
+	background: var(--arc-brand-slate, #2F4F49);
+	border-left: 1px solid var(--arc-border-light, #D5DBE3);
 	display: flex;
 	flex-direction: column;
 	justify-content: center;
@@ -273,13 +426,14 @@
 
 .arc-rate-per-night strong {
 	font-size: 20px;
-	color: #0f172a;
+	color: var(--arc-surface, #FFFFFF);
 }
 
 .arc-stay-total {
 	font-size: 13px;
-	color: #475569;
+	color: var(--arc-surface, #FFFFFF);
 	margin: 8px 0 15px 0;
+	padding: 12px 18px !important;
 }
 
 /* Track Box */
@@ -287,10 +441,10 @@
 	max-width: 480px;
 	margin: 40px auto;
 	padding: 30px;
-	background: #ffffff;
-	border: 1px solid #e2e8f0;
+	background: var(--arc-surface);
+	border: 1px solid var(--arc-border-light, #D5DBE3);
 	border-radius: 12px;
-	box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05);
+	box-shadow: 0 4px 6px -1px rgba(var(--arc-brand-slate-rgb), 0.05);
 }
 
 .arc-track-form-box .arc-form-group {
@@ -302,13 +456,714 @@
 .arc-track-form-box label {
 	font-size: 13px;
 	font-weight: 600;
-	color: #334155;
+	color: var(--arc-text-dark, #101828);
 	margin-bottom: 6px;
 }
 
 .arc-track-form-box input {
 	padding: 10px 14px;
-	border: 1px solid #cbd5e1;
+	border: 1px solid var(--arc-border-light, #D5DBE3);
 	border-radius: 6px;
 	font-size: 15px;
+	color: var(--arc-text-dark, #101828);
+	background: var(--arc-surface);
+}
+
+.arc-track-form-box input:focus-visible {
+	border-color: var(--arc-text-dark, #101828);
+	outline: 2px solid var(--arc-text-dark, #101828);
+	outline-offset: 2px;
+}
+
+/* ==========================================================================
+   Single Room Page Layout & Components
+   ========================================================================== */
+
+/* Main Container: Top padding clears transparent/sticky theme headers */
+.arc-single-room-container {
+	max-width: 1240px;
+	margin: 0 auto;
+	padding: 110px 24px 60px;
+	box-sizing: border-box;
+}
+
+.arc-room-article {
+	margin-bottom: 40px;
+}
+
+/* Room Hero */
+.arc-room-hero {
+	margin-bottom: 25px;
+}
+
+.arc-single-room-container .arc-room-title {
+	font-size: 32px;
+	font-weight: 700;
+	color: var(--arc-brand-slate, #2F4F49);
+	line-height: 1.25;
+	margin: 0 0 12px 0;
+}
+
+/* Single Room Meta Pills */
+.arc-room-meta-pills {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px;
+	align-items: center;
+	margin: 12px 0 25px;
+}
+
+.arc-pill {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	padding: 1px 14px;
+    border-radius: 2px;
+	background: var(--arc-sage-tint);
+	color: var(--arc-text-dark, #101828);
+	font-size: 13px;
+	font-weight: 500;
+	border: 1px solid var(--arc-border-light, #D5DBE3);
+}
+
+/* .arc-pill-cat {
+	background: var(--arc-brand-slate, #2F4F49);
+	color: var(--arc-surface, #FFFFFF);
+	border-color: var(--arc-border-light, #D5DBE3);
+	font-weight: 600;
+} */
+
+/* .arc-pill-price {
+	background: var(--arc-price-tint);
+	color: var(--arc-text-dark, #101828);
+	border-color: var(--arc-border-light, #D5DBE3);
+} */
+
+.arc-pill-price strong {
+	color: var(--arc-text-dark, #101828);
+	font-weight: 700;
+}
+
+/* Single Room Gallery: Constrains giant ERP images and prevents layout overflow */
+.arc-room-gallery-wrap {
+	margin-bottom: 35px;
+	background: var(--arc-brand-slate-dark, #1E3531);
+	border-radius: 12px;
+	padding: 14px;
+	box-shadow: 0 10px 25px -5px rgba(var(--arc-brand-slate-rgb), 0.1);
+}
+
+.arc-gallery-main {
+	width: 100%;
+	height: 480px;
+	overflow: hidden;
+	border-radius: 8px;
+	background: var(--arc-brand-slate-dark, #1E3531);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.arc-gallery-main img {
+	width: 100% !important;
+	height: 100% !important;
+	max-height: 480px !important;
+	object-fit: cover !important;
+	display: block !important;
+	border-radius: 8px;
+	transition: opacity 0.3s ease;
+}
+
+.arc-gallery-thumbnails {
+	display: flex !important;
+	flex-direction: row !important;
+	flex-wrap: nowrap !important;
+	gap: 12px !important;
+	margin-top: 12px !important;
+	overflow-x: auto !important;
+	padding: 4px 2px 8px !important;
+	scrollbar-width: thin;
+}
+
+.arc-gallery-thumbnails::-webkit-scrollbar {
+	height: 6px;
+}
+
+.arc-gallery-thumbnails::-webkit-scrollbar-thumb {
+	background: rgba(var(--arc-brand-slate-rgb), 0.3);
+	border-radius: 3px;
+}
+
+.arc-gallery-thumbnails .arc-gallery-thumb,
+.arc-gallery-thumbnails img {
+	width: 110px !important;
+	max-width: 110px !important;
+	min-width: 110px !important;
+	height: 75px !important;
+	max-height: 75px !important;
+	object-fit: cover !important;
+	display: block !important;
+	border-radius: 6px;
+	cursor: pointer;
+	flex-shrink: 0 !important;
+	border: 2px solid var(--arc-border-light, #D5DBE3);
+	transition: all 0.2s ease;
+}
+
+.arc-gallery-thumbnails .arc-gallery-thumb:hover,
+.arc-gallery-thumbnails .arc-gallery-thumb.active,
+.arc-gallery-thumbnails img:hover,
+.arc-gallery-thumbnails img.active {
+	border-color: var(--arc-surface, #FFFFFF);
+	transform: translateY(-2px);
+	box-shadow: 0 4px 10px rgba(var(--arc-brand-slate-rgb), 0.3);
+}
+
+/* 2-Column Content Grid: Main Overview (Left) + Sticky Booking Widget (Right) */
+.arc-room-content-grid {
+	display: flex;
+	gap: 40px;
+	align-items: flex-start;
+	margin-top: 35px;
+}
+
+.arc-room-main-info {
+	flex: 1 1 65%;
+	min-width: 0;
+}
+
+.arc-room-main-info h2 {
+	font-size: 24px;
+	font-weight: 700;
+	color: var(--arc-brand-slate, #2F4F49);
+	margin: 0 0 16px 0;
+	padding-bottom: 12px;
+	border-bottom: 2px solid var(--arc-border-light, #D5DBE3);
+}
+
+.arc-room-main-info .entry-content {
+	font-size: 15px;
+	line-height: 1.7;
+	color: var(--arc-text-dark, #101828);
+}
+
+.arc-room-sidebar-booking {
+	flex: 1 1 35%;
+	min-width: 320px;
+	position: sticky;
+	top: 110px;
+	z-index: 20;
+}
+
+/* Single Room Amenities */
+.arc-room-amenities-section {
+	margin-top: 35px;
+	padding-top: 25px;
+	/* border-top: 1px solid var(--arc-border-light, #D5DBE3); */
+}
+
+.arc-room-amenities-section h3 {
+	font-size: 20px;
+	font-weight: 600;
+	color: var(--arc-brand-slate, #2F4F49);
+	margin: 0 0 16px 0;
+}
+
+.arc-amenities-list,
+.arc-amenities-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+	gap: 12px;
+	list-style: none;
+	padding: 0;
+	margin: 15px 0 0;
+}
+
+.arc-amenities-list li,
+.arc-amenities-grid li {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	font-size: 14px;
+	color: var(--arc-text-dark, #101828);
+	background: var(--arc-sage-tint);
+	padding: 10px 14px;
+	border-radius: 6px;
+	border: 1px solid var(--arc-border-light, #D5DBE3);
+}
+
+/* Mobile & Tablet Responsiveness */
+@media (max-width: 960px) {
+	.arc-room-content-grid {
+		flex-direction: column;
+		gap: 30px;
+	}
+
+	.arc-room-main-info,
+	.arc-room-sidebar-booking {
+		flex: 1 1 100%;
+		width: 100%;
+		min-width: 0;
+	}
+
+	.arc-room-sidebar-booking {
+		position: static;
+	}
+
+	.arc-gallery-main {
+		height: 340px;
+	}
+
+	.arc-single-room-container {
+		padding-top: 90px;
+	}
+}
+
+@media (max-width: 600px) {
+	.arc-single-room-container {
+		padding: 80px 15px 40px;
+	}
+
+	.arc-single-room-container .arc-room-title {
+		font-size: 24px;
+	}
+
+	.arc-gallery-main {
+		height: 240px;
+	}
+
+	.arc-gallery-thumbnails .arc-gallery-thumb,
+	.arc-gallery-thumbnails img {
+		width: 80px !important;
+		min-width: 80px !important;
+		max-width: 80px !important;
+		height: 55px !important;
+		max-height: 55px !important;
+	}
+}
+
+
+.arc-book-now-btn:hover {
+	background: var(--arc-primary-red-hover, #A3161B) !important;
+}
+/* Use a strong focus boundary for all hotel controls on light surfaces. */
+:is([class^="arc-"], [class*=" arc-"], [class*="\9 arc-"], [class*="\a arc-"], [class*="\c arc-"], [class*="\d arc-"]) :is(a, button, input, select, textarea):focus-visible,
+input.arc-date-input:focus-visible,
+input[name^="arc_"]:focus-visible {
+	outline: 2px solid var(--arc-text-dark);
+	outline-offset: 3px;
+}
+
+/* Explicit foregrounds prevent inherited theme colors from breaking contrast. */
+.arc-rooms-grid,
+.arc-search-form,
+.arc-results-list,
+.arc-track-form-box,
+.arc-single-room-container,
+.arc-single-booking-box,
+.arc-hotel-checkout-section {
+	color: var(--arc-text-dark);
+}
+
+.arc-result-pricing,
+.arc-room-gallery-wrap,
+.arc-gallery-main {
+	color: var(--arc-surface);
+}
+
+.arc-book-now-btn {
+	background: var(--arc-primary-red) !important;
+	color: var(--arc-surface) !important;
+}
+
+.arc-book-now-btn:hover,
+.arc-rooms-pagination a.page-numbers:hover {
+	background: var(--arc-primary-red-hover) !important;
+	color: var(--arc-surface);
+	border-color: var(--arc-primary-red-hover);
+}
+
+.arc-btn-primary:focus-visible,
+.arc-book-now-btn:focus-visible {
+	outline: 2px solid var(--arc-text-dark);
+	outline-offset: 4px;
+	box-shadow: 0 0 0 2px var(--arc-surface);
+}
+
+.arc-single-booking-box :is(input, select, textarea):focus-visible,
+.arc-hotel-checkout-section :is(input, select, textarea):focus-visible {
+	border-color: var(--arc-text-dark);
+	outline: 2px solid var(--arc-text-dark);
+	outline-offset: 2px;
+}
+
+.arc-result-pricing :is(a, button):focus-visible,
+.arc-room-gallery-wrap :is(a, button):focus-visible {
+	outline: 2px solid var(--arc-surface);
+	outline-offset: 3px;
+	box-shadow: 0 0 0 1px var(--arc-surface);
+}
+
+.arc-result-pricing .arc-btn-primary {
+	outline: 1px solid var(--arc-surface);
+}
+
+/* Maintain the same foreground rules for icons and editable-field placeholders. */
+.arc-btn-primary :is(i, svg),
+.arc-book-now-btn :is(i, svg) {
+	color: var(--arc-surface);
+	fill: currentColor;
+}
+
+.arc-search-field input::placeholder,
+.arc-track-form-box input::placeholder,
+.arc-single-booking-box input::placeholder,
+.arc-hotel-checkout-section :is(input, textarea)::placeholder {
+	color: var(--arc-text-dark);
+	opacity: 1;
+}
+
+.arc-room-title a:hover {
+	color: var(--arc-brand-slate-dark);
+}
+
+.arc-btn-primary:disabled,
+.arc-book-now-btn:disabled {
+	color: var(--arc-surface);
+	opacity: 1;
+}
+
+body.single-arc_room {
+	--arc-other-room-columns: 1;
+}
+
+@media (min-width: 768px) {
+	body.single-arc_room { --arc-other-room-columns: 2; }
+}
+
+@media (min-width: 1024px) {
+	body.single-arc_room { --arc-other-room-columns: 3; }
+}
+
+body.single-arc_room :is(.arc-rooms-grid, .elementor-loop-container:has(> .type-arc_room)) {
+	display: grid !important;
+	grid-template-columns: repeat(var(--arc-other-room-columns), minmax(0, 1fr)) !important;
+	grid-auto-rows: 1fr;
+	gap: 24px !important;
+	align-items: stretch;
+	box-sizing: border-box;
+	width: 100%;
+	min-width: 0;
+}
+
+body.single-arc_room :is(.arc-rooms-grid, .elementor-loop-container:has(> .type-arc_room)) > * {
+	box-sizing: border-box;
+	grid-column: auto;
+	grid-row: auto;
+	align-self: stretch;
+	min-width: 0;
+	max-width: 100%;
+	margin: 0;
+	overflow-wrap: anywhere;
+}
+
+body.woocommerce-cart.arc-room-cart :is(.woocommerce:has(> .woocommerce-cart-form), .wp-block-woocommerce-cart) {
+	box-sizing: border-box;
+	width: 100%;
+	max-width: 1140px;
+	margin-inline: auto;
+	padding-inline: clamp(8px, 2vw, 20px);
+}
+
+body.woocommerce-cart.arc-room-cart :is(.woocommerce:has(> .woocommerce-cart-form), .wc-block-cart.wc-block-components-sidebar-layout) {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr);
+	gap: 24px;
+	align-items: start;
+}
+
+body.woocommerce-cart.arc-room-cart .woocommerce:has(> .woocommerce-cart-form) > * {
+	grid-column: 1 / -1;
+	min-width: 0;
+}
+
+body.woocommerce-cart.arc-room-cart .woocommerce:has(> .woocommerce-cart-form)::before,
+body.woocommerce-cart.arc-room-cart .woocommerce:has(> .woocommerce-cart-form)::after {
+	content: none;
+}
+
+body.woocommerce-cart.arc-room-cart :is(.woocommerce-cart-form, .cart_totals, .wc-block-cart__main, .wc-block-cart__sidebar) {
+	box-sizing: border-box;
+	float: none;
+	width: 100%;
+	min-width: 0;
+	margin: 0;
+	padding: clamp(14px, 2.25vw, 28px);
+	border: 1px solid var(--arc-border-light);
+	border-radius: 16px;
+	background: var(--arc-surface);
+	color: var(--arc-text-dark);
+	box-shadow: 0 6px 24px rgb(16 24 40 / 7%);
+}
+
+body.woocommerce-cart.arc-room-cart :is(.arc-room-cart-title, .cart_totals > h2, .wc-block-cart__totals-title) {
+	margin: 0 0 12px;
+	color: var(--arc-brand-slate);
+	font-size: clamp(1.25rem, 2.2vw, 1.65rem);
+	line-height: 1.3;
+}
+
+body.woocommerce-cart.arc-room-cart .cart_totals:has(> .arc-room-cart-summary) > h2:not(.arc-room-cart-summary) {
+	display: none;
+}
+
+body.woocommerce-cart.arc-room-cart :is(.woocommerce-cart-form, .cart_totals) table.shop_table {
+	width: 100%;
+	margin: 0;
+	border: 0;
+	box-shadow: none;
+}
+
+body.woocommerce-cart.arc-room-cart .woocommerce-cart-form :is(table, tbody) {
+	display: block;
+}
+
+body.woocommerce-cart.arc-room-cart .woocommerce-cart-form thead {
+	display: table-header-group;
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	overflow: hidden;
+	clip-path: inset(50%);
+	white-space: nowrap;
+}
+
+body.woocommerce-cart.arc-room-cart .woocommerce-cart-form .cart_item {
+	display: grid;
+	grid-template-columns: clamp(56px, 12vw, 108px) minmax(0, 1fr) 44px;
+	grid-template-areas: 'photo details remove';
+	gap: 8px 12px;
+	align-items: start;
+	padding-block: 14px;
+	background: var(--arc-surface);
+}
+
+body.woocommerce-cart.arc-room-cart .woocommerce-cart-form .cart_item > td {
+	display: block;
+	min-width: 0;
+	padding: 0;
+	border: 0;
+	background: none;
+	text-align: start !important;
+	overflow-wrap: anywhere;
+}
+
+body.woocommerce-cart.arc-room-cart .cart_item .product-thumbnail { grid-area: photo; }
+body.woocommerce-cart.arc-room-cart .cart_item .product-name { grid-area: details; font-weight: 700; }
+body.woocommerce-cart.arc-room-cart .cart_item .product-remove { grid-area: remove; }
+
+body.woocommerce-cart.arc-room-cart .woocommerce-cart-form .cart_item > td.product-thumbnail {
+	width: auto;
+	max-width: 100%;
+}
+
+body.woocommerce-cart.arc-room-cart .woocommerce-cart-form .cart_item > :is(.product-price, .product-quantity, .product-subtotal) {
+	grid-column: 1 / -1;
+	display: flex;
+	justify-content: space-between;
+	align-items: baseline;
+	gap: 8px;
+	padding-block: 7px 0;
+	border-top: 1px solid var(--arc-border-light);
+}
+
+body.woocommerce-cart.arc-room-cart .cart_item > :is(.product-price, .product-quantity, .product-subtotal)::before {
+	content: attr(data-title);
+	float: none;
+	font-weight: 600;
+}
+
+body.woocommerce-cart.arc-room-cart .cart_item > :is(.product-thumbnail, .product-name, .product-remove)::before {
+	content: none !important;
+}
+
+body.woocommerce-cart.arc-room-cart .woocommerce-cart-form .cart_item > .product-quantity:has(input[type="hidden"]):not(:has(input:not([type="hidden"]))) {
+	display: none;
+}
+
+body.woocommerce-cart.arc-room-cart :is(.product-thumbnail, .wc-block-cart-item__image) img {
+	display: block;
+	width: 100%;
+	max-width: min(100%, 108px);
+	height: auto;
+	aspect-ratio: 1;
+	object-fit: cover;
+	border-radius: 10px;
+}
+
+body.woocommerce-cart.arc-room-cart .cart_item dl.variation {
+	display: grid;
+	grid-template-columns: minmax(0, max-content) minmax(0, 1fr);
+	gap: 4px 8px;
+	margin: 8px 0 0;
+	color: var(--arc-text-dark);
+	font-size: .875rem;
+	font-weight: 400;
+}
+
+body.woocommerce-cart.arc-room-cart .cart_item dl.variation :is(dt, dd, p) {
+	float: none;
+	clear: none;
+	margin: 0;
+	padding: 0;
+}
+
+body.woocommerce-cart.arc-room-cart .woocommerce-cart-form a.remove {
+	display: grid;
+	place-items: center;
+	width: 44px;
+	height: 44px;
+	border-radius: 8px;
+	background: var(--arc-surface-tint);
+	color: var(--arc-primary-red-hover) !important;
+}
+
+body.woocommerce-cart.arc-room-cart .woocommerce-cart-form a.remove:hover {
+	background: var(--arc-primary-red-hover);
+	color: var(--arc-surface) !important;
+}
+
+body.woocommerce-cart.arc-room-cart .wc-block-cart__main .wc-block-cart-item__remove-link {
+	color: var(--arc-primary-red-hover);
+}
+
+body.woocommerce-cart.arc-room-cart .cart_totals :is(.cart-subtotal, .order-total) {
+	display: table-row;
+	background: var(--arc-surface);
+}
+
+body.woocommerce-cart.arc-room-cart .cart_totals :is(.cart-subtotal, .order-total) > :is(th, td) {
+	display: table-cell;
+	padding: 12px 0;
+	border: 0;
+	border-bottom: 1px solid var(--arc-border-light);
+	background: var(--arc-surface);
+	color: var(--arc-text-dark);
+	overflow-wrap: anywhere;
+}
+
+body.woocommerce-cart.arc-room-cart .cart_totals :is(.cart-subtotal, .order-total) > td {
+	padding-inline-start: 12px;
+	text-align: end !important;
+}
+
+body.woocommerce-cart.arc-room-cart .cart_totals :is(.cart-subtotal, .order-total) > td::before {
+	content: none !important;
+}
+
+body.woocommerce-cart.arc-room-cart :is(.wc-proceed-to-checkout a.checkout-button, .wc-block-cart__submit-button) {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	box-sizing: border-box;
+	width: 100%;
+	min-height: 46px;
+	margin: 0;
+	padding: 12px;
+	border: 0;
+	border-radius: 8px;
+	background: var(--arc-primary-red) !important;
+	color: var(--arc-surface) !important;
+	text-align: center;
+	text-decoration: none;
+	white-space: normal;
+}
+
+body.woocommerce-cart.arc-room-cart :is(.wc-proceed-to-checkout a.checkout-button, .wc-block-cart__submit-button):is(:hover, :active) {
+	background: var(--arc-primary-red-hover) !important;
+}
+
+body.woocommerce-cart.arc-room-cart :is(.woocommerce-cart-form, .cart_totals, .wc-block-cart) :is(a, button, input, select):focus-visible {
+	outline: 2px solid var(--arc-text-dark);
+	outline-offset: 4px;
+	box-shadow: 0 0 0 2px var(--arc-surface);
+}
+
+body.woocommerce-cart.arc-room-cart .woocommerce-cart-form td.actions {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px;
+	padding: 12px 0 0;
+	background: var(--arc-surface);
+	border:unset;
+}
+
+body.woocommerce-cart.arc-room-cart .woocommerce-cart-form .actions .coupon {
+	display: flex;
+	flex: 1 1 220px;
+	gap: 8px;
+	min-width: 0;
+	padding: 0;
+}
+
+body.woocommerce-cart.arc-room-cart .woocommerce-cart-form .actions .coupon .input-text {
+	box-sizing: border-box;
+	flex: 1;
+	width: auto;
+	min-width: 0;
+	margin: 0;
+	padding: 8px 10px;
+	border: 1px solid var(--arc-border-light);
+	border-radius: 8px;
+	background: var(--arc-surface);
+	color: var(--arc-text-dark);
+}
+
+body.woocommerce-cart.arc-room-cart .woocommerce-cart-form .actions button.button {
+	width: auto;
+	min-height: 44px;
+	margin: 0;
+	padding: 8px 12px;
+	border: 1px solid var(--arc-brand-slate);
+	border-radius: 8px;
+	background: var(--arc-surface);
+	color: var(--arc-brand-slate);
+}
+
+body.woocommerce-cart.arc-room-cart .woocommerce-cart-form .actions button.button:not(:disabled):is(:hover, :active) {
+	background: var(--arc-brand-slate-dark);
+	color: var(--arc-surface);
+}
+
+body.woocommerce-cart.arc-room-cart .woocommerce-cart-form .actions button.button:disabled {
+	background: var(--arc-sage-tint);
+	color: var(--arc-text-dark);
+	opacity: 1;
+}
+
+@media (max-width: 479px) {
+	body.woocommerce-cart.arc-room-cart .woocommerce-cart-form .cart_item {
+		grid-template-columns: 72px minmax(0, 1fr) 44px;
+		grid-template-areas: 'photo . remove' 'details details details';
+	}
+}
+
+@media (min-width: 768px) {
+	body.woocommerce-cart.arc-room-cart :is(.woocommerce:has(> .woocommerce-cart-form), .wc-block-cart.wc-block-components-sidebar-layout) {
+		grid-template-columns: minmax(0, 13fr) minmax(0, 7fr);
+	}
+
+	body.woocommerce-cart.arc-room-cart .woocommerce:has(> .woocommerce-cart-form) > .woocommerce-cart-form {
+		grid-column: 1;
+	}
+
+	body.woocommerce-cart.arc-room-cart .woocommerce:has(> .woocommerce-cart-form) > .cart-collaterals {
+		grid-column: 2;
+	}
+
+	body.woocommerce-cart.arc-room-cart :is(.cart-collaterals, .wc-block-cart__sidebar) {
+		position: sticky;
+		top: 110px;
+	}
 }

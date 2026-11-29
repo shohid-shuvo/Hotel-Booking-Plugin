@@ -42,11 +42,11 @@ class Orders_Columns {
 		foreach ( $columns as $key => $column ) {
 			$new_columns[ $key ] = $column;
 			if ( 'order_status' === $key ) {
-				$new_columns['arc_booking_type'] = __( 'Type / API Sync', 'arc-hotel-core' );
+				$new_columns['arc_booking_type'] = __( 'Type / Sync Status', 'arc-hotel-core' );
 			}
 		}
 		if ( ! isset( $new_columns['arc_booking_type'] ) ) {
-			$new_columns['arc_booking_type'] = __( 'Type / API Sync', 'arc-hotel-core' );
+			$new_columns['arc_booking_type'] = __( 'Type / Sync Status', 'arc-hotel-core' );
 		}
 		return $new_columns;
 	}
@@ -93,18 +93,18 @@ class Orders_Columns {
 			$sync_status = $order->get_meta( '_arc_sync_status' ) ?: 'pending';
 			$booking_no  = $order->get_meta( '_arc_aspnet_reservation_no' );
 
-			$bg    = 'synced' === $sync_status ? '#e8f5e9' : ( 'failed' === $sync_status ? '#ffebee' : '#fff8e1' );
-			$color = 'synced' === $sync_status ? '#2e7d32' : ( 'failed' === $sync_status ? '#c62828' : '#f57f17' );
+			$bg    = 'synced' === $sync_status ? '#F2F6F5' : ( 'failed' === $sync_status ? '#FDF2F2' : '#FDF2F2' );
+			$color = 'synced' === $sync_status ? '#2F4F49' : ( 'failed' === $sync_status ? '#A3161B' : '#A3161B' );
 
 			echo '<div style="display: flex; flex-direction: column; gap: 4px;">';
-			echo '<span style="font-weight: 600; color: #0284c7;">&#127976; ' . esc_html__( 'Hotel Room', 'arc-hotel-core' ) . '</span>';
+			echo '<span style="font-weight: 600; color: #2F4F49;">&#127976; ' . esc_html__( 'Hotel Room', 'arc-hotel-core' ) . '</span>';
 			echo '<span style="display: inline-block; padding: 2px 6px; border-radius: 3px; font-size: 11px; font-weight: bold; text-transform: uppercase; background: ' . esc_attr( $bg ) . '; color: ' . esc_attr( $color ) . ';">' . esc_html( $sync_status ) . '</span>';
 			if ( ! empty( $booking_no ) ) {
-				echo '<small style="color: #64748b;"><code>' . esc_html( $booking_no ) . '</code></small>';
+				echo '<small style="color: #475467;"><code>' . esc_html( $booking_no ) . '</code></small>';
 			}
 			echo '</div>';
 		} else {
-			echo '<span style="color: #64748b;">&#127828; ' . esc_html__( 'Restaurant Food', 'arc-hotel-core' ) . '</span>';
+			echo '<span style="color: #475467;">&#127828; ' . esc_html__( 'Restaurant Food', 'arc-hotel-core' ) . '</span>';
 		}
 	}
 }
